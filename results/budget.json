@@ -1,0 +1,276 @@
+{
+ "cifar": {
+  "20": {
+   "CAG conformal (any)": {
+    "harm": 0.053214285714285714,
+    "gain": 3.4363214285714285,
+    "deploy": 0.2639285714285714
+   },
+   "CAG conformal (selection-aware)": {
+    "harm": 0.053214285714285714,
+    "gain": 3.4689285714285716,
+    "deploy": 0.2639285714285714
+   },
+   "learned conformal (any)": {
+    "harm": 0.0375,
+    "gain": 3.1664642857142855,
+    "deploy": 0.23928571428571432
+   },
+   "learned conformal (selection-aware)": {
+    "harm": 0.060357142857142866,
+    "gain": 3.2416071428571427,
+    "deploy": 0.2925000000000001
+   },
+   "oracle": {
+    "harm": 0.0,
+    "gain": 6.825535714285715,
+    "deploy": NaN
+   }
+  },
+  "32": {
+   "CAG conformal (any)": {
+    "harm": 0.034328358208955224,
+    "gain": 3.709477611940298,
+    "deploy": 0.23992537313432835
+   },
+   "CAG conformal (selection-aware)": {
+    "harm": 0.034328358208955224,
+    "gain": 3.7208955223880595,
+    "deploy": 0.23992537313432835
+   },
+   "learned conformal (any)": {
+    "harm": 0.0458955223880597,
+    "gain": 4.2341417910447765,
+    "deploy": 0.32201492537313425
+   },
+   "learned conformal (selection-aware)": {
+    "harm": 0.07798507462686569,
+    "gain": 4.1586567164179105,
+    "deploy": 0.3686567164179104
+   },
+   "oracle": {
+    "harm": 0.0,
+    "gain": 6.8325373134328355,
+    "deploy": NaN
+   }
+  },
+  "64": {
+   "CAG conformal (any)": {
+    "harm": 0.0576271186440678,
+    "gain": 4.129576271186441,
+    "deploy": 0.3148305084745763
+   },
+   "CAG conformal (selection-aware)": {
+    "harm": 0.05805084745762712,
+    "gain": 4.121313559322035,
+    "deploy": 0.3148305084745763
+   },
+   "learned conformal (any)": {
+    "harm": 0.05635593220338984,
+    "gain": 5.532881355932203,
+    "deploy": 0.413135593220339
+   },
+   "learned conformal (selection-aware)": {
+    "harm": 0.0673728813559322,
+    "gain": 5.494067796610169,
+    "deploy": 0.4313559322033898
+   },
+   "oracle": {
+    "harm": 0.0,
+    "gain": 6.827627118644067,
+    "deploy": NaN
+   }
+  },
+  "128": {
+   "CAG conformal (any)": {
+    "harm": 0.03895348837209302,
+    "gain": 3.898255813953489,
+    "deploy": 0.2691860465116279
+   },
+   "CAG conformal (selection-aware)": {
+    "harm": 0.03895348837209302,
+    "gain": 3.891686046511628,
+    "deploy": 0.2691860465116279
+   },
+   "learned conformal (any)": {
+    "harm": 0.07325581395348837,
+    "gain": 5.770523255813954,
+    "deploy": 0.45581395348837217
+   },
+   "learned conformal (selection-aware)": {
+    "harm": 0.11046511627906977,
+    "gain": 5.636976744186047,
+    "deploy": 0.502906976744186
+   },
+   "oracle": {
+    "harm": 0.0,
+    "gain": 6.830174418604652,
+    "deploy": NaN
+   }
+  },
+  "200": {
+   "CAG conformal (any)": {
+    "harm": 0.05600000000000001,
+    "gain": 4.0907,
+    "deploy": 0.30799999999999994
+   },
+   "CAG conformal (selection-aware)": {
+    "harm": 0.05600000000000001,
+    "gain": 4.0825000000000005,
+    "deploy": 0.30799999999999994
+   },
+   "learned conformal (any)": {
+    "harm": 0.07600000000000001,
+    "gain": 5.742699999999999,
+    "deploy": 0.48
+   },
+   "learned conformal (selection-aware)": {
+    "harm": 0.092,
+    "gain": 5.661,
+    "deploy": 0.49700000000000005
+   },
+   "oracle": {
+    "harm": 0.0,
+    "gain": 6.5429,
+    "deploy": NaN
+   }
+  }
+ },
+ "digits_tta": {
+  "20": {
+   "CAG conformal (any)": {
+    "harm": 0.05552631578947369,
+    "gain": 5.780878074583443,
+    "deploy": 0.3973684210526316
+   },
+   "CAG conformal (selection-aware)": {
+    "harm": 0.08078947368421052,
+    "gain": 6.009829851009433,
+    "deploy": 0.5081578947368421
+   },
+   "learned conformal (any)": {
+    "harm": 0.05526315789473685,
+    "gain": 3.3187428369919774,
+    "deploy": 0.255
+   },
+   "learned conformal (selection-aware)": {
+    "harm": 0.06605263157894736,
+    "gain": 3.5527197390461085,
+    "deploy": 0.29289473684210526
+   },
+   "oracle": {
+    "harm": 0.0,
+    "gain": 8.29141320638279,
+    "deploy": NaN
+   }
+  },
+  "32": {
+   "CAG conformal (any)": {
+    "harm": 0.01983695652173913,
+    "gain": 5.438833661058917,
+    "deploy": 0.2532608695652174
+   },
+   "CAG conformal (selection-aware)": {
+    "harm": 0.025543478260869567,
+    "gain": 5.4400171145583,
+    "deploy": 0.2774456521739131
+   },
+   "learned conformal (any)": {
+    "harm": 0.03695652173913043,
+    "gain": 3.0815308426188914,
+    "deploy": 0.19701086956521738
+   },
+   "learned conformal (selection-aware)": {
+    "harm": 0.04076086956521739,
+    "gain": 3.175160221396839,
+    "deploy": 0.2065217391304348
+   },
+   "oracle": {
+    "harm": 0.0,
+    "gain": 8.284220013109024,
+    "deploy": NaN
+   }
+  },
+  "64": {
+   "CAG conformal (any)": {
+    "harm": 0.05863095238095238,
+    "gain": 6.31899577251336,
+    "deploy": 0.45267857142857143
+   },
+   "CAG conformal (selection-aware)": {
+    "harm": 0.08482142857142858,
+    "gain": 6.25069793411502,
+    "deploy": 0.5380952380952382
+   },
+   "learned conformal (any)": {
+    "harm": 0.08541666666666667,
+    "gain": 5.739511047299992,
+    "deploy": 0.5113095238095238
+   },
+   "learned conformal (selection-aware)": {
+    "harm": 0.10148809523809524,
+    "gain": 5.888719390603812,
+    "deploy": 0.5639880952380952
+   },
+   "oracle": {
+    "harm": 0.0,
+    "gain": 8.244047619047619,
+    "deploy": NaN
+   }
+  },
+  "128": {
+   "CAG conformal (any)": {
+    "harm": 0.04558823529411765,
+    "gain": 5.916839097448024,
+    "deploy": 0.38566176470588237
+   },
+   "CAG conformal (selection-aware)": {
+    "harm": 0.07536764705882353,
+    "gain": 5.9883362892895855,
+    "deploy": 0.4786764705882353
+   },
+   "learned conformal (any)": {
+    "harm": 0.06948529411764706,
+    "gain": 5.611698196866686,
+    "deploy": 0.4363970588235294
+   },
+   "learned conformal (selection-aware)": {
+    "harm": 0.08860294117647058,
+    "gain": 5.671617893388512,
+    "deploy": 0.5007352941176471
+   },
+   "oracle": {
+    "harm": 0.0,
+    "gain": 7.920115282293823,
+    "deploy": NaN
+   }
+  },
+  "300": {
+   "CAG conformal (any)": {
+    "harm": 0.03799999999999999,
+    "gain": 6.137520938023451,
+    "deploy": 0.389
+   },
+   "CAG conformal (selection-aware)": {
+    "harm": 0.078,
+    "gain": 6.247906197654941,
+    "deploy": 0.504
+   },
+   "learned conformal (any)": {
+    "harm": 0.083,
+    "gain": 6.39497487437186,
+    "deploy": 0.5880000000000001
+   },
+   "learned conformal (selection-aware)": {
+    "harm": 0.11100000000000002,
+    "gain": 6.562814070351759,
+    "deploy": 0.711
+   },
+   "oracle": {
+    "harm": 0.0,
+    "gain": 8.058458961474036,
+    "deploy": NaN
+   }
+  }
+ }
+}

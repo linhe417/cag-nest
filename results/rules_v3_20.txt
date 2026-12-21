@@ -1,0 +1,28 @@
+
+cifar_modern|seen|N=20 (n=6)  corr(d, h): v2 deep 0.560, v3 pair 0.573
+  single v1              8.4 /  4.83  (+0.00 +- 0.00)
+  single v2 deep         6.6 /  4.81  (-0.02 +- 0.29)
+  nested v2 deep         5.0 /  6.17  (+1.34 +- 0.76)
+  single v3 pair         3.2 /  5.16  (+0.34 +- 0.37)
+  nested v3 pair         5.7 /  6.53  (+1.70 +- 0.56)
+
+cifar|seen|N=20 (n=6)  corr(d, h): v2 deep 0.603, v3 pair 0.611
+  single v1              5.2 /  4.37  (+0.00 +- 0.00)
+  single v2 deep         8.5 /  5.63  (+1.26 +- 0.67)
+  nested v2 deep         5.4 /  6.64  (+2.27 +- 0.99)
+  single v3 pair         8.0 /  5.71  (+1.34 +- 0.66)
+  nested v3 pair         6.0 /  7.10  (+2.74 +- 0.76)
+
+digits_replace|seen|N=20 (n=6)  corr(d, h): v2 deep 0.404, v3 pair 0.412
+  single v1             10.2 /  3.71  (+0.00 +- 0.00)
+  single v2 deep        12.6 /  3.63  (-0.08 +- 0.32)
+  nested v2 deep        10.4 /  3.64  (-0.06 +- 0.51)
+  single v3 pair        12.3 /  3.87  (+0.16 +- 0.39)
+  nested v3 pair         9.4 /  3.68  (-0.03 +- 0.63)
+
+digits_tta|seen|N=20 (n=6)  corr(d, h): v2 deep 0.275, v3 pair 0.295
+  single v1              9.6 /  4.00  (+0.00 +- 0.00)
+  single v2 deep         3.3 /  3.31  (-0.69 +- 0.60)
+  nested v2 deep         4.3 /  3.94  (-0.06 +- 1.09)
+  single v3 pair        11.3 /  4.30  (+0.30 +- 0.66)
+  nested v3 pair         8.0 /  4.37  (+0.37 +- 1.05)

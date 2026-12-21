@@ -1,0 +1,130 @@
+{
+ "digits_iid_tta": {
+  "CAG conformal": {
+   "harm": 0.059500000000000004,
+   "deploy": 0.4424,
+   "gain": 6.338509212730318
+  },
+  "always best-on-cal": {
+   "harm": 0.23369999999999994,
+   "deploy": 1.0,
+   "gain": 6.818291457286433
+  },
+  "CAG+learned conformal": {
+   "harm": 0.07709999999999999,
+   "deploy": 0.6024,
+   "gain": 6.630519262981576
+  },
+  "learned selector plug-in": {
+   "harm": 0.18469999999999998,
+   "deploy": 0.9644999999999997,
+   "gain": 6.981959798994975
+  },
+  "learned selector conformal": {
+   "harm": 0.07809999999999999,
+   "deploy": 0.5628,
+   "gain": 6.51968174204355
+  },
+  "oracle": {
+   "harm": 0.0,
+   "deploy": NaN,
+   "gain": 8.159112227805693
+  }
+ },
+ "digits_iid_replace": {
+  "CAG conformal": {
+   "harm": 0.09069999999999996,
+   "deploy": 0.4971000000000001,
+   "gain": 5.271356783919599
+  },
+  "always best-on-cal": {
+   "harm": 0.2558,
+   "deploy": 1.0,
+   "gain": 6.001122278056953
+  },
+  "CAG+learned conformal": {
+   "harm": 0.09020000000000002,
+   "deploy": 0.5045000000000001,
+   "gain": 5.432412060301508
+  },
+  "learned selector plug-in": {
+   "harm": 0.2011,
+   "deploy": 0.8853000000000002,
+   "gain": 6.145443886097152
+  },
+  "learned selector conformal": {
+   "harm": 0.08310000000000002,
+   "deploy": 0.5054,
+   "gain": 5.461993299832495
+  },
+  "oracle": {
+   "harm": 0.0,
+   "deploy": NaN,
+   "gain": 8.425108877721943
+  }
+ },
+ "cifar_seen": {
+  "CAG conformal": {
+   "harm": 0.04814285714285713,
+   "deploy": 0.30428571428571427,
+   "gain": 4.746185714285715
+  },
+  "always best-on-cal": {
+   "harm": 0.575,
+   "deploy": 1.0,
+   "gain": -1.1492428571428572
+  },
+  "CAG+learned conformal": {
+   "harm": 0.07628571428571428,
+   "deploy": 0.49099999999999994,
+   "gain": 6.066042857142857
+  },
+  "learned selector plug-in": {
+   "harm": 0.06642857142857142,
+   "deploy": 0.485,
+   "gain": 6.113257142857143
+  },
+  "learned selector conformal": {
+   "harm": 0.07514285714285714,
+   "deploy": 0.4821428571428571,
+   "gain": 5.926185714285715
+  },
+  "oracle": {
+   "harm": 0.0,
+   "deploy": NaN,
+   "gain": 6.96377142857143
+  }
+ },
+ "cifar_heldout": {
+  "CAG conformal": {
+   "harm": 0.05,
+   "deploy": 0.3333333333333333,
+   "gain": 4.550999999999999
+  },
+  "always best-on-cal": {
+   "harm": 0.58,
+   "deploy": 1.0,
+   "gain": -1.740666666666667
+  },
+  "CAG+learned conformal": {
+   "harm": 0.07666666666666667,
+   "deploy": 0.4833333333333333,
+   "gain": 5.8483333333333345
+  },
+  "learned selector plug-in": {
+   "harm": 0.046666666666666676,
+   "deploy": 0.45999999999999996,
+   "gain": 6.1419999999999995
+  },
+  "learned selector conformal": {
+   "harm": 0.05666666666666667,
+   "deploy": 0.44666666666666666,
+   "gain": 5.519666666666667
+  },
+  "oracle": {
+   "harm": 0.0,
+   "deploy": NaN,
+   "gain": 6.892
+  }
+ }
+}

@@ -1,0 +1,510 @@
+{
+ "cifar|seen": {
+  "CAG conformal": {
+   "harm": 0.0587142857142857,
+   "deploy": 0.3764285714285714,
+   "gain": 4.973828571428571,
+   "se_gain": 0.14060204484807726
+  },
+  "conf conformal": {
+   "harm": 0.09557142857142856,
+   "deploy": 0.204,
+   "gain": -0.8289571428571427,
+   "se_gain": 0.09840439002656177
+  },
+  "atc conformal": {
+   "harm": 0.09499999999999996,
+   "deploy": 0.18557142857142853,
+   "gain": -0.9737,
+   "se_gain": 0.09851455810763424
+  },
+  "always best-on-cal": {
+   "harm": 0.5547142857142856,
+   "deploy": 1.0,
+   "gain": -1.3322857142857145,
+   "se_gain": 0.19335757956848276
+  },
+  "learned selector conformal": {
+   "harm": 0.06828571428571428,
+   "deploy": 0.4945714285714286,
+   "gain": 6.258185714285713,
+   "se_gain": 0.13917183246164366
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "deploy": 0.0,
+   "gain": 0.0,
+   "se_gain": 0.0
+  },
+  "oracle": {
+   "harm": 0.0,
+   "deploy": NaN,
+   "gain": 7.133214285714287,
+   "se_gain": 0.13261940027310554
+  },
+  "risk monitor (plug-in)": {
+   "harm": 0.12299999999999997,
+   "deploy": 0.23785714285714285,
+   "gain": -0.14754285714285717,
+   "se_gain": 0.06961294197470122
+  },
+  "Dis2 finite critic (plug-in)": {
+   "harm": 0.02971428571428571,
+   "deploy": 0.0977142857142857,
+   "gain": 0.5323285714285714,
+   "se_gain": 0.07546509035232217
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.07814285714285713,
+   "deploy": 0.34885714285714287,
+   "gain": 2.639285714285714,
+   "se_gain": 0.13430637908604143
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.09657142857142854,
+   "deploy": 0.29014285714285715,
+   "gain": 2.1973000000000003,
+   "se_gain": 0.1252266926400973
+  }
+ },
+ "cifar|heldout": {
+  "CAG conformal": {
+   "harm": 0.06166666666666667,
+   "deploy": 0.3508333333333333,
+   "gain": 4.815916666666666,
+   "se_gain": 0.8155544584765966,
+   "worst_group_harm": 0.15,
+   "groups_over_alpha": 3,
+   "n_groups": 15
+  },
+  "conf conformal": {
+   "harm": 0.10083333333333333,
+   "deploy": 0.19666666666666668,
+   "gain": -0.6990000000000001,
+   "se_gain": 0.322466763495592,
+   "worst_group_harm": 0.45,
+   "groups_over_alpha": 5,
+   "n_groups": 15
+  },
+  "atc conformal": {
+   "harm": 0.10250000000000001,
+   "deploy": 0.1816666666666667,
+   "gain": -0.86425,
+   "se_gain": 0.2958245878790086,
+   "worst_group_harm": 0.42500000000000004,
+   "groups_over_alpha": 5,
+   "n_groups": 15
+  },
+  "always best-on-cal": {
+   "harm": 0.58,
+   "deploy": 1.0,
+   "gain": -1.7406666666666666,
+   "se_gain": 1.2724546736217544,
+   "worst_group_harm": 1.0,
+   "groups_over_alpha": 15,
+   "n_groups": 15
+  },
+  "learned selector conformal": {
+   "harm": 0.08249999999999999,
+   "deploy": 0.48833333333333334,
+   "gain": 5.965999999999999,
+   "se_gain": 0.7815714179497175,
+   "worst_group_harm": 0.175,
+   "groups_over_alpha": 5,
+   "n_groups": 15
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "deploy": 0.0,
+   "gain": 0.0,
+   "se_gain": 0.0,
+   "worst_group_harm": 0.0,
+   "groups_over_alpha": 0,
+   "n_groups": 15
+  },
+  "oracle": {
+   "harm": 0.0,
+   "deploy": NaN,
+   "gain": 6.8919999999999995,
+   "se_gain": 0.8508446053028023,
+   "worst_group_harm": 0.0,
+   "groups_over_alpha": 0,
+   "n_groups": 15
+  },
+  "risk monitor (plug-in)": {
+   "harm": 0.15416666666666667,
+   "deploy": 0.2675,
+   "gain": -0.17458333333333328,
+   "se_gain": 0.2792564100207277,
+   "worst_group_harm": 0.6125,
+   "groups_over_alpha": 7,
+   "n_groups": 15
+  },
+  "Dis2 finite critic (plug-in)": {
+   "harm": 0.057499999999999996,
+   "deploy": 0.1466666666666667,
+   "gain": 0.5938333333333333,
+   "se_gain": 0.41023844807008636,
+   "worst_group_harm": 0.15,
+   "groups_over_alpha": 1,
+   "n_groups": 15
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.08333333333333334,
+   "deploy": 0.2824999999999999,
+   "gain": 2.239833333333333,
+   "se_gain": 0.44258801618611754,
+   "worst_group_harm": 0.4,
+   "groups_over_alpha": 3,
+   "n_groups": 15
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.09333333333333332,
+   "deploy": 0.23500000000000001,
+   "gain": 1.2484166666666663,
+   "se_gain": 0.5331998794675581,
+   "worst_group_harm": 0.18750000000000003,
+   "groups_over_alpha": 7,
+   "n_groups": 15
+  }
+ },
+ "digits|tta|seen": {
+  "CAG conformal": {
+   "harm": 0.0574,
+   "deploy": 0.43779999999999997,
+   "gain": 6.298559463986601,
+   "se_gain": 0.12360244941091605
+  },
+  "conf conformal": {
+   "harm": 0.10249999999999998,
+   "deploy": 0.2781,
+   "gain": 2.6556616415410383,
+   "se_gain": 0.09473093880974155
+  },
+  "atc conformal": {
+   "harm": 0.10200000000000001,
+   "deploy": 0.3091,
+   "gain": 3.0970686767169178,
+   "se_gain": 0.0978402859434735
+  },
+  "always best-on-cal": {
+   "harm": 0.22950000000000004,
+   "deploy": 1.0,
+   "gain": 6.792043551088778,
+   "se_gain": 0.1225374755475687
+  },
+  "learned selector conformal": {
+   "harm": 0.0836,
+   "deploy": 0.5607,
+   "gain": 6.402763819095477,
+   "se_gain": 0.12557140516522008
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.015600000000000001,
+   "deploy": 0.0251,
+   "gain": -0.0010217755443886099,
+   "se_gain": 0.00021806758229235204
+  },
+  "oracle": {
+   "harm": 0.0,
+   "deploy": NaN,
+   "gain": 8.139865996649917,
+   "se_gain": 0.12504674246635913
+  },
+  "risk monitor (plug-in)": {
+   "harm": 0.1693999999999999,
+   "deploy": 0.6241,
+   "gain": 3.521909547738694,
+   "se_gain": 0.0971006210804082
+  },
+  "Dis2 finite critic (plug-in)": {
+   "harm": 0.0795,
+   "deploy": 0.5653999999999999,
+   "gain": 6.536030150753768,
+   "se_gain": 0.12005837541832612
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.0926,
+   "deploy": 0.3681000000000001,
+   "gain": 3.5286767169179227,
+   "se_gain": 0.0995290935559386
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.0775,
+   "deploy": 0.5436,
+   "gain": 6.488090452261307,
+   "se_gain": 0.11882093323663567
+  }
+ },
+ "digits|tta|heldout": {
+  "CAG conformal": {
+   "harm": 0.08551336618876942,
+   "deploy": 0.48664609123219177,
+   "gain": 6.184873355197522,
+   "se_gain": 1.789409099484577,
+   "worst_group_harm": 0.32,
+   "groups_over_alpha": 4,
+   "n_groups": 16
+  },
+  "conf conformal": {
+   "harm": 0.12928010451492425,
+   "deploy": 0.3031666685491401,
+   "gain": 2.3162548186905028,
+   "se_gain": 1.2573470592690137,
+   "worst_group_harm": 0.56,
+   "groups_over_alpha": 6,
+   "n_groups": 16
+  },
+  "atc conformal": {
+   "harm": 0.13536689406945573,
+   "deploy": 0.3324551030089455,
+   "gain": 2.6774444071859755,
+   "se_gain": 1.3617578043118417,
+   "worst_group_harm": 0.56,
+   "groups_over_alpha": 6,
+   "n_groups": 16
+  },
+  "always best-on-cal": {
+   "harm": 0.24094785987871853,
+   "deploy": 1.0,
+   "gain": 6.796622277943436,
+   "se_gain": 1.8051080626137581,
+   "worst_group_harm": 0.65,
+   "groups_over_alpha": 12,
+   "n_groups": 16
+  },
+  "learned selector conformal": {
+   "harm": 0.08449502964268144,
+   "deploy": 0.5789213019437165,
+   "gain": 6.5608761974527985,
+   "se_gain": 1.7257773311916318,
+   "worst_group_harm": 0.32,
+   "groups_over_alpha": 4,
+   "n_groups": 16
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.011979166666666667,
+   "deploy": 0.01949404761904762,
+   "gain": -0.0007477865518066523,
+   "se_gain": 0.0010552557072018682,
+   "worst_group_harm": 0.06666666666666667,
+   "groups_over_alpha": 0,
+   "n_groups": 16
+  },
+  "oracle": {
+   "harm": 0.0,
+   "deploy": NaN,
+   "gain": 8.192873632315266,
+   "se_gain": 1.7777597999017112,
+   "worst_group_harm": 0.0,
+   "groups_over_alpha": 0,
+   "n_groups": 16
+  },
+  "risk monitor (plug-in)": {
+   "harm": 0.13142285498428763,
+   "deploy": 0.5220360173639348,
+   "gain": 3.132595053955493,
+   "se_gain": 1.4509882868445165,
+   "worst_group_harm": 0.2857142857142857,
+   "groups_over_alpha": 9,
+   "n_groups": 16
+  },
+  "Dis2 finite critic (plug-in)": {
+   "harm": 0.10621316627009227,
+   "deploy": 0.5954863495577443,
+   "gain": 6.527237689742179,
+   "se_gain": 1.7963104362827402,
+   "worst_group_harm": 0.32,
+   "groups_over_alpha": 6,
+   "n_groups": 16
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.10857291258797426,
+   "deploy": 0.36216905803540056,
+   "gain": 3.0504221046709543,
+   "se_gain": 1.4347911746189022,
+   "worst_group_harm": 0.45,
+   "groups_over_alpha": 6,
+   "n_groups": 16
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.10478459484152083,
+   "deploy": 0.566690053261448,
+   "gain": 6.450541377493103,
+   "se_gain": 1.8082552113740245,
+   "worst_group_harm": 0.25,
+   "groups_over_alpha": 6,
+   "n_groups": 16
+  }
+ },
+ "digits|replace|seen": {
+  "CAG conformal": {
+   "harm": 0.084,
+   "deploy": 0.48200000000000004,
+   "gain": 5.483835845896148,
+   "se_gain": 0.08376983510043103
+  },
+  "conf conformal": {
+   "harm": 0.06010000000000001,
+   "deploy": 0.17170000000000002,
+   "gain": 1.7354438860971524,
+   "se_gain": 0.08650575871490904
+  },
+  "atc conformal": {
+   "harm": 0.08860000000000003,
+   "deploy": 0.40559999999999996,
+   "gain": 3.580184254606365,
+   "se_gain": 0.0847344973098145
+  },
+  "always best-on-cal": {
+   "harm": 0.24970000000000003,
+   "deploy": 1.0,
+   "gain": 6.301189279731992,
+   "se_gain": 0.09230006180508513
+  },
+  "learned selector conformal": {
+   "harm": 0.08639999999999999,
+   "deploy": 0.53,
+   "gain": 5.785058626465661,
+   "se_gain": 0.10224738329146414
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "deploy": 0.006600000000000002,
+   "gain": 0.0011055276381909552,
+   "se_gain": 0.0001122264167629357
+  },
+  "oracle": {
+   "harm": 0.0,
+   "deploy": NaN,
+   "gain": 8.732043551088777,
+   "se_gain": 0.08491992071738266
+  },
+  "risk monitor (plug-in)": {
+   "harm": 0.1709,
+   "deploy": 0.6742,
+   "gain": 3.530016750418761,
+   "se_gain": 0.05794845398844177
+  },
+  "Dis2 finite critic (plug-in)": {
+   "harm": 0.2561,
+   "deploy": 0.9661000000000002,
+   "gain": 5.170251256281407,
+   "se_gain": 0.08817864307092946
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.0411,
+   "deploy": 0.2966,
+   "gain": 3.356582914572864,
+   "se_gain": 0.0722045453269248
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.0695,
+   "deploy": 0.2914,
+   "gain": 3.0205695142378555,
+   "se_gain": 0.07960504873367147
+  }
+ },
+ "digits|replace|heldout": {
+  "CAG conformal": {
+   "harm": 0.11775756315070832,
+   "deploy": 0.5515350378502656,
+   "gain": 5.240704309467043,
+   "se_gain": 1.2770079528841092,
+   "worst_group_harm": 0.47619047619047616,
+   "groups_over_alpha": 9,
+   "n_groups": 16
+  },
+  "conf conformal": {
+   "harm": 0.07214248378562896,
+   "deploy": 0.19754487816632027,
+   "gain": 1.705104994949716,
+   "se_gain": 1.1530350824189812,
+   "worst_group_harm": 0.4,
+   "groups_over_alpha": 4,
+   "n_groups": 16
+  },
+  "atc conformal": {
+   "harm": 0.13095483444273767,
+   "deploy": 0.47086980939329137,
+   "gain": 3.1778245328047827,
+   "se_gain": 1.1316550347129213,
+   "worst_group_harm": 0.47619047619047616,
+   "groups_over_alpha": 7,
+   "n_groups": 16
+  },
+  "always best-on-cal": {
+   "harm": 0.25762656810035844,
+   "deploy": 1.0,
+   "gain": 5.940725036960384,
+   "se_gain": 1.3632210574411785,
+   "worst_group_harm": 0.5714285714285714,
+   "groups_over_alpha": 12,
+   "n_groups": 16
+  },
+  "learned selector conformal": {
+   "harm": 0.11181344939409454,
+   "deploy": 0.5207869554631888,
+   "gain": 5.196885045481483,
+   "se_gain": 1.3645443890606808,
+   "worst_group_harm": 0.35,
+   "groups_over_alpha": 8,
+   "n_groups": 16
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "deploy": 0.007523148148148148,
+   "gain": 0.0012601588187852845,
+   "se_gain": 0.000930780746646644,
+   "worst_group_harm": 0.0,
+   "groups_over_alpha": 0,
+   "n_groups": 16
+  },
+  "oracle": {
+   "harm": 0.0,
+   "deploy": NaN,
+   "gain": 8.603835041278028,
+   "se_gain": 1.3718363012399466,
+   "worst_group_harm": 0.0,
+   "groups_over_alpha": 0,
+   "n_groups": 16
+  },
+  "risk monitor (plug-in)": {
+   "harm": 0.15093547320361836,
+   "deploy": 0.6063871883879,
+   "gain": 2.806710371014637,
+   "se_gain": 0.7917895520018969,
+   "worst_group_harm": 0.37037037037037035,
+   "groups_over_alpha": 9,
+   "n_groups": 16
+  },
+  "Dis2 finite critic (plug-in)": {
+   "harm": 0.2675440028161802,
+   "deploy": 0.9732638888888889,
+   "gain": 4.621859667511512,
+   "se_gain": 1.2647211967999772,
+   "worst_group_harm": 0.5714285714285714,
+   "groups_over_alpha": 12,
+   "n_groups": 16
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.060172064345451436,
+   "deploy": 0.3071197623314559,
+   "gain": 2.59705750369587,
+   "se_gain": 1.0116424854771218,
+   "worst_group_harm": 0.35,
+   "groups_over_alpha": 2,
+   "n_groups": 16
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.09011936763952894,
+   "deploy": 0.3320006770629399,
+   "gain": 2.685271074742944,
+   "se_gain": 0.9294872269161875,
+   "worst_group_harm": 0.2903225806451613,
+   "groups_over_alpha": 5,
+   "n_groups": 16
+  }
+ },
+ "_splits": 100
+}

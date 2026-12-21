@@ -1,0 +1,82 @@
+{
+ "imagenetv2_transfer|heldout": {
+  "_n": 5,
+  "_flagged": {
+   "0.05": 1.0,
+   "0.1": 1.0,
+   "0.2": 1.0
+  },
+  "CAG-blend": {
+   "harm": 0.7208333333333333,
+   "gain": -1.0466666666666669
+  },
+  "nested": {
+   "harm": 0.7395833333333333,
+   "gain": -0.8066666666666666
+  },
+  "nested v3": {
+   "harm": 0.7145833333333333,
+   "gain": -0.7383333333333334
+  },
+  "CAG-blend | abstain 0.05": {
+   "harm": 0.0,
+   "gain": 0.0
+  },
+  "nested | abstain 0.05": {
+   "harm": 0.0,
+   "gain": 0.0
+  },
+  "nested v3 | abstain 0.05": {
+   "harm": 0.0,
+   "gain": 0.0
+  },
+  "nested | fallback 0.05": {
+   "harm": 0.7208333333333333,
+   "gain": -1.0466666666666669
+  },
+  "nested v3 | fallback 0.05": {
+   "harm": 0.7208333333333333,
+   "gain": -1.0466666666666669
+  },
+  "CAG-blend | abstain 0.1": {
+   "harm": 0.0,
+   "gain": 0.0
+  },
+  "nested | abstain 0.1": {
+   "harm": 0.0,
+   "gain": 0.0
+  },
+  "nested v3 | abstain 0.1": {
+   "harm": 0.0,
+   "gain": 0.0
+  },
+  "nested | fallback 0.1": {
+   "harm": 0.7208333333333333,
+   "gain": -1.0466666666666669
+  },
+  "nested v3 | fallback 0.1": {
+   "harm": 0.7208333333333333,
+   "gain": -1.0466666666666669
+  },
+  "CAG-blend | abstain 0.2": {
+   "harm": 0.0,
+   "gain": 0.0
+  },
+  "nested | abstain 0.2": {
+   "harm": 0.0,
+   "gain": 0.0
+  },
+  "nested v3 | abstain 0.2": {
+   "harm": 0.0,
+   "gain": 0.0
+  },
+  "nested | fallback 0.2": {
+   "harm": 0.7208333333333333,
+   "gain": -1.0466666666666669
+  },
+  "nested v3 | fallback 0.2": {
+   "harm": 0.7208333333333333,
+   "gain": -1.0466666666666669
+  }
+ }
+}

@@ -1,0 +1,14 @@
+
+cifar_wild10|seen|N=160 (n=6)  corr(d, h): v2 deep 0.614, v3 pair 0.641
+  single v1              1.5 /  2.39  (+0.00 +- 0.00)
+  single v2 deep         3.2 /  2.90  (+0.51 +- 0.28)
+  nested v2 deep         2.4 /  3.17  (+0.78 +- 0.34)
+  single v3 pair         4.3 /  3.08  (+0.69 +- 0.31)
+  nested v3 pair         7.6 /  4.41  (+2.02 +- 0.46)
+
+cifar_wild10|seen|N=64 (n=6)  corr(d, h): v2 deep 0.586, v3 pair 0.616
+  single v1              2.4 /  1.96  (+0.00 +- 0.00)
+  single v2 deep         2.0 /  2.22  (+0.26 +- 0.17)
+  nested v2 deep         4.0 /  2.51  (+0.55 +- 0.21)
+  single v3 pair         2.4 /  2.33  (+0.38 +- 0.18)
+  nested v3 pair         4.8 /  3.18  (+1.22 +- 0.42)

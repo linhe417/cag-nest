@@ -1,0 +1,121 @@
+
+imagenetc_vit_10|heldout (n=30)
+  CAG-blend | marginal            10.0 /  3.59   worst group skewed|b>=64    12.0   groups > alpha 2
+  nested + gate | marginal         0.2 /  6.69   worst group uniform|b>=64    0.7   groups > alpha 0
+  nested + gate (v3) | marginal    0.0 /  6.85   worst group uniform|b<64     0.0   groups > alpha 0
+  CAG-blend | batch                9.2 /  3.67   worst group skewed|b<64     10.7   groups > alpha 1
+  nested + gate | batch            0.2 /  6.69   worst group uniform|b>=64    0.7   groups > alpha 0
+  nested + gate (v3) | batch       0.0 /  6.85   worst group uniform|b<64     0.0   groups > alpha 0
+  CAG-blend | batch x prior        6.7 /  4.43   worst group uniform|b>=64    8.0   groups > alpha 0
+  nested + gate | batch x prior    0.2 /  6.69   worst group uniform|b>=64    0.7   groups > alpha 0
+  nested + gate (v3) | batch x prior   0.0 /  6.85   worst group uniform|b<64     0.0   groups > alpha 0
+
+imagenetc_vit_10|seen|N=160 (n=20)
+  CAG-blend | marginal             5.4 /  4.89   worst group uniform|b>=64    7.4   groups > alpha 0
+  nested + gate | marginal         0.2 /  6.70   worst group uniform|b>=64    0.6   groups > alpha 0
+  nested + gate (v3) | marginal    0.0 /  6.86   worst group skewed|b>=64     0.1   groups > alpha 0
+  CAG-blend | batch                4.8 /  5.01   worst group uniform|b>=64    5.5   groups > alpha 0
+  nested + gate | batch            0.2 /  6.70   worst group uniform|b>=64    0.6   groups > alpha 0
+  nested + gate (v3) | batch       0.0 /  6.86   worst group skewed|b>=64     0.1   groups > alpha 0
+  CAG-blend | batch x prior        3.2 /  4.94   worst group uniform|b<64     3.9   groups > alpha 0
+  nested + gate | batch x prior    0.1 /  6.64   worst group uniform|b>=64    0.3   groups > alpha 0
+  nested + gate (v3) | batch x prior   0.0 /  6.83   worst group skewed|b>=64     0.1   groups > alpha 0
+
+imagenetc_vit_10|seen|N=20 (n=20)
+  CAG-blend | marginal             6.4 /  3.98   worst group uniform|b>=64    7.1   groups > alpha 0
+  nested + gate | marginal         1.8 /  5.23   worst group uniform|b>=64    4.5   groups > alpha 0
+  nested + gate (v3) | marginal    1.7 /  5.28   worst group uniform|b>=64    4.5   groups > alpha 0
+  CAG-blend | batch                0.0 /  0.00   worst group uniform|b<64     0.0   groups > alpha 0
+  nested + gate | batch            0.0 /  0.00   worst group uniform|b<64     0.0   groups > alpha 0
+  nested + gate (v3) | batch       0.0 /  0.00   worst group uniform|b<64     0.0   groups > alpha 0
+  CAG-blend | batch x prior        0.0 /  0.00   worst group uniform|b<64     0.0   groups > alpha 0
+  nested + gate | batch x prior    0.0 /  0.00   worst group uniform|b<64     0.0   groups > alpha 0
+  nested + gate (v3) | batch x prior   0.0 /  0.00   worst group uniform|b<64     0.0   groups > alpha 0
+
+imagenetc_vit_10|seen|N=240 (n=20)
+  CAG-blend | marginal             8.2 /  4.17   worst group skewed|b>=64    13.8   groups > alpha 1
+  nested + gate | marginal         0.0 /  6.67   worst group uniform|b<64     0.0   groups > alpha 0
+  nested + gate (v3) | marginal    0.0 /  6.88   worst group uniform|b<64     0.0   groups > alpha 0
+  CAG-blend | batch                7.5 /  4.35   worst group skewed|b>=64    11.6   groups > alpha 1
+  nested + gate | batch            0.0 /  6.67   worst group uniform|b<64     0.0   groups > alpha 0
+  nested + gate (v3) | batch       0.0 /  6.88   worst group uniform|b<64     0.0   groups > alpha 0
+  CAG-blend | batch x prior        7.2 /  4.32   worst group skewed|b>=64     9.7   groups > alpha 0
+  nested + gate | batch x prior    0.0 /  6.67   worst group uniform|b<64     0.0   groups > alpha 0
+  nested + gate (v3) | batch x prior   0.0 /  6.88   worst group uniform|b<64     0.0   groups > alpha 0
+
+imagenetc_vit_10|seen|N=64 (n=20)
+  CAG-blend | marginal             6.4 /  4.55   worst group uniform|b>=64    8.4   groups > alpha 0
+  nested + gate | marginal         0.7 /  6.46   worst group uniform|b>=64    1.8   groups > alpha 0
+  nested + gate (v3) | marginal    0.5 /  6.52   worst group skewed|b>=64     1.0   groups > alpha 0
+  CAG-blend | batch                3.4 /  4.42   worst group skewed|b<64      5.0   groups > alpha 0
+  nested + gate | batch            0.6 /  6.30   worst group uniform|b>=64    1.4   groups > alpha 0
+  nested + gate (v3) | batch       0.4 /  6.36   worst group skewed|b>=64     0.9   groups > alpha 0
+  CAG-blend | batch x prior        1.7 /  1.75   worst group uniform|b<64     2.9   groups > alpha 0
+  nested + gate | batch x prior    0.2 /  2.58   worst group skewed|b>=64     0.5   groups > alpha 0
+  nested + gate (v3) | batch x prior   0.1 /  2.57   worst group skewed|b>=64     0.3   groups > alpha 0
+
+imagenetc_vit_10|shift|batch 128->16 (n=5)
+  CAG-blend | marginal             4.4 /  5.29   worst group uniform|b<64     4.5   groups > alpha 0
+  nested + gate | marginal         0.0 /  7.21   worst group uniform|b<64     0.0   groups > alpha 0
+  nested + gate (v3) | marginal    0.0 /  7.36   worst group uniform|b<64     0.0   groups > alpha 0
+  CAG-blend | batch                0.0 /  0.00   worst group uniform|b<64     0.0   groups > alpha 0
+  nested + gate | batch            0.0 /  0.00   worst group uniform|b<64     0.0   groups > alpha 0
+  nested + gate (v3) | batch       0.0 /  0.00   worst group uniform|b<64     0.0   groups > alpha 0
+  CAG-blend | batch x prior        0.0 /  0.00   worst group uniform|b<64     0.0   groups > alpha 0
+  nested + gate | batch x prior    0.0 /  0.00   worst group uniform|b<64     0.0   groups > alpha 0
+  nested + gate (v3) | batch x prior   0.0 /  0.00   worst group uniform|b<64     0.0   groups > alpha 0
+
+imagenetc_vit_10|shift|batch 16->128 (n=5)
+  CAG-blend | marginal             9.7 /  3.74   worst group skewed|b>=64     9.9   groups > alpha 0
+  nested + gate | marginal         1.3 /  6.10   worst group uniform|b>=64    1.6   groups > alpha 0
+  nested + gate (v3) | marginal    0.3 /  6.26   worst group uniform|b>=64    0.3   groups > alpha 0
+  CAG-blend | batch                0.0 /  0.00   worst group uniform|b>=64    0.0   groups > alpha 0
+  nested + gate | batch            0.0 /  0.00   worst group uniform|b>=64    0.0   groups > alpha 0
+  nested + gate (v3) | batch       0.0 /  0.00   worst group uniform|b>=64    0.0   groups > alpha 0
+  CAG-blend | batch x prior        0.0 /  0.00   worst group uniform|b>=64    0.0   groups > alpha 0
+  nested + gate | batch x prior    0.0 /  0.00   worst group uniform|b>=64    0.0   groups > alpha 0
+  nested + gate (v3) | batch x prior   0.0 /  0.00   worst group uniform|b>=64    0.0   groups > alpha 0
+
+imagenetc_vit_10|shift|prior skew-covered A->B (n=5)
+  CAG-blend | marginal            13.1 /  2.83   worst group skewed|b>=64    15.4   groups > alpha 2
+  nested + gate | marginal         0.0 /  7.65   worst group skewed|b<64      0.0   groups > alpha 0
+  nested + gate (v3) | marginal    0.0 /  7.80   worst group skewed|b<64      0.0   groups > alpha 0
+  CAG-blend | batch               10.3 /  3.75   worst group skewed|b>=64    11.4   groups > alpha 1
+  nested + gate | batch            0.0 /  7.65   worst group skewed|b<64      0.0   groups > alpha 0
+  nested + gate (v3) | batch       0.0 /  7.80   worst group skewed|b<64      0.0   groups > alpha 0
+  CAG-blend | batch x prior        5.1 /  5.11   worst group skewed|b>=64     6.3   groups > alpha 0
+  nested + gate | batch x prior    0.0 /  7.65   worst group skewed|b<64      0.0   groups > alpha 0
+  nested + gate (v3) | batch x prior   0.0 /  7.80   worst group skewed|b<64      0.0   groups > alpha 0
+
+imagenetc_vit_10|shift|prior skew-covered B->A (n=5)
+  CAG-blend | marginal             5.5 /  5.11   worst group skewed|b>=64     6.5   groups > alpha 0
+  nested + gate | marginal         0.2 /  6.15   worst group skewed|b>=64     0.5   groups > alpha 0
+  nested + gate (v3) | marginal    0.0 /  6.35   worst group skewed|b<64      0.0   groups > alpha 0
+  CAG-blend | batch                3.8 /  5.40   worst group skewed|b>=64     4.0   groups > alpha 0
+  nested + gate | batch            0.2 /  6.15   worst group skewed|b>=64     0.5   groups > alpha 0
+  nested + gate (v3) | batch       0.0 /  6.35   worst group skewed|b<64      0.0   groups > alpha 0
+  CAG-blend | batch x prior        3.2 /  5.46   worst group skewed|b>=64     4.5   groups > alpha 0
+  nested + gate | batch x prior    0.2 /  6.15   worst group skewed|b>=64     0.5   groups > alpha 0
+  nested + gate (v3) | batch x prior   0.0 /  6.35   worst group skewed|b<64      0.0   groups > alpha 0
+
+imagenetc_vit_10|shift|prior uniform->skewed (n=5)
+  CAG-blend | marginal             5.1 /  5.28   worst group skewed|b>=64     6.1   groups > alpha 0
+  nested + gate | marginal         4.0 /  5.58   worst group skewed|b>=64     7.2   groups > alpha 0
+  nested + gate (v3) | marginal    1.6 /  5.77   worst group skewed|b>=64     3.2   groups > alpha 0
+  CAG-blend | batch                5.6 /  4.93   worst group skewed|b>=64     6.4   groups > alpha 0
+  nested + gate | batch            4.0 /  5.58   worst group skewed|b>=64     7.2   groups > alpha 0
+  nested + gate (v3) | batch       1.6 /  5.77   worst group skewed|b>=64     3.2   groups > alpha 0
+  CAG-blend | batch x prior        5.1 /  5.35   worst group skewed|b>=64     5.9   groups > alpha 0
+  nested + gate | batch x prior    4.0 /  5.58   worst group skewed|b>=64     7.2   groups > alpha 0
+  nested + gate (v3) | batch x prior   1.6 /  5.77   worst group skewed|b>=64     3.2   groups > alpha 0
+
+imagenetc_vit_10|shift|severity low->high (n=5)
+  CAG-blend | marginal            17.2 /  4.59   worst group skewed|b>=64    21.3   groups > alpha 4
+  nested + gate | marginal         0.2 / 10.06   worst group skewed|b>=64     0.7   groups > alpha 0
+  nested + gate (v3) | marginal    0.2 / 10.20   worst group uniform|b<64     0.7   groups > alpha 0
+  CAG-blend | batch               13.2 /  5.58   worst group skewed|b<64     18.0   groups > alpha 3
+  nested + gate | batch            0.2 / 10.06   worst group skewed|b>=64     0.7   groups > alpha 0
+  nested + gate (v3) | batch       0.2 / 10.20   worst group uniform|b<64     0.7   groups > alpha 0
+  CAG-blend | batch x prior       12.2 /  5.89   worst group skewed|b<64     15.3   groups > alpha 2
+  nested + gate | batch x prior    0.2 / 10.06   worst group skewed|b>=64     0.7   groups > alpha 0
+  nested + gate (v3) | batch x prior   0.2 / 10.20   worst group uniform|b<64     0.7   groups > alpha 0

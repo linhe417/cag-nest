@@ -1,0 +1,60 @@
+
+continual_cifar10|heldout (n=30) flagged {0.05: 0.2654166666666667, 0.1: 0.3633333333333333, 0.2: 0.48625000000000007}
+  CAG-blend 4.7/15.43
+  nested 2.0/18.48
+  nested v3 2.3/18.48
+  CAG-blend | abstain 0.05 4.6/7.54
+  nested | abstain 0.05 1.9/9.93
+  nested v3 | abstain 0.05 2.0/9.94
+  nested | fallback 0.05 2.0/17.82
+  nested v3 | fallback 0.05 2.1/17.82
+  CAG-blend | abstain 0.1 4.4/5.41
+  nested | abstain 0.1 1.7/7.57
+  nested v3 | abstain 0.1 1.8/7.58
+  nested | fallback 0.1 1.9/17.58
+  nested v3 | fallback 0.1 2.0/17.59
+  CAG-blend | abstain 0.2 3.7/3.64
+  nested | abstain 0.2 1.1/5.44
+  nested v3 | abstain 0.2 1.2/5.44
+  nested | fallback 0.2 2.0/17.22
+  nested v3 | fallback 0.2 2.2/17.22
+
+continual_cifar10|seen|N=150 (n=20) flagged {0.05: 0.1795238095238095, 0.1: 0.23933333333333331, 0.2: 0.3395714285714285}
+  CAG-blend 7.4/15.36
+  nested 2.3/18.48
+  nested v3 2.2/18.50
+  CAG-blend | abstain 0.05 5.7/11.99
+  nested | abstain 0.05 1.8/14.53
+  nested v3 | abstain 0.05 1.7/14.55
+  nested | fallback 0.05 3.6/17.90
+  nested v3 | fallback 0.05 3.5/17.92
+  CAG-blend | abstain 0.1 5.3/10.90
+  nested | abstain 0.1 1.6/13.26
+  nested v3 | abstain 0.1 1.6/13.28
+  nested | fallback 0.1 3.8/17.72
+  nested v3 | fallback 0.1 3.7/17.74
+  CAG-blend | abstain 0.2 4.4/9.19
+  nested | abstain 0.2 1.4/11.26
+  nested v3 | abstain 0.2 1.4/11.27
+  nested | fallback 0.2 4.4/17.42
+  nested v3 | fallback 0.2 4.4/17.44
+
+continual_cifar10|seen|N=60 (n=20) flagged {0.05: 0.3132456140350877, 0.1: 0.3455701754385965, 0.2: 0.3906578947368421}
+  CAG-blend 4.5/15.17
+  nested 2.3/18.25
+  nested v3 2.2/18.27
+  CAG-blend | abstain 0.05 3.4/10.02
+  nested | abstain 0.05 1.5/12.14
+  nested v3 | abstain 0.05 1.5/12.15
+  nested | fallback 0.05 2.6/17.29
+  nested v3 | fallback 0.05 2.6/17.29
+  CAG-blend | abstain 0.1 3.3/9.16
+  nested | abstain 0.1 1.4/11.21
+  nested v3 | abstain 0.1 1.4/11.22
+  nested | fallback 0.1 2.7/17.22
+  nested v3 | fallback 0.1 2.6/17.22
+  CAG-blend | abstain 0.2 3.1/8.11
+  nested | abstain 0.2 1.3/10.04
+  nested v3 | abstain 0.2 1.3/10.05
+  nested | fallback 0.2 2.8/17.09
+  nested v3 | fallback 0.2 2.7/17.10

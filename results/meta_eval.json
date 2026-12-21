@@ -1,0 +1,2478 @@
+{
+ "iid|tta|consensus|alpha=0.05": {
+  "CAG conformal": {
+   "harm": 0.033,
+   "deploy": 0.35303999999999996,
+   "gain": 6.161453936348409
+  },
+  "CAG fixed G=1.0": {
+   "harm": 0.01726,
+   "deploy": 0.23812,
+   "gain": 5.605795644891122
+  },
+  "CAG fixed G=1.5": {
+   "harm": 0.0,
+   "deploy": 0.11628,
+   "gain": 3.9422278056951425
+  },
+  "CAG fixed G=2.0": {
+   "harm": 0.0,
+   "deploy": 0.06654,
+   "gain": 2.5047202680067002
+  },
+  "conf conformal": {
+   "harm": 0.0488,
+   "deploy": 0.15865999999999997,
+   "gain": 1.674994974874372
+  },
+  "conf plug-in": {
+   "harm": 0.26764,
+   "deploy": 0.88974,
+   "gain": 4.606288107202681
+  },
+  "atc conformal": {
+   "harm": 0.04832000000000001,
+   "deploy": 0.177,
+   "gain": 2.3465125628140706
+  },
+  "atc plug-in": {
+   "harm": 0.26418,
+   "deploy": 0.8801000000000001,
+   "gain": 4.592747068676717
+  },
+  "always best-on-cal": {
+   "harm": 0.23194,
+   "deploy": 1.0,
+   "gain": 6.819795644891123
+  },
+  "oracle": {
+   "harm": 0.0,
+   "deploy": NaN,
+   "gain": 8.181882747068677
+  },
+  "_gamma_hat_median": 0.8678748167751339
+ },
+ "iid|tta|consensus|alpha=0.1": {
+  "CAG conformal": {
+   "harm": 0.0587,
+   "deploy": 0.44342,
+   "gain": 6.347149078726969
+  },
+  "CAG fixed G=1.0": {
+   "harm": 0.016120000000000002,
+   "deploy": 0.23786000000000002,
+   "gain": 5.574716917922948
+  },
+  "CAG fixed G=1.5": {
+   "harm": 0.0,
+   "deploy": 0.11668000000000002,
+   "gain": 3.918355108877722
+  },
+  "CAG fixed G=2.0": {
+   "harm": 0.0,
+   "deploy": 0.06654,
+   "gain": 2.471061976549414
+  },
+  "conf conformal": {
+   "harm": 0.09740000000000001,
+   "deploy": 0.26816,
+   "gain": 2.5941273031825793
+  },
+  "conf plug-in": {
+   "harm": 0.26832,
+   "deploy": 0.88992,
+   "gain": 4.596710217755444
+  },
+  "atc conformal": {
+   "harm": 0.0961,
+   "deploy": 0.2964,
+   "gain": 3.020713567839196
+  },
+  "atc plug-in": {
+   "harm": 0.26470000000000005,
+   "deploy": 0.8789,
+   "gain": 4.5739832495812385
+  },
+  "always best-on-cal": {
+   "harm": 0.23008,
+   "deploy": 1.0,
+   "gain": 6.819031825795644
+  },
+  "oracle": {
+   "harm": 0.0,
+   "deploy": NaN,
+   "gain": 8.154398659966498
+  },
+  "_gamma_hat_median": 0.7546572428965348
+ },
+ "iid|tta|consensus|alpha=0.2": {
+  "CAG conformal": {
+   "harm": 0.15452000000000002,
+   "deploy": 0.6046400000000001,
+   "gain": 6.034010050251256
+  },
+  "CAG fixed G=1.0": {
+   "harm": 0.01658,
+   "deploy": 0.23707999999999999,
+   "gain": 5.567296482412061
+  },
+  "CAG fixed G=1.5": {
+   "harm": 0.0,
+   "deploy": 0.11526000000000002,
+   "gain": 3.888281407035176
+  },
+  "CAG fixed G=2.0": {
+   "harm": 0.0,
+   "deploy": 0.06638,
+   "gain": 2.472365159128978
+  },
+  "conf conformal": {
+   "harm": 0.18042000000000002,
+   "deploy": 0.5749,
+   "gain": 3.9266365159128975
+  },
+  "conf plug-in": {
+   "harm": 0.26588,
+   "deploy": 0.89174,
+   "gain": 4.62014405360134
+  },
+  "atc conformal": {
+   "harm": 0.17551999999999998,
+   "deploy": 0.5950799999999999,
+   "gain": 3.81571189279732
+  },
+  "atc plug-in": {
+   "harm": 0.26277999999999996,
+   "deploy": 0.8820800000000002,
+   "gain": 4.604137353433837
+  },
+  "always best-on-cal": {
+   "harm": 0.22724,
+   "deploy": 1.0,
+   "gain": 6.8126365159128985
+  },
+  "oracle": {
+   "harm": 0.0,
+   "deploy": NaN,
+   "gain": 8.151276381909549
+  },
+  "_gamma_hat_median": 0.656209332553728
+ },
+ "iid|tta|conf0|alpha=0.05": {
+  "CAG conformal": {
+   "harm": 0.03704,
+   "deploy": 0.23644,
+   "gain": 4.73731323283082
+  },
+  "CAG fixed G=1.0": {
+   "harm": 0.03948,
+   "deploy": 0.267,
+   "gain": 5.2561842546063655
+  },
+  "CAG fixed G=1.5": {
+   "harm": 0.0034400000000000003,
+   "deploy": 0.06434000000000001,
+   "gain": 2.468854271356784
+  },
+  "CAG fixed G=2.0": {
+   "harm": 0.0034400000000000003,
+   "deploy": 0.0034400000000000003,
+   "gain": -0.00576214405360134
+  },
+  "conf conformal": {
+   "harm": 0.049,
+   "deploy": 0.16332,
+   "gain": 1.7661976549413736
+  },
+  "conf plug-in": {
+   "harm": 0.26448,
+   "deploy": 0.8910000000000001,
+   "gain": 4.680710217755444
+  },
+  "atc conformal": {
+   "harm": 0.04822,
+   "deploy": 0.17944,
+   "gain": 2.408291457286432
+  },
+  "atc plug-in": {
+   "harm": 0.26134,
+   "deploy": 0.88074,
+   "gain": 4.656733668341709
+  },
+  "always best-on-cal": {
+   "harm": 0.22664,
+   "deploy": 1.0,
+   "gain": 6.859983249581239
+  },
+  "oracle": {
+   "harm": 0.0,
+   "deploy": NaN,
+   "gain": 8.214294807370184
+  },
+  "_gamma_hat_median": 1.0703309888682548
+ },
+ "iid|tta|conf0|alpha=0.1": {
+  "CAG conformal": {
+   "harm": 0.07538000000000002,
+   "deploy": 0.34782,
+   "gain": 5.34241541038526
+  },
+  "CAG fixed G=1.0": {
+   "harm": 0.039939999999999996,
+   "deploy": 0.26694,
+   "gain": 5.298948073701842
+  },
+  "CAG fixed G=1.5": {
+   "harm": 0.00318,
+   "deploy": 0.06772,
+   "gain": 2.6027738693467337
+  },
+  "CAG fixed G=2.0": {
+   "harm": 0.00318,
+   "deploy": 0.00318,
+   "gain": -0.0053266331658291454
+  },
+  "conf conformal": {
+   "harm": 0.09914000000000002,
+   "deploy": 0.26934,
+   "gain": 2.5797018425460636
+  },
+  "conf plug-in": {
+   "harm": 0.26771999999999996,
+   "deploy": 0.88848,
+   "gain": 4.581845896147404
+  },
+  "atc conformal": {
+   "harm": 0.0951,
+   "deploy": 0.29496,
+   "gain": 2.99755108877722
+  },
+  "atc plug-in": {
+   "harm": 0.26436000000000004,
+   "deploy": 0.8783200000000001,
+   "gain": 4.565561139028476
+  },
+  "always best-on-cal": {
+   "harm": 0.23072000000000004,
+   "deploy": 1.0,
+   "gain": 6.8617420435510885
+  },
+  "oracle": {
+   "harm": 0.0,
+   "deploy": NaN,
+   "gain": 8.209333333333333
+  },
+  "_gamma_hat_median": 0.9980778753298714
+ },
+ "iid|tta|conf0|alpha=0.2": {
+  "CAG conformal": {
+   "harm": 0.17210000000000003,
+   "deploy": 0.55742,
+   "gain": 5.481139028475711
+  },
+  "CAG fixed G=1.0": {
+   "harm": 0.040060000000000005,
+   "deploy": 0.26598,
+   "gain": 5.2073668341708546
+  },
+  "CAG fixed G=1.5": {
+   "harm": 0.0033000000000000004,
+   "deploy": 0.06531999999999999,
+   "gain": 2.4935108877721945
+  },
+  "CAG fixed G=2.0": {
+   "harm": 0.0033000000000000004,
+   "deploy": 0.0033000000000000004,
+   "gain": -0.005527638190954773
+  },
+  "conf conformal": {
+   "harm": 0.18066000000000002,
+   "deploy": 0.5736,
+   "gain": 3.899614740368509
+  },
+  "conf plug-in": {
+   "harm": 0.26668000000000003,
+   "deploy": 0.88948,
+   "gain": 4.614452261306533
+  },
+  "atc conformal": {
+   "harm": 0.17554,
+   "deploy": 0.59274,
+   "gain": 3.7957118927973204
+  },
+  "atc plug-in": {
+   "harm": 0.26332000000000005,
+   "deploy": 0.8795599999999999,
+   "gain": 4.595182579564489
+  },
+  "always best-on-cal": {
+   "harm": 0.22610000000000002,
+   "deploy": 1.0,
+   "gain": 6.820157453936348
+  },
+  "oracle": {
+   "harm": 0.0,
+   "deploy": NaN,
+   "gain": 8.144536013400336
+  },
+  "_gamma_hat_median": 0.8092885866036033
+ },
+ "holdout|tta": {
+  "per_family": {
+   "noise": {
+    "CAG conformal": {
+     "harm": 0.08571428571428572,
+     "deploy": 0.6571428571428571,
+     "gain": 6.006221584111031
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.0,
+     "deploy": 0.2,
+     "gain": 4.197176357980378
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.05714285714285714,
+     "gain": 2.2828427853553483
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf conformal": {
+     "harm": 0.02857142857142857,
+     "deploy": 0.14285714285714285,
+     "gain": 1.9813352476669062
+    },
+    "conf plug-in": {
+     "harm": 0.22857142857142856,
+     "deploy": 0.8,
+     "gain": 3.732950466618809
+    },
+    "atc conformal": {
+     "harm": 0.05714285714285714,
+     "deploy": 0.2,
+     "gain": 2.1440536013400338
+    },
+    "atc plug-in": {
+     "harm": 0.22857142857142856,
+     "deploy": 0.7714285714285715,
+     "gain": 3.531945441493181
+    },
+    "always best-on-cal": {
+     "harm": 0.2,
+     "deploy": 1.0,
+     "gain": 6.030150753768844
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 7.3462550849485515
+    },
+    "_gamma_hat": 0.7546572428965348,
+    "_n_test": 35
+   },
+   "speckle": {
+    "CAG conformal": {
+     "harm": 0.0,
+     "deploy": 0.17647058823529413,
+     "gain": 4.158045127598778
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.0,
+     "deploy": 0.058823529411764705,
+     "gain": 4.0201005025125625
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.058823529411764705,
+     "gain": 4.0201005025125625
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf conformal": {
+     "harm": 0.11764705882352941,
+     "deploy": 0.17647058823529413,
+     "gain": 3.281111439550695
+    },
+    "conf plug-in": {
+     "harm": 0.23529411764705882,
+     "deploy": 0.7058823529411765,
+     "gain": 3.951128189969455
+    },
+    "atc conformal": {
+     "harm": 0.11764705882352941,
+     "deploy": 0.17647058823529413,
+     "gain": 3.281111439550695
+    },
+    "atc plug-in": {
+     "harm": 0.23529411764705882,
+     "deploy": 0.7058823529411765,
+     "gain": 3.951128189969455
+    },
+    "always best-on-cal": {
+     "harm": 0.17647058823529413,
+     "deploy": 1.0,
+     "gain": 5.222189378263868
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 6.256774066410483
+    },
+    "_gamma_hat": 0.7546572428965348,
+    "_n_test": 17
+   },
+   "saltpepper": {
+    "CAG conformal": {
+     "harm": 0.04,
+     "deploy": 0.36,
+     "gain": 1.661641541038526
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.0,
+     "deploy": 0.12,
+     "gain": 1.0184254606365157
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf conformal": {
+     "harm": 0.0,
+     "deploy": 0.04,
+     "gain": 0.254606365159129
+    },
+    "conf plug-in": {
+     "harm": 0.08,
+     "deploy": 0.72,
+     "gain": 2.6934673366834168
+    },
+    "atc conformal": {
+     "harm": 0.0,
+     "deploy": 0.04,
+     "gain": 0.254606365159129
+    },
+    "atc plug-in": {
+     "harm": 0.08,
+     "deploy": 0.64,
+     "gain": 2.1239530988274704
+    },
+    "always best-on-cal": {
+     "harm": 0.08,
+     "deploy": 1.0,
+     "gain": 2.7068676716917923
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 3.7453936348408714
+    },
+    "_gamma_hat": 0.7546572428965348,
+    "_n_test": 25
+   },
+   "blur": {
+    "CAG conformal": {
+     "harm": 0.0,
+     "deploy": 0.4583333333333333,
+     "gain": 9.519821328866556
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.0,
+     "deploy": 0.20833333333333334,
+     "gain": 7.167783361250697
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.08333333333333333,
+     "gain": 3.30820770519263
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.08333333333333333,
+     "gain": 3.30820770519263
+    },
+    "conf conformal": {
+     "harm": 0.08333333333333333,
+     "deploy": 0.5833333333333334,
+     "gain": 4.808766052484645
+    },
+    "conf plug-in": {
+     "harm": 0.20833333333333334,
+     "deploy": 0.9166666666666666,
+     "gain": 6.958403126744836
+    },
+    "atc conformal": {
+     "harm": 0.08333333333333333,
+     "deploy": 0.5833333333333334,
+     "gain": 4.808766052484645
+    },
+    "atc plug-in": {
+     "harm": 0.20833333333333334,
+     "deploy": 0.9166666666666666,
+     "gain": 6.958403126744836
+    },
+    "always best-on-cal": {
+     "harm": 0.20833333333333334,
+     "deploy": 1.0,
+     "gain": 10.196817420435512
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 10.824958123953099
+    },
+    "_gamma_hat": 0.7546572428965348,
+    "_n_test": 24
+   },
+   "contrast": {
+    "CAG conformal": {
+     "harm": 0.03333333333333333,
+     "deploy": 0.7333333333333333,
+     "gain": 17.308766052484646
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.0,
+     "deploy": 0.4666666666666667,
+     "gain": 15.466219988833055
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.43333333333333335,
+     "gain": 15.309882747068675
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.2,
+     "gain": 7.057509771077611
+    },
+    "conf conformal": {
+     "harm": 0.1,
+     "deploy": 0.8333333333333334,
+     "gain": 16.359575656058066
+    },
+    "conf plug-in": {
+     "harm": 0.1,
+     "deploy": 1.0,
+     "gain": 16.510329424902288
+    },
+    "atc conformal": {
+     "harm": 0.1,
+     "deploy": 0.9,
+     "gain": 16.44891122278057
+    },
+    "atc plug-in": {
+     "harm": 0.1,
+     "deploy": 1.0,
+     "gain": 16.510329424902288
+    },
+    "always best-on-cal": {
+     "harm": 0.06666666666666667,
+     "deploy": 1.0,
+     "gain": 17.632607481853714
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 18.5036292573981
+    },
+    "_gamma_hat": 0.7546572428965348,
+    "_n_test": 30
+   },
+   "brightness": {
+    "CAG conformal": {
+     "harm": 0.037037037037037035,
+     "deploy": 0.8888888888888888,
+     "gain": 25.404801786711335
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.037037037037037035,
+     "deploy": 0.8148148148148148,
+     "gain": 24.89608536509709
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.5185185185185185,
+     "gain": 19.219554562938146
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.18518518518518517,
+     "gain": 9.020410695452572
+    },
+    "conf conformal": {
+     "harm": 0.0,
+     "deploy": 0.2962962962962963,
+     "gain": 11.439915627520318
+    },
+    "conf plug-in": {
+     "harm": 0.0,
+     "deploy": 0.8888888888888888,
+     "gain": 22.141572057819968
+    },
+    "atc conformal": {
+     "harm": 0.0,
+     "deploy": 0.4074074074074074,
+     "gain": 14.678329921210992
+    },
+    "atc plug-in": {
+     "harm": 0.0,
+     "deploy": 0.9259259259259259,
+     "gain": 22.75575407903716
+    },
+    "always best-on-cal": {
+     "harm": 0.037037037037037035,
+     "deploy": 1.0,
+     "gain": 25.40480178671134
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 26.775854581549723
+    },
+    "_gamma_hat": 0.7546572428965348,
+    "_n_test": 27
+   },
+   "gamma": {
+    "CAG conformal": {
+     "harm": 0.03333333333333333,
+     "deploy": 0.4,
+     "gain": 3.6906756002233387
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.0,
+     "deploy": 0.13333333333333333,
+     "gain": 2.3729759910664434
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.1,
+     "gain": 2.1273031825795643
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.03333333333333333,
+     "gain": 1.0161920714684534
+    },
+    "conf conformal": {
+     "harm": 0.06666666666666667,
+     "deploy": 0.2,
+     "gain": 1.9709659408151874
+    },
+    "conf plug-in": {
+     "harm": 0.23333333333333334,
+     "deploy": 1.0,
+     "gain": 4.0033500837520934
+    },
+    "atc conformal": {
+     "harm": 0.03333333333333333,
+     "deploy": 0.2,
+     "gain": 2.4790619765494135
+    },
+    "atc plug-in": {
+     "harm": 0.23333333333333334,
+     "deploy": 1.0,
+     "gain": 4.0033500837520934
+    },
+    "always best-on-cal": {
+     "harm": 0.16666666666666666,
+     "deploy": 1.0,
+     "gain": 4.2881072026800675
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 4.796203238414294
+    },
+    "_gamma_hat": 0.7546572428965348,
+    "_n_test": 30
+   },
+   "posterize": {
+    "CAG conformal": {
+     "harm": 0.05,
+     "deploy": 0.15,
+     "gain": 1.3819095477386933
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.05,
+     "deploy": 0.1,
+     "gain": 1.0301507537688441
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf conformal": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf plug-in": {
+     "harm": 0.2,
+     "deploy": 0.65,
+     "gain": 1.2981574539363483
+    },
+    "atc conformal": {
+     "harm": 0.0,
+     "deploy": 0.05,
+     "gain": 0.3601340033500838
+    },
+    "atc plug-in": {
+     "harm": 0.15,
+     "deploy": 0.6,
+     "gain": 1.2981574539363483
+    },
+    "always best-on-cal": {
+     "harm": 0.35,
+     "deploy": 1.0,
+     "gain": 1.9765494137353432
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 2.8559463986599662
+    },
+    "_gamma_hat": 0.8092885866036033,
+    "_n_test": 20
+   },
+   "pixelate": {
+    "CAG conformal": {
+     "harm": 0.32,
+     "deploy": 0.68,
+     "gain": 1.3735343383584593
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.2,
+     "deploy": 0.48,
+     "gain": 1.6415410385259634
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.04,
+     "deploy": 0.16,
+     "gain": 2.351758793969849
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf conformal": {
+     "harm": 0.56,
+     "deploy": 0.92,
+     "gain": -3.8525963149078724
+    },
+    "conf plug-in": {
+     "harm": 0.56,
+     "deploy": 0.96,
+     "gain": -3.5778894472361813
+    },
+    "atc conformal": {
+     "harm": 0.56,
+     "deploy": 0.88,
+     "gain": -4.11390284757119
+    },
+    "atc plug-in": {
+     "harm": 0.56,
+     "deploy": 1.0,
+     "gain": -2.9145728643216087
+    },
+    "always best-on-cal": {
+     "harm": 0.32,
+     "deploy": 1.0,
+     "gain": 2.2244556113902854
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 6.780569514237856
+    },
+    "_gamma_hat": 0.8092885866036033,
+    "_n_test": 25
+   },
+   "cutout": {
+    "CAG conformal": {
+     "harm": 0.08571428571428572,
+     "deploy": 0.2,
+     "gain": 0.5264417324718832
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.0,
+     "deploy": 0.02857142857142857,
+     "gain": 0.8231634362287629
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.02857142857142857,
+     "gain": 0.8231634362287629
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf conformal": {
+     "harm": 0.05714285714285714,
+     "deploy": 0.08571428571428572,
+     "gain": 0.05264417324718837
+    },
+    "conf plug-in": {
+     "harm": 0.2857142857142857,
+     "deploy": 0.9428571428571428,
+     "gain": 0.4785833931562574
+    },
+    "atc conformal": {
+     "harm": 0.02857142857142857,
+     "deploy": 0.05714285714285714,
+     "gain": 0.5216558985403208
+    },
+    "atc plug-in": {
+     "harm": 0.2857142857142857,
+     "deploy": 0.9428571428571428,
+     "gain": 0.4785833931562574
+    },
+    "always best-on-cal": {
+     "harm": 0.2571428571428571,
+     "deploy": 1.0,
+     "gain": 1.2634601579325195
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 2.483847810480976
+    },
+    "_gamma_hat": 0.7546572428965348,
+    "_n_test": 35
+   },
+   "shift_x": {
+    "CAG conformal": {
+     "harm": 0.12903225806451613,
+     "deploy": 0.4838709677419355,
+     "gain": 1.8047225374182736
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.03225806451612903,
+     "deploy": 0.16129032258064516,
+     "gain": 1.1184957043280919
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf conformal": {
+     "harm": 0.3225806451612903,
+     "deploy": 0.3870967741935484,
+     "gain": -1.2265629221375696
+    },
+    "conf plug-in": {
+     "harm": 0.6451612903225806,
+     "deploy": 0.9354838709677419,
+     "gain": -1.8263359809801698
+    },
+    "atc conformal": {
+     "harm": 0.25806451612903225,
+     "deploy": 0.2903225806451613,
+     "gain": -1.2968066137137297
+    },
+    "atc plug-in": {
+     "harm": 0.6451612903225806,
+     "deploy": 0.9032258064516129,
+     "gain": -2.080293942832442
+    },
+    "always best-on-cal": {
+     "harm": 0.4838709677419355,
+     "deploy": 1.0,
+     "gain": 1.507537688442211
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 3.436537526341385
+    },
+    "_gamma_hat": 0.7546572428965348,
+    "_n_test": 31
+   },
+   "shift_y": {
+    "CAG conformal": {
+     "harm": 0.09523809523809523,
+     "deploy": 0.3333333333333333,
+     "gain": 0.9491903964265772
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.0,
+     "deploy": 0.09523809523809523,
+     "gain": 0.9731195660843902
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf conformal": {
+     "harm": 0.23809523809523808,
+     "deploy": 0.2857142857142857,
+     "gain": -0.20738613703437822
+    },
+    "conf plug-in": {
+     "harm": 0.5238095238095238,
+     "deploy": 0.9047619047619048,
+     "gain": 0.0319055595437505
+    },
+    "atc conformal": {
+     "harm": 0.3333333333333333,
+     "deploy": 0.42857142857142855,
+     "gain": -0.11964584828906438
+    },
+    "atc plug-in": {
+     "harm": 0.5238095238095238,
+     "deploy": 0.9047619047619048,
+     "gain": 0.0319055595437505
+    },
+    "always best-on-cal": {
+     "harm": 0.42857142857142855,
+     "deploy": 1.0,
+     "gain": 1.2283640424343945
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 1.6511127063890882
+    },
+    "_gamma_hat": 0.8092885866036033,
+    "_n_test": 21
+   },
+   "rotate": {
+    "CAG conformal": {
+     "harm": 0.2,
+     "deploy": 0.45,
+     "gain": 0.9715242881072027
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf conformal": {
+     "harm": 0.3,
+     "deploy": 0.4,
+     "gain": -1.5242881072026802
+    },
+    "conf plug-in": {
+     "harm": 0.65,
+     "deploy": 1.0,
+     "gain": -1.8174204355108878
+    },
+    "atc conformal": {
+     "harm": 0.4,
+     "deploy": 0.5,
+     "gain": -1.340033500837521
+    },
+    "atc plug-in": {
+     "harm": 0.65,
+     "deploy": 1.0,
+     "gain": -1.8174204355108878
+    },
+    "always best-on-cal": {
+     "harm": 0.65,
+     "deploy": 1.0,
+     "gain": 1.222780569514238
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 3.4170854271356785
+    },
+    "_gamma_hat": 0.7546572428965348,
+    "_n_test": 20
+   },
+   "shear": {
+    "CAG conformal": {
+     "harm": 0.037037037037037035,
+     "deploy": 0.2222222222222222,
+     "gain": 3.201191140889634
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.0,
+     "deploy": 0.1111111111111111,
+     "gain": 2.748309448476953
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.07407407407407407,
+     "gain": 2.214777591662014
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.037037037037037035,
+     "gain": 1.10428686643092
+    },
+    "conf conformal": {
+     "harm": 0.1111111111111111,
+     "deploy": 0.25925925925925924,
+     "gain": 2.2768161796637503
+    },
+    "conf plug-in": {
+     "harm": 0.2962962962962963,
+     "deploy": 1.0,
+     "gain": 3.0833178236863326
+    },
+    "atc conformal": {
+     "harm": 0.1111111111111111,
+     "deploy": 0.25925925925925924,
+     "gain": 2.2768161796637503
+    },
+    "atc plug-in": {
+     "harm": 0.2962962962962963,
+     "deploy": 1.0,
+     "gain": 3.0833178236863326
+    },
+    "always best-on-cal": {
+     "harm": 0.14814814814814814,
+     "deploy": 1.0,
+     "gain": 4.410943606923507
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 5.478007320553383
+    },
+    "_gamma_hat": 0.7546572428965348,
+    "_n_test": 27
+   },
+   "zoom": {
+    "CAG conformal": {
+     "harm": 0.125,
+     "deploy": 0.625,
+     "gain": 6.302345058626464
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.0,
+     "deploy": 0.16666666666666666,
+     "gain": 5.143774427694026
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.041666666666666664,
+     "gain": 2.289223897264098
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf conformal": {
+     "harm": 0.08333333333333333,
+     "deploy": 0.20833333333333334,
+     "gain": 0.8724176437744279
+    },
+    "conf plug-in": {
+     "harm": 0.16666666666666666,
+     "deploy": 1.0,
+     "gain": 7.68425460636516
+    },
+    "atc conformal": {
+     "harm": 0.08333333333333333,
+     "deploy": 0.25,
+     "gain": 1.1376326074818537
+    },
+    "atc plug-in": {
+     "harm": 0.16666666666666666,
+     "deploy": 1.0,
+     "gain": 7.68425460636516
+    },
+    "always best-on-cal": {
+     "harm": 0.25,
+     "deploy": 1.0,
+     "gain": 6.155778894472362
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 8.270519262981574
+    },
+    "_gamma_hat": 0.7546572428965348,
+    "_n_test": 24
+   },
+   "dilate": {
+    "CAG conformal": {
+     "harm": 0.0967741935483871,
+     "deploy": 0.967741935483871,
+     "gain": 14.697141622088939
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.0,
+     "deploy": 0.45161290322580644,
+     "gain": 11.18495704328092
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf conformal": {
+     "harm": 0.0,
+     "deploy": 0.03225806451612903,
+     "gain": 0.5727562543902307
+    },
+    "conf plug-in": {
+     "harm": 0.12903225806451613,
+     "deploy": 0.6451612903225806,
+     "gain": 5.143999567731129
+    },
+    "atc conformal": {
+     "harm": 0.0,
+     "deploy": 0.0967741935483871,
+     "gain": 1.3184200572756255
+    },
+    "atc plug-in": {
+     "harm": 0.12903225806451613,
+     "deploy": 0.6129032258064516,
+     "gain": 4.938671853893122
+    },
+    "always best-on-cal": {
+     "harm": 0.03225806451612903,
+     "deploy": 1.0,
+     "gain": 17.274544766844976
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 18.463284162749233
+    },
+    "_gamma_hat": 0.7037138094907416,
+    "_n_test": 31
+   }
+  },
+  "mean": {
+   "CAG conformal": {
+    "harm": 0.08551336618876942,
+    "deploy": 0.48664609123219177,
+    "gain": 6.184873355197522
+   },
+   "CAG fixed G=1.0": {
+    "harm": 0.01995594384707288,
+    "deploy": 0.22477888780960412,
+    "gain": 5.237642402860294
+   },
+   "CAG fixed G=1.5": {
+    "harm": 0.0025,
+    "deploy": 0.09721648381574852,
+    "gain": 3.371675950298228
+   },
+   "CAG fixed G=2.0": {
+    "harm": 0.0,
+    "deploy": 0.033680555555555554,
+    "gain": 1.3441629443513865
+   },
+   "conf conformal": {
+    "harm": 0.12928010451492425,
+    "deploy": 0.3031666685491401,
+    "gain": 2.3162548186905028
+   },
+   "conf plug-in": {
+    "harm": 0.283888283359939,
+    "deploy": 0.8793563823378814,
+    "gain": 4.405610826698913
+   },
+   "atc conformal": {
+    "harm": 0.13536689406945573,
+    "deploy": 0.3324551030089455,
+    "gain": 2.6774444071859755
+   },
+   "atc plug-in": {
+    "harm": 0.28076328335993894,
+    "deploy": 0.8702282248024658,
+    "gain": 4.408591680790158
+   },
+   "always best-on-cal": {
+    "harm": 0.24094785987871853,
+    "deploy": 1.0,
+    "gain": 6.796622277943436
+   },
+   "oracle": {
+    "harm": 0.0,
+    "deploy": NaN,
+    "gain": 8.192873632315266
+   }
+  }
+ },
+ "iid|replace|consensus|alpha=0.05": {
+  "CAG conformal": {
+   "harm": 0.033400000000000006,
+   "deploy": 0.24046,
+   "gain": 4.138911222780569
+  },
+  "CAG fixed G=1.0": {
+   "harm": 0.01742,
+   "deploy": 0.10268000000000002,
+   "gain": 2.9304388609715244
+  },
+  "CAG fixed G=1.5": {
+   "harm": 0.0,
+   "deploy": 0.0,
+   "gain": 0.0
+  },
+  "CAG fixed G=2.0": {
+   "harm": 0.0,
+   "deploy": 0.0,
+   "gain": 0.0
+  },
+  "conf conformal": {
+   "harm": 0.04392,
+   "deploy": 0.10782000000000003,
+   "gain": 1.1554103852596316
+  },
+  "conf plug-in": {
+   "harm": 0.27820000000000006,
+   "deploy": 0.9800600000000002,
+   "gain": 4.8339463986599664
+  },
+  "atc conformal": {
+   "harm": 0.04356,
+   "deploy": 0.24752000000000002,
+   "gain": 2.7853400335008374
+  },
+  "atc plug-in": {
+   "harm": 0.27856000000000003,
+   "deploy": 0.9769000000000001,
+   "gain": 4.811232830820771
+  },
+  "always best-on-cal": {
+   "harm": 0.2553,
+   "deploy": 1.0,
+   "gain": 6.177443886097152
+  },
+  "oracle": {
+   "harm": 0.0,
+   "deploy": NaN,
+   "gain": 8.640485762144053
+  },
+  "_gamma_hat_median": 0.9980778753298714
+ },
+ "iid|replace|consensus|alpha=0.1": {
+  "CAG conformal": {
+   "harm": 0.08770000000000001,
+   "deploy": 0.4885,
+   "gain": 5.449316582914573
+  },
+  "CAG fixed G=1.0": {
+   "harm": 0.01608,
+   "deploy": 0.1015,
+   "gain": 2.9724790619765495
+  },
+  "CAG fixed G=1.5": {
+   "harm": 0.0,
+   "deploy": 0.0,
+   "gain": 0.0
+  },
+  "CAG fixed G=2.0": {
+   "harm": 0.0,
+   "deploy": 0.0,
+   "gain": 0.0
+  },
+  "conf conformal": {
+   "harm": 0.05756,
+   "deploy": 0.16763999999999998,
+   "gain": 1.6223919597989949
+  },
+  "conf plug-in": {
+   "harm": 0.27454000000000006,
+   "deploy": 0.9806200000000002,
+   "gain": 4.903266331658291
+  },
+  "atc conformal": {
+   "harm": 0.08554,
+   "deploy": 0.4063,
+   "gain": 3.527534338358459
+  },
+  "atc plug-in": {
+   "harm": 0.27432000000000006,
+   "deploy": 0.9775600000000001,
+   "gain": 4.890515912897823
+  },
+  "always best-on-cal": {
+   "harm": 0.25192000000000003,
+   "deploy": 1.0,
+   "gain": 6.244201005025126
+  },
+  "oracle": {
+   "harm": 0.0,
+   "deploy": NaN,
+   "gain": 8.608010050251256
+  },
+  "_gamma_hat_median": 0.8678748167751339
+ },
+ "iid|replace|consensus|alpha=0.2": {
+  "CAG conformal": {
+   "harm": 0.17262,
+   "deploy": 0.79066,
+   "gain": 6.0701641541038525
+  },
+  "CAG fixed G=1.0": {
+   "harm": 0.0166,
+   "deploy": 0.10196000000000001,
+   "gain": 2.9430686767169183
+  },
+  "CAG fixed G=1.5": {
+   "harm": 0.0,
+   "deploy": 0.0,
+   "gain": 0.0
+  },
+  "CAG fixed G=2.0": {
+   "harm": 0.0,
+   "deploy": 0.0,
+   "gain": 0.0
+  },
+  "conf conformal": {
+   "harm": 0.1233,
+   "deploy": 0.46702,
+   "gain": 3.11043216080402
+  },
+  "conf plug-in": {
+   "harm": 0.27562000000000003,
+   "deploy": 0.9797800000000001,
+   "gain": 4.894643216080403
+  },
+  "atc conformal": {
+   "harm": 0.14924,
+   "deploy": 0.5946600000000001,
+   "gain": 4.018807370184254
+  },
+  "atc plug-in": {
+   "harm": 0.27562000000000003,
+   "deploy": 0.9763,
+   "gain": 4.874341708542714
+  },
+  "always best-on-cal": {
+   "harm": 0.25236000000000003,
+   "deploy": 1.0,
+   "gain": 6.2365092127303186
+  },
+  "oracle": {
+   "harm": 0.0,
+   "deploy": NaN,
+   "gain": 8.665005025125629
+  },
+  "_gamma_hat_median": 0.656209332553728
+ },
+ "iid|replace|conf0|alpha=0.05": {
+  "CAG conformal": {
+   "harm": 0.03974000000000001,
+   "deploy": 0.17514,
+   "gain": 2.6079564489112226
+  },
+  "CAG fixed G=1.0": {
+   "harm": 0.023260000000000003,
+   "deploy": 0.07862000000000001,
+   "gain": 1.1021239530988276
+  },
+  "CAG fixed G=1.5": {
+   "harm": 0.0,
+   "deploy": 0.0,
+   "gain": 0.0
+  },
+  "CAG fixed G=2.0": {
+   "harm": 0.0,
+   "deploy": 0.0,
+   "gain": 0.0
+  },
+  "conf conformal": {
+   "harm": 0.042480000000000004,
+   "deploy": 0.10564000000000001,
+   "gain": 1.1741206030150755
+  },
+  "conf plug-in": {
+   "harm": 0.27428,
+   "deploy": 0.9800000000000001,
+   "gain": 4.860576214405359
+  },
+  "atc conformal": {
+   "harm": 0.042,
+   "deploy": 0.2437,
+   "gain": 2.7813735343383588
+  },
+  "atc plug-in": {
+   "harm": 0.27429999999999993,
+   "deploy": 0.9766400000000001,
+   "gain": 4.840261306532663
+  },
+  "always best-on-cal": {
+   "harm": 0.2519,
+   "deploy": 1.0,
+   "gain": 6.216884422110554
+  },
+  "oracle": {
+   "harm": 0.0,
+   "deploy": NaN,
+   "gain": 8.627252931323282
+  },
+  "_gamma_hat_median": 0.9980778753298714
+ },
+ "iid|replace|conf0|alpha=0.1": {
+  "CAG conformal": {
+   "harm": 0.08322000000000002,
+   "deploy": 0.37898,
+   "gain": 4.428452261306533
+  },
+  "CAG fixed G=1.0": {
+   "harm": 0.02382,
+   "deploy": 0.08054,
+   "gain": 1.1396180904522615
+  },
+  "CAG fixed G=1.5": {
+   "harm": 0.0,
+   "deploy": 0.0,
+   "gain": 0.0
+  },
+  "CAG fixed G=2.0": {
+   "harm": 0.0,
+   "deploy": 0.0,
+   "gain": 0.0
+  },
+  "conf conformal": {
+   "harm": 0.06056,
+   "deploy": 0.17166,
+   "gain": 1.6354438860971523
+  },
+  "conf plug-in": {
+   "harm": 0.27536,
+   "deploy": 0.9799000000000001,
+   "gain": 4.922686767169179
+  },
+  "atc conformal": {
+   "harm": 0.0868,
+   "deploy": 0.40822,
+   "gain": 3.5468944723618088
+  },
+  "atc plug-in": {
+   "harm": 0.2755,
+   "deploy": 0.9766400000000001,
+   "gain": 4.903912897822445
+  },
+  "always best-on-cal": {
+   "harm": 0.25226000000000004,
+   "deploy": 1.0,
+   "gain": 6.28678391959799
+  },
+  "oracle": {
+   "harm": 0.0,
+   "deploy": NaN,
+   "gain": 8.714934673366836
+  },
+  "_gamma_hat_median": 0.9307022365822631
+ },
+ "iid|replace|conf0|alpha=0.2": {
+  "CAG conformal": {
+   "harm": 0.16463999999999998,
+   "deploy": 0.7294400000000001,
+   "gain": 6.050603015075378
+  },
+  "CAG fixed G=1.0": {
+   "harm": 0.022820000000000003,
+   "deploy": 0.07914000000000002,
+   "gain": 1.158278056951424
+  },
+  "CAG fixed G=1.5": {
+   "harm": 0.0,
+   "deploy": 0.0,
+   "gain": 0.0
+  },
+  "CAG fixed G=2.0": {
+   "harm": 0.0,
+   "deploy": 0.0,
+   "gain": 0.0
+  },
+  "conf conformal": {
+   "harm": 0.12262000000000002,
+   "deploy": 0.46326,
+   "gain": 3.156294807370184
+  },
+  "conf plug-in": {
+   "harm": 0.2746799999999999,
+   "deploy": 0.9796800000000001,
+   "gain": 4.969179229480736
+  },
+  "atc conformal": {
+   "harm": 0.15,
+   "deploy": 0.59254,
+   "gain": 4.0555745393634846
+  },
+  "atc plug-in": {
+   "harm": 0.27448,
+   "deploy": 0.97618,
+   "gain": 4.9523149078726965
+  },
+  "always best-on-cal": {
+   "harm": 0.2518,
+   "deploy": 1.0,
+   "gain": 6.307889447236182
+  },
+  "oracle": {
+   "harm": 0.0,
+   "deploy": NaN,
+   "gain": 8.729638190954775
+  },
+  "_gamma_hat_median": 0.7037138094907416
+ },
+ "holdout|replace": {
+  "per_family": {
+   "noise": {
+    "CAG conformal": {
+     "harm": 0.14285714285714285,
+     "deploy": 0.6857142857142857,
+     "gain": 4.651830581478823
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.02857142857142857,
+     "deploy": 0.14285714285714285,
+     "gain": 2.3450586264656623
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf conformal": {
+     "harm": 0.0,
+     "deploy": 0.11428571428571428,
+     "gain": 2.1679827709978463
+    },
+    "conf plug-in": {
+     "harm": 0.22857142857142856,
+     "deploy": 0.9714285714285714,
+     "gain": 4.675759751136636
+    },
+    "atc conformal": {
+     "harm": 0.05714285714285714,
+     "deploy": 0.34285714285714286,
+     "gain": 2.7135678391959797
+    },
+    "atc plug-in": {
+     "harm": 0.22857142857142856,
+     "deploy": 0.9714285714285714,
+     "gain": 4.675759751136636
+    },
+    "always best-on-cal": {
+     "harm": 0.2571428571428571,
+     "deploy": 1.0,
+     "gain": 5.039483129935391
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 7.403685092127304
+    },
+    "_gamma_hat": 0.8678748167751339,
+    "_n_test": 35
+   },
+   "speckle": {
+    "CAG conformal": {
+     "harm": 0.0,
+     "deploy": 0.5882352941176471,
+     "gain": 6.89723125431077
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.0,
+     "deploy": 0.11764705882352941,
+     "gain": 4.473347127795842
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf conformal": {
+     "harm": 0.0,
+     "deploy": 0.058823529411764705,
+     "gain": 4.355108877721943
+    },
+    "conf plug-in": {
+     "harm": 0.0,
+     "deploy": 1.0,
+     "gain": 7.764311754852693
+    },
+    "atc conformal": {
+     "harm": 0.0,
+     "deploy": 0.4117647058823529,
+     "gain": 5.951325253719579
+    },
+    "atc plug-in": {
+     "harm": 0.0,
+     "deploy": 1.0,
+     "gain": 7.764311754852693
+    },
+    "always best-on-cal": {
+     "harm": 0.0,
+     "deploy": 1.0,
+     "gain": 7.764311754852693
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 9.261996255788748
+    },
+    "_gamma_hat": 0.8678748167751339,
+    "_n_test": 17
+   },
+   "saltpepper": {
+    "CAG conformal": {
+     "harm": 0.0,
+     "deploy": 0.56,
+     "gain": 4.0536013400335005
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf conformal": {
+     "harm": 0.0,
+     "deploy": 0.04,
+     "gain": 0.8107202680067002
+    },
+    "conf plug-in": {
+     "harm": 0.04,
+     "deploy": 1.0,
+     "gain": 4.830820770519262
+    },
+    "atc conformal": {
+     "harm": 0.0,
+     "deploy": 0.2,
+     "gain": 1.4539363484087102
+    },
+    "atc plug-in": {
+     "harm": 0.04,
+     "deploy": 1.0,
+     "gain": 4.830820770519262
+    },
+    "always best-on-cal": {
+     "harm": 0.04,
+     "deploy": 1.0,
+     "gain": 4.830820770519262
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 9.058626465661641
+    },
+    "_gamma_hat": 0.8678748167751339,
+    "_n_test": 25
+   },
+   "blur": {
+    "CAG conformal": {
+     "harm": 0.0,
+     "deploy": 0.3333333333333333,
+     "gain": 8.577610273590173
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf conformal": {
+     "harm": 0.041666666666666664,
+     "deploy": 0.4166666666666667,
+     "gain": 8.130932439977666
+    },
+    "conf plug-in": {
+     "harm": 0.041666666666666664,
+     "deploy": 0.9583333333333334,
+     "gain": 10.036292573981017
+    },
+    "atc conformal": {
+     "harm": 0.0,
+     "deploy": 0.625,
+     "gain": 10.189838079285314
+    },
+    "atc plug-in": {
+     "harm": 0.041666666666666664,
+     "deploy": 0.9583333333333334,
+     "gain": 10.036292573981017
+    },
+    "always best-on-cal": {
+     "harm": 0.041666666666666664,
+     "deploy": 1.0,
+     "gain": 10.448073701842546
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 13.211892797319932
+    },
+    "_gamma_hat": 0.8092885866036033,
+    "_n_test": 24
+   },
+   "contrast": {
+    "CAG conformal": {
+     "harm": 0.03333333333333333,
+     "deploy": 0.5333333333333333,
+     "gain": 15.443886097152426
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.0,
+     "deploy": 0.16666666666666666,
+     "gain": 8.408710217755445
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf conformal": {
+     "harm": 0.13333333333333333,
+     "deploy": 0.7666666666666667,
+     "gain": 15.505304299274151
+    },
+    "conf plug-in": {
+     "harm": 0.16666666666666666,
+     "deploy": 1.0,
+     "gain": 15.840312674483528
+    },
+    "atc conformal": {
+     "harm": 0.1,
+     "deploy": 0.7666666666666667,
+     "gain": 15.723059743160245
+    },
+    "atc plug-in": {
+     "harm": 0.16666666666666666,
+     "deploy": 1.0,
+     "gain": 15.840312674483528
+    },
+    "always best-on-cal": {
+     "harm": 0.13333333333333333,
+     "deploy": 1.0,
+     "gain": 16.862088218872138
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 18.79955332216639
+    },
+    "_gamma_hat": 0.8092885866036033,
+    "_n_test": 30
+   },
+   "brightness": {
+    "CAG conformal": {
+     "harm": 0.07407407407407407,
+     "deploy": 0.48148148148148145,
+     "gain": 10.602394689496867
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.0,
+     "deploy": 0.1111111111111111,
+     "gain": 4.6094670885290645
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf conformal": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf plug-in": {
+     "harm": 0.25925925925925924,
+     "deploy": 0.9629629629629629,
+     "gain": 10.968422358707114
+    },
+    "atc conformal": {
+     "harm": 0.037037037037037035,
+     "deploy": 0.2962962962962963,
+     "gain": 5.291891556548173
+    },
+    "atc plug-in": {
+     "harm": 0.2222222222222222,
+     "deploy": 0.9259259259259259,
+     "gain": 11.222780569514237
+    },
+    "always best-on-cal": {
+     "harm": 0.2222222222222222,
+     "deploy": 1.0,
+     "gain": 12.420125317947765
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 18.022209814504624
+    },
+    "_gamma_hat": 0.8678748167751339,
+    "_n_test": 27
+   },
+   "gamma": {
+    "CAG conformal": {
+     "harm": 0.13333333333333333,
+     "deploy": 0.4,
+     "gain": -0.6644332774986039
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.06666666666666667,
+     "deploy": 0.06666666666666667,
+     "gain": -1.3902847571189278
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf conformal": {
+     "harm": 0.1,
+     "deploy": 0.13333333333333333,
+     "gain": -1.5466219988833052
+    },
+    "conf plug-in": {
+     "harm": 0.36666666666666664,
+     "deploy": 1.0,
+     "gain": -0.26800670016750394
+    },
+    "atc conformal": {
+     "harm": 0.13333333333333333,
+     "deploy": 0.23333333333333334,
+     "gain": -1.2506979341150193
+    },
+    "atc plug-in": {
+     "harm": 0.36666666666666664,
+     "deploy": 1.0,
+     "gain": -0.26800670016750394
+    },
+    "always best-on-cal": {
+     "harm": 0.36666666666666664,
+     "deploy": 1.0,
+     "gain": -0.26800670016750394
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 3.2049134561697383
+    },
+    "_gamma_hat": 0.8678748167751339,
+    "_n_test": 30
+   },
+   "posterize": {
+    "CAG conformal": {
+     "harm": 0.05,
+     "deploy": 0.15,
+     "gain": 1.6415410385259632
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.0,
+     "deploy": 0.05,
+     "gain": 1.0971524288107204
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf conformal": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf plug-in": {
+     "harm": 0.25,
+     "deploy": 1.0,
+     "gain": 2.6800670016750416
+    },
+    "atc conformal": {
+     "harm": 0.05,
+     "deploy": 0.1,
+     "gain": 0.5443886097152428
+    },
+    "atc plug-in": {
+     "harm": 0.2,
+     "deploy": 0.95,
+     "gain": 2.6800670016750416
+    },
+    "always best-on-cal": {
+     "harm": 0.25,
+     "deploy": 1.0,
+     "gain": 3.149078726968174
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 3.869346733668342
+    },
+    "_gamma_hat": 0.9307022365822631,
+    "_n_test": 20
+   },
+   "pixelate": {
+    "CAG conformal": {
+     "harm": 0.16,
+     "deploy": 0.76,
+     "gain": 2.968174204355109
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf conformal": {
+     "harm": 0.4,
+     "deploy": 0.56,
+     "gain": -5.366834170854272
+    },
+    "conf plug-in": {
+     "harm": 0.44,
+     "deploy": 1.0,
+     "gain": -1.943048576214406
+    },
+    "atc conformal": {
+     "harm": 0.32,
+     "deploy": 0.76,
+     "gain": -1.594639865996651
+    },
+    "atc plug-in": {
+     "harm": 0.44,
+     "deploy": 1.0,
+     "gain": -1.943048576214406
+    },
+    "always best-on-cal": {
+     "harm": 0.24,
+     "deploy": 1.0,
+     "gain": 3.7051926298157456
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 9.031825795644892
+    },
+    "_gamma_hat": 0.8678748167751339,
+    "_n_test": 25
+   },
+   "cutout": {
+    "CAG conformal": {
+     "harm": 0.14285714285714285,
+     "deploy": 0.37142857142857144,
+     "gain": 1.1821009810959562
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf conformal": {
+     "harm": 0.0,
+     "deploy": 0.02857142857142857,
+     "gain": 0.9093084469968893
+    },
+    "conf plug-in": {
+     "harm": 0.37142857142857144,
+     "deploy": 1.0,
+     "gain": 1.809045226130653
+    },
+    "atc conformal": {
+     "harm": 0.11428571428571428,
+     "deploy": 0.2571428571428571,
+     "gain": 0.7226609236659488
+    },
+    "atc plug-in": {
+     "harm": 0.4,
+     "deploy": 1.0,
+     "gain": 1.4596793491265851
+    },
+    "always best-on-cal": {
+     "harm": 0.37142857142857144,
+     "deploy": 1.0,
+     "gain": 1.809045226130653
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 3.704235463029433
+    },
+    "_gamma_hat": 0.8678748167751339,
+    "_n_test": 35
+   },
+   "shift_x": {
+    "CAG conformal": {
+     "harm": 0.12903225806451613,
+     "deploy": 0.6774193548387096,
+     "gain": 3.144756038255795
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.03225806451612903,
+     "deploy": 0.0967741935483871,
+     "gain": -0.12968066137137296
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf conformal": {
+     "harm": 0.16129032258064516,
+     "deploy": 0.3870967741935484,
+     "gain": -0.10266385691900368
+    },
+    "conf plug-in": {
+     "harm": 0.3548387096774194,
+     "deploy": 1.0,
+     "gain": 1.6426217107040577
+    },
+    "atc conformal": {
+     "harm": 0.1935483870967742,
+     "deploy": 0.6129032258064516,
+     "gain": -0.1566974658237423
+    },
+    "atc plug-in": {
+     "harm": 0.3870967741935484,
+     "deploy": 1.0,
+     "gain": 1.2481763656994649
+    },
+    "always best-on-cal": {
+     "harm": 0.2903225806451613,
+     "deploy": 1.0,
+     "gain": 3.620251796617496
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 5.4898146647214565
+    },
+    "_gamma_hat": 0.8678748167751339,
+    "_n_test": 31
+   },
+   "shift_y": {
+    "CAG conformal": {
+     "harm": 0.47619047619047616,
+     "deploy": 0.9047619047619048,
+     "gain": 1.1805057031187682
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.047619047619047616,
+     "deploy": 0.23809523809523808,
+     "gain": -0.015952779771875245
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf conformal": {
+     "harm": 0.047619047619047616,
+     "deploy": 0.09523809523809523,
+     "gain": 0.04785833931562575
+    },
+    "conf plug-in": {
+     "harm": 0.5714285714285714,
+     "deploy": 0.9523809523809523,
+     "gain": 0.8375209380234508
+    },
+    "atc conformal": {
+     "harm": 0.47619047619047616,
+     "deploy": 0.8095238095238095,
+     "gain": 0.7418042593921991
+    },
+    "atc plug-in": {
+     "harm": 0.5714285714285714,
+     "deploy": 0.9523809523809523,
+     "gain": 0.8375209380234508
+    },
+    "always best-on-cal": {
+     "harm": 0.5714285714285714,
+     "deploy": 1.0,
+     "gain": 1.1645529233468934
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 2.4487516949828505
+    },
+    "_gamma_hat": 0.8678748167751339,
+    "_n_test": 21
+   },
+   "rotate": {
+    "CAG conformal": {
+     "harm": 0.2,
+     "deploy": 0.55,
+     "gain": 1.1139028475711892
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.05,
+     "deploy": 0.05,
+     "gain": -0.6197654941373534
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf conformal": {
+     "harm": 0.15,
+     "deploy": 0.25,
+     "gain": 0.4020100502512563
+    },
+    "conf plug-in": {
+     "harm": 0.5,
+     "deploy": 1.0,
+     "gain": 0.7621440536013402
+    },
+    "atc conformal": {
+     "harm": 0.35,
+     "deploy": 0.75,
+     "gain": 0.8542713567839196
+    },
+    "atc plug-in": {
+     "harm": 0.5,
+     "deploy": 1.0,
+     "gain": 0.7621440536013402
+    },
+    "always best-on-cal": {
+     "harm": 0.5,
+     "deploy": 1.0,
+     "gain": 0.6867671691792296
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 5.125628140703518
+    },
+    "_gamma_hat": 0.8678748167751339,
+    "_n_test": 20
+   },
+   "shear": {
+    "CAG conformal": {
+     "harm": 0.18518518518518517,
+     "deploy": 0.4444444444444444,
+     "gain": 2.0658849804578447
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.07407407407407407,
+     "deploy": 0.1111111111111111,
+     "gain": 0.7630746324213661
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf conformal": {
+     "harm": 0.037037037037037035,
+     "deploy": 0.1111111111111111,
+     "gain": 1.4827222532415163
+    },
+    "conf plug-in": {
+     "harm": 0.5555555555555556,
+     "deploy": 1.0,
+     "gain": 1.3648489360382159
+    },
+    "atc conformal": {
+     "harm": 0.14814814814814814,
+     "deploy": 0.4074074074074074,
+     "gain": 1.87356535765246
+    },
+    "atc plug-in": {
+     "harm": 0.5555555555555556,
+     "deploy": 1.0,
+     "gain": 1.3648489360382159
+    },
+    "always best-on-cal": {
+     "harm": 0.5555555555555556,
+     "deploy": 1.0,
+     "gain": 1.6750418760469015
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 4.29927414852038
+    },
+    "_gamma_hat": 0.8678748167751339,
+    "_n_test": 27
+   },
+   "zoom": {
+    "CAG conformal": {
+     "harm": 0.125,
+     "deploy": 0.4166666666666667,
+     "gain": 4.571468453378002
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.0,
+     "deploy": 0.041666666666666664,
+     "gain": 2.1007816862088218
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf conformal": {
+     "harm": 0.08333333333333333,
+     "deploy": 0.16666666666666666,
+     "gain": -0.09771077610273594
+    },
+    "conf plug-in": {
+     "harm": 0.2916666666666667,
+     "deploy": 1.0,
+     "gain": 3.678112786152987
+    },
+    "atc conformal": {
+     "harm": 0.08333333333333333,
+     "deploy": 0.5416666666666666,
+     "gain": 2.324120603015076
+    },
+    "atc plug-in": {
+     "harm": 0.2916666666666667,
+     "deploy": 1.0,
+     "gain": 3.678112786152987
+    },
+    "always best-on-cal": {
+     "harm": 0.25,
+     "deploy": 1.0,
+     "gain": 5.415968732551648
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 7.19570072585148
+    },
+    "_gamma_hat": 0.8678748167751339,
+    "_n_test": 24
+   },
+   "dilate": {
+    "CAG conformal": {
+     "harm": 0.03225806451612903,
+     "deploy": 0.967741935483871,
+     "gain": 16.420813746150106
+    },
+    "CAG fixed G=1.0": {
+     "harm": 0.0,
+     "deploy": 0.03225806451612903,
+     "gain": 1.5723780191278975
+    },
+    "CAG fixed G=1.5": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "CAG fixed G=2.0": {
+     "harm": 0.0,
+     "deploy": 0.0,
+     "gain": 0.0
+    },
+    "conf conformal": {
+     "harm": 0.0,
+     "deploy": 0.03225806451612903,
+     "gain": 0.5835629761711785
+    },
+    "conf plug-in": {
+     "harm": 0.03225806451612903,
+     "deploy": 0.8387096774193549,
+     "gain": 10.639217593343059
+    },
+    "atc conformal": {
+     "harm": 0.03225806451612903,
+     "deploy": 0.41935483870967744,
+     "gain": 5.462797860269088
+    },
+    "atc plug-in": {
+     "harm": 0.03225806451612903,
+     "deploy": 0.8387096774193549,
+     "gain": 10.639217593343059
+    },
+    "always best-on-cal": {
+     "harm": 0.03225806451612903,
+     "deploy": 1.0,
+     "gain": 16.728805316907117
+    },
+    "oracle": {
+     "harm": 0.0,
+     "deploy": NaN,
+     "gain": 17.533906089587724
+    },
+    "_gamma_hat": 0.8092885866036033,
+    "_n_test": 31
+   }
+  },
+  "mean": {
+   "CAG conformal": {
+    "harm": 0.11775756315070832,
+    "deploy": 0.5515350378502656,
+    "gain": 5.240704309467043
+   },
+   "CAG fixed G=1.0": {
+    "harm": 0.018699330090459123,
+    "deploy": 0.07655337000391554,
+    "gain": 1.4508928834197057
+   },
+   "CAG fixed G=1.5": {
+    "harm": 0.0,
+    "deploy": 0.0,
+    "gain": 0.0
+   },
+   "CAG fixed G=2.0": {
+    "harm": 0.0,
+    "deploy": 0.0,
+    "gain": 0.0
+   },
+   "conf conformal": {
+    "harm": 0.07214248378562896,
+    "deploy": 0.19754487816632027,
+    "gain": 1.705104994949716
+   },
+   "conf plug-in": {
+    "harm": 0.2793754266939751,
+    "deploy": 0.9802384685953234,
+    "gain": 4.707402678310446
+   },
+   "atc conformal": {
+    "harm": 0.13095483444273767,
+    "deploy": 0.47086980939329137,
+    "gain": 3.1778245328047827
+   },
+   "atc plug-in": {
+    "harm": 0.2777374551971326,
+    "deploy": 0.9747986537805087,
+    "gain": 4.67681186511035
+   },
+   "always best-on-cal": {
+    "harm": 0.25762656810035844,
+    "deploy": 1.0,
+    "gain": 5.940725036960384
+   },
+   "oracle": {
+    "harm": 0.0,
+    "deploy": NaN,
+    "gain": 8.603835041278028
+   }
+  }
+ }
+}

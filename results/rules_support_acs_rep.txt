@@ -1,0 +1,140 @@
+
+acs_rep|heldout (n=9) flagged {0.05: 0.055004409171075845, 0.1: 0.09850823045267489, 0.2: 0.1644106407995297}
+  CAG-blend 3.0/0.21
+  nested 2.8/0.27
+  nested v3 0.9/0.02
+  CAG-blend | abstain 0.05 2.5/0.20
+  nested | abstain 0.05 2.8/0.26
+  nested v3 | abstain 0.05 0.0/0.04
+  nested | fallback 0.05 3.3/0.26
+  nested v3 | fallback 0.05 0.6/0.04
+  CAG-blend | abstain 0.1 2.2/0.20
+  nested | abstain 0.1 2.8/0.26
+  nested v3 | abstain 0.1 0.0/0.04
+  nested | fallback 0.1 3.6/0.26
+  nested v3 | fallback 0.1 0.8/0.04
+  CAG-blend | abstain 0.2 2.2/0.19
+  nested | abstain 0.2 2.8/0.25
+  nested v3 | abstain 0.2 0.0/0.03
+  nested | fallback 0.2 3.6/0.27
+  nested v3 | fallback 0.2 0.8/0.04
+
+acs_rep|seen|N=160 (n=10) flagged {0.05: 0.047857142857142855, 0.1: 0.08928571428571429, 0.2: 0.1792857142857143}
+  CAG-blend 2.9/0.11
+  nested 0.6/0.04
+  nested v3 0.2/0.05
+  CAG-blend | abstain 0.05 2.9/0.11
+  nested | abstain 0.05 0.6/0.03
+  nested v3 | abstain 0.05 0.2/0.05
+  nested | fallback 0.05 0.6/0.04
+  nested v3 | fallback 0.05 0.2/0.05
+  CAG-blend | abstain 0.1 2.6/0.10
+  nested | abstain 0.1 0.5/0.03
+  nested v3 | abstain 0.1 0.1/0.05
+  nested | fallback 0.1 0.7/0.04
+  nested v3 | fallback 0.1 0.3/0.05
+  CAG-blend | abstain 0.2 2.4/0.10
+  nested | abstain 0.2 0.5/0.03
+  nested v3 | abstain 0.2 0.1/0.04
+  nested | fallback 0.2 1.0/0.04
+  nested v3 | fallback 0.2 0.6/0.05
+
+acs_rep|seen|N=64 (n=10) flagged {0.05: 0.013983050847457629, 0.1: 0.06610169491525424, 0.2: 0.19237288135593217}
+  CAG-blend 3.6/0.17
+  nested 3.9/0.20
+  nested v3 3.1/0.18
+  CAG-blend | abstain 0.05 3.6/0.17
+  nested | abstain 0.05 3.7/0.20
+  nested v3 | abstain 0.05 3.1/0.18
+  nested | fallback 0.05 3.7/0.20
+  nested v3 | fallback 0.05 3.1/0.18
+  CAG-blend | abstain 0.1 3.4/0.16
+  nested | abstain 0.1 2.9/0.19
+  nested v3 | abstain 0.1 2.7/0.17
+  nested | fallback 0.1 3.2/0.20
+  nested v3 | fallback 0.1 3.0/0.18
+  CAG-blend | abstain 0.2 3.1/0.15
+  nested | abstain 0.2 2.7/0.17
+  nested v3 | abstain 0.2 2.3/0.16
+  nested | fallback 0.2 3.2/0.19
+  nested v3 | fallback 0.2 2.9/0.17
+
+acs_rep|shift|batch 128->16 (n=3) flagged {0.05: 1.0, 0.1: 1.0, 0.2: 1.0}
+  CAG-blend 3.6/-0.00
+  nested 0.2/0.01
+  nested v3 0.2/0.00
+  CAG-blend | abstain 0.05 0.0/0.00
+  nested | abstain 0.05 0.0/0.00
+  nested v3 | abstain 0.05 0.0/0.00
+  nested | fallback 0.05 3.6/-0.00
+  nested v3 | fallback 0.05 3.6/-0.00
+  CAG-blend | abstain 0.1 0.0/0.00
+  nested | abstain 0.1 0.0/0.00
+  nested v3 | abstain 0.1 0.0/0.00
+  nested | fallback 0.1 3.6/-0.00
+  nested v3 | fallback 0.1 3.6/-0.00
+  CAG-blend | abstain 0.2 0.0/0.00
+  nested | abstain 0.2 0.0/0.00
+  nested v3 | abstain 0.2 0.0/0.00
+  nested | fallback 0.2 3.6/-0.00
+  nested v3 | fallback 0.2 3.6/-0.00
+
+acs_rep|shift|batch 16->128 (n=3) flagged {0.05: 1.0, 0.1: 1.0, 0.2: 1.0}
+  CAG-blend 8.0/0.45
+  nested 5.6/0.28
+  nested v3 0.7/0.04
+  CAG-blend | abstain 0.05 0.0/0.00
+  nested | abstain 0.05 0.0/0.00
+  nested v3 | abstain 0.05 0.0/0.00
+  nested | fallback 0.05 8.0/0.45
+  nested v3 | fallback 0.05 8.0/0.45
+  CAG-blend | abstain 0.1 0.0/0.00
+  nested | abstain 0.1 0.0/0.00
+  nested v3 | abstain 0.1 0.0/0.00
+  nested | fallback 0.1 8.0/0.45
+  nested v3 | fallback 0.1 8.0/0.45
+  CAG-blend | abstain 0.2 0.0/0.00
+  nested | abstain 0.2 0.0/0.00
+  nested v3 | abstain 0.2 0.0/0.00
+  nested | fallback 0.2 8.0/0.45
+  nested v3 | fallback 0.2 8.0/0.45
+
+acs_rep|shift|income low->high states (n=3) flagged {0.05: 0.29333333333333333, 0.1: 0.43111111111111106, 0.2: 0.5800000000000001}
+  CAG-blend 35.6/-0.04
+  nested 46.4/0.08
+  nested v3 46.0/0.09
+  CAG-blend | abstain 0.05 21.8/0.06
+  nested | abstain 0.05 28.0/0.18
+  nested v3 | abstain 0.05 26.9/0.19
+  nested | fallback 0.05 41.8/0.09
+  nested v3 | fallback 0.05 40.7/0.09
+  CAG-blend | abstain 0.1 16.0/0.07
+  nested | abstain 0.1 20.7/0.18
+  nested v3 | abstain 0.1 19.3/0.19
+  nested | fallback 0.1 40.2/0.07
+  nested v3 | fallback 0.1 38.9/0.08
+  CAG-blend | abstain 0.2 11.8/0.06
+  nested | abstain 0.2 15.1/0.13
+  nested v3 | abstain 0.2 13.8/0.14
+  nested | fallback 0.2 38.9/0.04
+  nested v3 | fallback 0.2 37.6/0.05
+
+acs_rep|shift|year 2014,2016->2018 (n=3) flagged {0.05: 0.03, 0.1: 0.12333333333333335, 0.2: 0.20333333333333334}
+  CAG-blend 0.7/0.02
+  nested 0.3/0.02
+  nested v3 8.0/0.24
+  CAG-blend | abstain 0.05 0.7/0.02
+  nested | abstain 0.05 0.3/0.02
+  nested v3 | abstain 0.05 7.3/0.23
+  nested | fallback 0.05 0.3/0.02
+  nested v3 | fallback 0.05 7.3/0.23
+  CAG-blend | abstain 0.1 0.7/0.01
+  nested | abstain 0.1 0.3/0.02
+  nested v3 | abstain 0.1 6.0/0.23
+  nested | fallback 0.1 0.3/0.03
+  nested v3 | fallback 0.1 6.0/0.23
+  CAG-blend | abstain 0.2 0.7/0.01
+  nested | abstain 0.2 0.3/0.01
+  nested v3 | abstain 0.2 6.0/0.20
+  nested | fallback 0.2 0.3/0.02
+  nested v3 | fallback 0.2 6.0/0.21

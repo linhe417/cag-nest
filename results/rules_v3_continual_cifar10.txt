@@ -1,0 +1,21 @@
+
+continual_cifar10|heldout (n=30)  corr(d, h): v2 deep 0.709, v3 pair 0.712
+  single v1              4.7 / 15.43  (+0.00 +- 0.00, p = nan)
+  single v2 deep         7.0 / 16.34  (+0.91 +- 0.15, p = 1.1e-06)
+  nested v2 deep         2.0 / 18.48  (+3.06 +- 0.21, p = 1.3e-14)
+  single v3 pair         6.7 / 16.31  (+0.88 +- 0.15, p = 2.6e-06)
+  nested v3 pair         2.3 / 18.48  (+3.06 +- 0.22, p = 1.8e-14)
+
+continual_cifar10|seen|N=150 (n=20)  corr(d, h): v2 deep 0.743, v3 pair 0.746
+  single v1              7.4 / 15.36  (+0.00 +- 0.00, p = nan)
+  single v2 deep         5.8 / 16.26  (+0.91 +- 0.05, p = 3.1e-13)
+  nested v2 deep         2.3 / 18.48  (+3.13 +- 0.05, p = 4.5e-23)
+  single v3 pair         6.0 / 16.23  (+0.87 +- 0.04, p = 2.8e-14)
+  nested v3 pair         2.2 / 18.50  (+3.15 +- 0.05, p = 2.7e-23)
+
+continual_cifar10|seen|N=60 (n=20)  corr(d, h): v2 deep 0.725, v3 pair 0.728
+  single v1              4.5 / 15.17  (+0.00 +- 0.00, p = nan)
+  single v2 deep         7.4 / 15.94  (+0.77 +- 0.10, p = 3.5e-07)
+  nested v2 deep         2.3 / 18.25  (+3.08 +- 0.08, p = 6.8e-20)
+  single v3 pair         6.8 / 15.90  (+0.73 +- 0.10, p = 7e-07)
+  nested v3 pair         2.2 / 18.27  (+3.11 +- 0.08, p = 8.3e-20)

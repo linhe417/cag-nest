@@ -1,0 +1,28 @@
+
+imagenetr_clip|heldout (n=30)  corr(d, h): v2 deep 0.501, v3 pair 0.554
+  single v1              7.7 /  0.02  (+0.00 +- 0.00, p = nan)
+  single v2 deep         8.5 /  0.03  (+0.01 +- 0.01, p = 0.15)
+  nested v2 deep         8.3 /  0.29  (+0.27 +- 0.11, p = 0.027)
+  single v3 pair        15.0 /  0.04  (+0.01 +- 0.03, p = 0.63)
+  nested v3 pair        21.0 /  0.67  (+0.65 +- 0.33, p = 0.059)
+
+imagenetr_clip|seen|N=160 (n=20)  corr(d, h): v2 deep 0.583, v3 pair 0.692
+  single v1              6.0 /  0.04  (+0.00 +- 0.00, p = nan)
+  single v2 deep         8.5 /  0.07  (+0.03 +- 0.01, p = 0.023)
+  nested v2 deep         6.1 /  0.33  (+0.29 +- 0.05, p = 1.6e-05)
+  single v3 pair         5.4 /  0.14  (+0.10 +- 0.02, p = 1.1e-05)
+  nested v3 pair         6.0 /  1.09  (+1.05 +- 0.15, p = 1.6e-06)
+
+imagenetr_clip|seen|N=20 (n=20)  corr(d, h): v2 deep 0.464, v3 pair 0.474
+  single v1              7.9 /  0.04  (+0.00 +- 0.00, p = nan)
+  single v2 deep         7.3 /  0.03  (-0.01 +- 0.02, p = 0.66)
+  nested v2 deep         5.0 /  0.06  (+0.02 +- 0.03, p = 0.54)
+  single v3 pair         6.8 /  0.03  (-0.01 +- 0.02, p = 0.43)
+  nested v3 pair         5.0 /  0.05  (+0.01 +- 0.02, p = 0.54)
+
+imagenetr_clip|seen|N=64 (n=20)  corr(d, h): v2 deep 0.542, v3 pair 0.596
+  single v1              6.5 /  0.02  (+0.00 +- 0.00, p = nan)
+  single v2 deep         6.0 /  0.03  (+0.01 +- 0.01, p = 0.043)
+  nested v2 deep         5.9 /  0.13  (+0.11 +- 0.02, p = 1e-05)
+  single v3 pair         6.5 /  0.04  (+0.02 +- 0.01, p = 0.012)
+  nested v3 pair         4.3 /  0.14  (+0.12 +- 0.05, p = 0.039)

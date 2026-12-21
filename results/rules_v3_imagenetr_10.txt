@@ -1,0 +1,28 @@
+
+imagenetr_10|heldout (n=30)  corr(d, h): v2 deep 0.345, v3 pair 0.384
+  single v1              1.5 /  1.44  (+0.00 +- 0.00, p = nan)
+  single v2 deep         2.7 /  1.32  (-0.12 +- 0.15, p = 0.43)
+  nested v2 deep         6.2 /  2.52  (+1.09 +- 0.34, p = 0.003)
+  single v3 pair         6.2 /  1.35  (-0.08 +- 0.17, p = 0.62)
+  nested v3 pair        14.0 /  4.25  (+2.81 +- 0.33, p = 2.1e-09)
+
+imagenetr_10|seen|N=160 (n=20)  corr(d, h): v2 deep 0.397, v3 pair 0.578
+  single v1              5.2 /  1.90  (+0.00 +- 0.00, p = nan)
+  single v2 deep         4.6 /  1.81  (-0.10 +- 0.16, p = 0.56)
+  nested v2 deep         9.6 /  3.44  (+1.54 +- 0.23, p = 1.9e-06)
+  single v3 pair         3.1 /  2.15  (+0.25 +- 0.17, p = 0.16)
+  nested v3 pair         7.9 /  5.12  (+3.22 +- 0.16, p = 1.9e-14)
+
+imagenetr_10|seen|N=20 (n=20)  corr(d, h): v2 deep 0.280, v3 pair 0.303
+  single v1              2.6 /  0.71  (+0.00 +- 0.00, p = nan)
+  single v2 deep         1.6 /  0.66  (-0.05 +- 0.09, p = 0.59)
+  nested v2 deep         5.7 /  1.16  (+0.44 +- 0.20, p = 0.036)
+  single v3 pair         1.4 /  0.62  (-0.09 +- 0.06, p = 0.17)
+  nested v3 pair         4.0 /  1.01  (+0.30 +- 0.18, p = 0.11)
+
+imagenetr_10|seen|N=64 (n=20)  corr(d, h): v2 deep 0.367, v3 pair 0.464
+  single v1              3.5 /  1.33  (+0.00 +- 0.00, p = nan)
+  single v2 deep         3.7 /  1.36  (+0.03 +- 0.10, p = 0.77)
+  nested v2 deep         6.9 /  2.46  (+1.13 +- 0.22, p = 7.3e-05)
+  single v3 pair         3.6 /  1.57  (+0.24 +- 0.12, p = 0.053)
+  nested v3 pair         7.8 /  3.22  (+1.88 +- 0.27, p = 1.2e-06)

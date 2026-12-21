@@ -1,0 +1,49 @@
+
+acs_rep|heldout (n=9)  corr(d, h): v2 deep 0.230, v3 pair 0.230
+  single v1              3.0 /  0.21  (+0.00 +- 0.00, p = nan)
+  single v2 deep         8.5 /  0.07  (-0.13 +- 0.12, p = 0.31)
+  nested v2 deep         2.8 /  0.27  (+0.07 +- 0.21, p = 0.76)
+  single v3 pair         8.2 /  0.23  (+0.03 +- 0.21, p = 0.91)
+  nested v3 pair         0.9 /  0.02  (-0.19 +- 0.12, p = 0.15)
+
+acs_rep|seen|N=160 (n=10)  corr(d, h): v2 deep 0.242, v3 pair 0.243
+  single v1              2.9 /  0.11  (+0.00 +- 0.00, p = nan)
+  single v2 deep         1.4 /  0.03  (-0.08 +- 0.08, p = 0.39)
+  nested v2 deep         0.6 /  0.04  (-0.07 +- 0.08, p = 0.42)
+  single v3 pair         2.8 /  0.12  (+0.02 +- 0.12, p = 0.9)
+  nested v3 pair         0.2 /  0.05  (-0.06 +- 0.09, p = 0.53)
+
+acs_rep|seen|N=64 (n=10)  corr(d, h): v2 deep 0.222, v3 pair 0.226
+  single v1              3.6 /  0.17  (+0.00 +- 0.00, p = nan)
+  single v2 deep         4.1 /  0.24  (+0.08 +- 0.13, p = 0.56)
+  nested v2 deep         3.9 /  0.20  (+0.03 +- 0.11, p = 0.79)
+  single v3 pair         4.0 /  0.25  (+0.08 +- 0.14, p = 0.57)
+  nested v3 pair         3.1 /  0.18  (+0.01 +- 0.16, p = 0.94)
+
+acs_rep|shift|batch 128->16 (n=3)  corr(d, h): v2 deep 0.245, v3 pair 0.248
+  single v1              3.6 / -0.00  (+0.00 +- 0.00, p = nan)
+  single v2 deep         2.0 /  0.01  (+0.01 +- 0.01, p = 0.19)
+  nested v2 deep         0.2 /  0.01  (+0.01 +- 0.01, p = 0.17)
+  single v3 pair         2.7 /  0.00  (+0.00 +- 0.00, p = 0.28)
+  nested v3 pair         0.2 /  0.00  (+0.00 +- 0.00, p = 0.12)
+
+acs_rep|shift|batch 16->128 (n=3)  corr(d, h): v2 deep 0.244, v3 pair 0.248
+  single v1              8.0 /  0.45  (+0.00 +- 0.00, p = nan)
+  single v2 deep         3.6 /  0.23  (-0.22 +- 0.21, p = 0.41)
+  nested v2 deep         5.6 /  0.28  (-0.17 +- 0.24, p = 0.56)
+  single v3 pair         5.1 /  0.26  (-0.20 +- 0.25, p = 0.51)
+  nested v3 pair         0.7 /  0.04  (-0.41 +- 0.21, p = 0.19)
+
+acs_rep|shift|income low->high states (n=3)  corr(d, h): v2 deep 0.123, v3 pair 0.122
+  single v1             35.6 / -0.04  (+0.00 +- 0.00, p = nan)
+  single v2 deep        38.0 / -0.06  (-0.03 +- 0.00, p = 0.018)
+  nested v2 deep        46.4 /  0.08  (+0.11 +- 0.03, p = 0.055)
+  single v3 pair        38.7 / -0.05  (-0.01 +- 0.02, p = 0.43)
+  nested v3 pair        46.0 /  0.09  (+0.12 +- 0.02, p = 0.021)
+
+acs_rep|shift|year 2014,2016->2018 (n=3)  corr(d, h): v2 deep 0.211, v3 pair 0.208
+  single v1              0.7 /  0.02  (+0.00 +- 0.00, p = nan)
+  single v2 deep         5.7 /  0.19  (+0.18 +- 0.18, p = 0.44)
+  nested v2 deep         0.3 /  0.02  (+0.01 +- 0.01, p = 0.69)
+  single v3 pair         7.0 /  0.22  (+0.20 +- 0.16, p = 0.32)
+  nested v3 pair         8.0 /  0.24  (+0.22 +- 0.16, p = 0.32)

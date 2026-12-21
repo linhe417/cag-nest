@@ -1,0 +1,48 @@
+
+cifar_wild_lr|seen|N=160 (n=10)
+  CAG conformal                      3.0 /  0.32  (-0.91 +- 0.33, p = 0.021)  splits > alpha 1/10
+  atc conformal                      9.1 / -2.10  (-3.33 +- 0.44, p = 3.3e-05)  splits > alpha 2/10
+  conf conformal                     8.1 / -1.81  (-3.04 +- 0.45, p = 8.7e-05)  splits > alpha 2/10
+  learned selector conformal         5.6 /  1.04  (-0.20 +- 0.11, p = 0.11)  splits > alpha 0/10
+  risk monitor (conformal)           8.6 / -2.04  (-3.27 +- 0.53, p = 0.00016)  splits > alpha 3/10
+  Dis2 finite critic (conformal)    10.1 / -2.11  (-3.34 +- 0.41, p = 1.9e-05)  splits > alpha 5/10
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-1.23 +- 0.16, p = 2.8e-05)  splits > alpha 0/10
+  always best-on-cal                78.0 / -16.48  (-17.71 +- 0.37, p = 3.5e-12)  splits > alpha 10/10
+  conf plug-in                      92.6 / -33.71  (-34.94 +- 0.33, p = 3.4e-15)  splits > alpha 10/10
+  atc plug-in                       93.4 / -34.09  (-35.32 +- 0.37, p = 8.6e-15)  splits > alpha 10/10
+  learned selector plug-in           5.3 /  1.20  (-0.03 +- 0.10, p = 0.77)  splits > alpha 0/10
+  conf (LTT)                         6.2 / -1.27  (-2.50 +- 0.43, p = 0.00025)  splits > alpha 1/10
+  atc (LTT)                          6.1 / -1.25  (-2.49 +- 0.41, p = 0.00018)  splits > alpha 1/10
+  learned selector (LTT)             4.8 /  1.05  (-0.19 +- 0.11, p = 0.13)  splits > alpha 0/10
+  risk monitor (LTT)                 5.6 / -1.16  (-2.39 +- 0.37, p = 0.00011)  splits > alpha 1/10
+  Dis2 finite critic (LTT)           7.1 / -0.94  (-2.17 +- 0.32, p = 8.1e-05)  splits > alpha 0/10
+  CAG-blend                          5.3 /  1.23  (+0.00 +- 0.00, p = nan)  splits > alpha 1/10
+  nested + gate                      5.6 /  3.23  (+1.99 +- 0.06, p = 4.7e-11)  splits > alpha 1/10
+  nested + gate (v3)                 7.5 /  4.05  (+2.82 +- 0.08, p = 3.7e-11)  splits > alpha 2/10
+  CAG-blend (LTT)                    0.7 /  1.01  (-0.22 +- 0.09, p = 0.04)  splits > alpha 0/10
+  nested + gate (v3, LTT)            3.9 /  3.84  (+2.61 +- 0.08, p = 1.7e-10)  splits > alpha 1/10
+  oracle                             0.0 /  1.92  (+0.69 +- 0.06, p = 1.6e-06)  splits > alpha 0/10
+
+cifar_wild_lr|seen|N=64 (n=10)
+  CAG conformal                      3.3 /  0.02  (-1.08 +- 0.35, p = 0.014)  splits > alpha 1/10
+  atc conformal                      6.8 / -1.48  (-2.58 +- 0.31, p = 1.8e-05)  splits > alpha 3/10
+  conf conformal                     6.8 / -1.50  (-2.60 +- 0.38, p = 8.4e-05)  splits > alpha 4/10
+  learned selector conformal         5.8 /  0.70  (-0.40 +- 0.09, p = 0.0012)  splits > alpha 3/10
+  risk monitor (conformal)           6.8 / -1.55  (-2.65 +- 0.32, p = 1.6e-05)  splits > alpha 2/10
+  Dis2 finite critic (conformal)    10.4 / -2.44  (-3.54 +- 0.58, p = 0.00017)  splits > alpha 5/10
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-1.10 +- 0.08, p = 1.7e-07)  splits > alpha 0/10
+  always best-on-cal                77.4 / -16.81  (-17.91 +- 0.16, p = 2.4e-15)  splits > alpha 10/10
+  conf plug-in                      93.1 / -33.95  (-35.05 +- 0.20, p = 3.7e-17)  splits > alpha 10/10
+  atc plug-in                       93.7 / -34.24  (-35.34 +- 0.19, p = 1.9e-17)  splits > alpha 10/10
+  learned selector plug-in           6.7 /  1.07  (-0.03 +- 0.11, p = 0.81)  splits > alpha 1/10
+  conf (LTT)                         2.2 / -0.39  (-1.49 +- 0.16, p = 5.4e-06)  splits > alpha 0/10
+  atc (LTT)                          2.2 / -0.39  (-1.49 +- 0.16, p = 7.9e-06)  splits > alpha 0/10
+  learned selector (LTT)             0.0 /  0.00  (-1.10 +- 0.08, p = 1.7e-07)  splits > alpha 0/10
+  risk monitor (LTT)                 2.1 / -0.40  (-1.50 +- 0.21, p = 4.5e-05)  splits > alpha 0/10
+  Dis2 finite critic (LTT)           5.1 / -0.78  (-1.88 +- 0.60, p = 0.012)  splits > alpha 1/10
+  CAG-blend                          4.4 /  1.10  (+0.00 +- 0.00, p = nan)  splits > alpha 0/10
+  nested + gate                      5.6 /  2.63  (+1.53 +- 0.07, p = 7.3e-09)  splits > alpha 1/10
+  nested + gate (v3)                 7.2 /  3.39  (+2.29 +- 0.10, p = 3.2e-09)  splits > alpha 3/10
+  CAG-blend (LTT)                    0.7 /  0.50  (-0.60 +- 0.16, p = 0.0044)  splits > alpha 0/10
+  nested + gate (v3, LTT)            1.5 /  1.90  (+0.80 +- 0.44, p = 0.1)  splits > alpha 0/10
+  oracle                             0.0 /  2.00  (+0.90 +- 0.08, p = 1.6e-06)  splits > alpha 0/10

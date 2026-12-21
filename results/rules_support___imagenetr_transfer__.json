@@ -1,0 +1,82 @@
+{
+ "imagenetr_transfer|heldout": {
+  "_n": 5,
+  "_flagged": {
+   "0.05": 1.0,
+   "0.1": 1.0,
+   "0.2": 1.0
+  },
+  "CAG-blend": {
+   "harm": 0.37083333333333335,
+   "gain": 1.3800000000000001
+  },
+  "nested": {
+   "harm": 0.32333333333333336,
+   "gain": 1.7833333333333332
+  },
+  "nested v3": {
+   "harm": 0.30833333333333335,
+   "gain": 1.9526666666666672
+  },
+  "CAG-blend | abstain 0.05": {
+   "harm": 0.0,
+   "gain": 0.0
+  },
+  "nested | abstain 0.05": {
+   "harm": 0.0,
+   "gain": 0.0
+  },
+  "nested v3 | abstain 0.05": {
+   "harm": 0.0,
+   "gain": 0.0
+  },
+  "nested | fallback 0.05": {
+   "harm": 0.37083333333333335,
+   "gain": 1.3800000000000001
+  },
+  "nested v3 | fallback 0.05": {
+   "harm": 0.37083333333333335,
+   "gain": 1.3800000000000001
+  },
+  "CAG-blend | abstain 0.1": {
+   "harm": 0.0,
+   "gain": 0.0
+  },
+  "nested | abstain 0.1": {
+   "harm": 0.0,
+   "gain": 0.0
+  },
+  "nested v3 | abstain 0.1": {
+   "harm": 0.0,
+   "gain": 0.0
+  },
+  "nested | fallback 0.1": {
+   "harm": 0.37083333333333335,
+   "gain": 1.3800000000000001
+  },
+  "nested v3 | fallback 0.1": {
+   "harm": 0.37083333333333335,
+   "gain": 1.3800000000000001
+  },
+  "CAG-blend | abstain 0.2": {
+   "harm": 0.0,
+   "gain": 0.0
+  },
+  "nested | abstain 0.2": {
+   "harm": 0.0,
+   "gain": 0.0
+  },
+  "nested v3 | abstain 0.2": {
+   "harm": 0.0,
+   "gain": 0.0
+  },
+  "nested | fallback 0.2": {
+   "harm": 0.37083333333333335,
+   "gain": 1.3800000000000001
+  },
+  "nested v3 | fallback 0.2": {
+   "harm": 0.37083333333333335,
+   "gain": 1.3800000000000001
+  }
+ }
+}

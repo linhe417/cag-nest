@@ -1,0 +1,10 @@
+
+imagenetr_transfer|heldout (n=5)
+  alpha 0.05: CAG-blend 37.3/ 1.30 | nested whole 37.5/ 1.19 | loose gate 37.1/ 1.34 | nested + gate 32.3/ 1.78 | oracle single  0.0/ 3.96
+  alpha 0.1: CAG-blend 37.1/ 1.38 | nested whole 37.5/ 1.19 | loose gate 37.4/ 1.47 | nested + gate 32.3/ 1.78 | oracle single  0.0/ 3.96
+  alpha 0.2: CAG-blend 37.7/ 1.46 | nested whole 37.5/ 1.19 | loose gate 37.7/ 1.50 | nested + gate 32.3/ 1.78 | oracle single  0.0/ 3.96
+  group skewed|b<64      CAG-blend 58.3/-1.01 | nested whole 58.3/-1.19 | loose gate 58.0/-0.97 | nested + gate 55.0/-0.48 | oracle single  0.0/ 2.51
+  group skewed|b>=64     CAG-blend 29.3/ 1.72 | nested whole 30.0/ 1.52 | loose gate 28.3/ 1.66 | nested + gate 25.3/ 2.07 | oracle single  0.0/ 4.93
+  group uniform|b<64     CAG-blend 43.0/ 1.37 | nested whole 46.7/ 1.19 | loose gate 41.7/ 1.54 | nested + gate 33.7/ 1.90 | oracle single  0.0/ 3.46
+  group uniform|b>=64    CAG-blend 17.7/ 3.44 | nested whole 15.0/ 3.23 | loose gate 21.7/ 3.65 | nested + gate 15.3/ 3.65 | oracle single  0.0/ 4.96
+  held-out groups with harm > alpha (of 1): {'CAG-blend': 1, 'nested whole': 1, 'loose gate': 1, 'nested + gate': 1, 'oracle single': 0}

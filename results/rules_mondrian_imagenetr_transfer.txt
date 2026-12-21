@@ -1,0 +1,11 @@
+
+imagenetr_transfer|heldout (n=5)
+  CAG-blend | marginal            37.1 /  1.38   worst group skewed|b<64     58.3   groups > alpha 4
+  nested + gate | marginal        32.3 /  1.78   worst group skewed|b<64     55.0   groups > alpha 4
+  nested + gate (v3) | marginal   30.8 /  1.95   worst group skewed|b<64     53.0   groups > alpha 4
+  CAG-blend | batch               38.4 /  1.39   worst group skewed|b<64     58.3   groups > alpha 4
+  nested + gate | batch           32.3 /  1.78   worst group skewed|b<64     55.0   groups > alpha 4
+  nested + gate (v3) | batch      30.8 /  1.95   worst group skewed|b<64     53.0   groups > alpha 4
+  CAG-blend | batch x prior       37.8 /  1.42   worst group skewed|b<64     58.0   groups > alpha 4
+  nested + gate | batch x prior   32.3 /  1.78   worst group skewed|b<64     55.0   groups > alpha 4
+  nested + gate (v3) | batch x prior  30.8 /  1.95   worst group skewed|b<64     53.0   groups > alpha 4

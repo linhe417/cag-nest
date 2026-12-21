@@ -1,0 +1,36 @@
+
+imagenetr_transfer|heldout (n=5)
+  CAG conformal                     13.8 /  1.67  (+0.29 +- 0.14, p = 0.11)  splits > alpha 3/5
+  atc conformal                     77.0 / -0.61  (-1.99 +- 0.03, p = 3.2e-07)  splits > alpha 5/5
+  conf conformal                    85.0 / -0.92  (-2.30 +- 0.02, p = 5.7e-08)  splits > alpha 5/5
+  learned selector conformal        34.4 /  1.53  (+0.15 +- 0.04, p = 0.027)  splits > alpha 5/5
+  risk monitor (conformal)          78.8 / -0.43  (-1.81 +- 0.05, p = 4.5e-06)  splits > alpha 5/5
+  Dis2 finite critic (conformal)    34.2 /  1.56  (+0.18 +- 0.02, p = 0.0012)  splits > alpha 5/5
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-1.38 +- 0.02, p = 4.4e-07)  splits > alpha 0/5
+  always best-on-cal                35.0 /  1.54  (+0.15 +- 0.02, p = 0.0024)  splits > alpha 5/5
+  conf plug-in                      85.0 / -0.92  (-2.30 +- 0.02, p = 5.7e-08)  splits > alpha 5/5
+  atc plug-in                       80.0 / -0.61  (-1.99 +- 0.02, p = 1e-07)  splits > alpha 5/5
+  learned selector plug-in          34.7 /  1.51  (+0.13 +- 0.02, p = 0.0046)  splits > alpha 5/5
+  AETTA (conformal)                 27.9 /  1.54  (+0.16 +- 0.05, p = 0.029)  splits > alpha 5/5
+  AETTA (plug-in)                   33.8 /  1.62  (+0.24 +- 0.02, p = 0.00049)  splits > alpha 5/5
+  COT (conformal)                   41.2 /  1.85  (+0.47 +- 0.02, p = 3.2e-05)  splits > alpha 5/5
+  COT (plug-in)                     41.2 /  1.85  (+0.47 +- 0.02, p = 3.2e-05)  splits > alpha 5/5
+  MaNo (conformal)                  77.2 / -0.70  (-2.08 +- 0.03, p = 1.8e-07)  splits > alpha 5/5
+  MaNo (plug-in)                    82.1 / -0.75  (-2.13 +- 0.02, p = 7.8e-08)  splits > alpha 5/5
+  nuclear norm (conformal)          56.7 /  1.30  (-0.08 +- 0.02, p = 0.024)  splits > alpha 5/5
+  nuclear norm (plug-in)            56.7 /  1.30  (-0.08 +- 0.02, p = 0.024)  splits > alpha 5/5
+  conf (LTT)                        85.0 / -0.92  (-2.30 +- 0.02, p = 5.7e-08)  splits > alpha 5/5
+  atc (LTT)                         80.0 / -0.61  (-1.99 +- 0.02, p = 1e-07)  splits > alpha 5/5
+  learned selector (LTT)            35.5 /  1.49  (+0.11 +- 0.01, p = 0.0016)  splits > alpha 5/5
+  risk monitor (LTT)                79.8 / -0.44  (-1.82 +- 0.05, p = 3.4e-06)  splits > alpha 5/5
+  Dis2 finite critic (LTT)          34.2 /  1.56  (+0.18 +- 0.02, p = 0.0012)  splits > alpha 5/5
+  AETTA (LTT)                       32.0 /  1.61  (+0.23 +- 0.06, p = 0.021)  splits > alpha 5/5
+  COT (LTT)                         41.2 /  1.85  (+0.47 +- 0.02, p = 3.2e-05)  splits > alpha 5/5
+  MaNo (LTT)                        82.1 / -0.75  (-2.13 +- 0.02, p = 7.8e-08)  splits > alpha 5/5
+  nuclear norm (LTT)                56.7 /  1.30  (-0.08 +- 0.02, p = 0.024)  splits > alpha 5/5
+  CAG-blend                         37.1 /  1.38  (+0.00 +- 0.00, p = nan)  splits > alpha 5/5
+  nested + gate                     32.3 /  1.78  (+0.40 +- 0.05, p = 0.0013)  splits > alpha 5/5
+  nested + gate (v3)                30.8 /  1.95  (+0.57 +- 0.05, p = 0.00023)  splits > alpha 5/5
+  CAG-blend (LTT)                   37.5 /  1.31  (-0.07 +- 0.02, p = 0.0095)  splits > alpha 5/5
+  nested + gate (v3, LTT)           30.8 /  1.95  (+0.57 +- 0.05, p = 0.00023)  splits > alpha 5/5
+  oracle                             0.0 /  3.96  (+2.58 +- 0.02, p = 3.6e-08)  splits > alpha 0/5

@@ -1,0 +1,6 @@
+{
+ "real_val_accuracy": 0.9059413027916965,
+ "epochs": 10,
+ "n_train": 62637,
+ "n_val": 6985
+}

@@ -1,0 +1,15 @@
+{
+ "ms": {
+  "offline: reference counts (100 domains)": 75.55,
+  "offline: fit CAG-model (100 domains)": 12770.49,
+  "CAG decision at fixed Gamma": 0.45,
+  "CAG decision + robustness values": 0.55,
+  "CAG-blend decision (30-point Gamma grid)": 41.57,
+  "learned selector decision": 10.91,
+  "Dis2 finite critic / risk monitor scores": 0.16,
+  "one ResNet-20 forward pass, 1000 images": 1486.21
+ },
+ "batch": 1000,
+ "updates": 4,
+ "threads": 1
+}

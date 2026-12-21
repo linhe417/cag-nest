@@ -1,0 +1,7 @@
+
+imagenetr_transfer|heldout (n=5)  corr(d, h): v2 deep 0.171, v3 pair 0.185
+  single v1             37.1 /  1.38  (+0.00 +- 0.00, p = nan)
+  single v2 deep        37.4 /  1.47  (+0.09 +- 0.02, p = 0.013)
+  nested v2 deep        32.3 /  1.78  (+0.40 +- 0.05, p = 0.0013)
+  single v3 pair        37.4 /  1.48  (+0.10 +- 0.02, p = 0.0051)
+  nested v3 pair        30.8 /  1.95  (+0.57 +- 0.05, p = 0.00023)

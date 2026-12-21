@@ -1,0 +1,98 @@
+
+cifar_modern|shift|batch 128->16 (n=3)  corr(d, h): v2 deep 0.652, v3 pair 0.672
+  single v1              0.7 /  4.97  (+0.00 +- 0.00)
+  single v2 deep         0.2 /  5.38  (+0.40 +- 0.40)
+  nested v2 deep         7.6 /  8.42  (+3.45 +- 0.50)
+  single v3 pair         4.2 /  5.60  (+0.63 +- 0.40)
+  nested v3 pair         9.3 /  8.82  (+3.85 +- 0.43)
+
+cifar_modern|shift|batch 16->128 (n=3)  corr(d, h): v2 deep 0.684, v3 pair 0.699
+  single v1              5.8 /  6.70  (+0.00 +- 0.00)
+  single v2 deep        10.0 /  6.67  (-0.02 +- 0.05)
+  nested v2 deep         7.3 /  9.43  (+2.73 +- 0.06)
+  single v3 pair         9.1 /  6.76  (+0.06 +- 0.08)
+  nested v3 pair         6.0 /  9.70  (+3.01 +- 0.04)
+
+cifar_modern|shift|prior uniform->skewed (n=3)  corr(d, h): v2 deep 0.229, v3 pair 0.329
+  single v1             47.3 / -4.67  (+0.00 +- 0.00)
+  single v2 deep        48.0 / -5.08  (-0.41 +- 0.41)
+  nested v2 deep        72.9 / -6.09  (-1.42 +- 0.49)
+  single v3 pair        36.7 / -2.43  (+2.23 +- 0.43)
+  nested v3 pair        71.1 / -3.95  (+0.72 +- 0.39)
+
+cifar_modern|shift|severity low->high (n=3)  corr(d, h): v2 deep 0.647, v3 pair 0.676
+  single v1              4.2 / 11.09  (+0.00 +- 0.00)
+  single v2 deep         6.4 / 11.71  (+0.62 +- 0.31)
+  nested v2 deep         2.5 / 14.58  (+3.50 +- 0.12)
+  single v3 pair         4.4 / 11.38  (+0.29 +- 0.33)
+  nested v3 pair         2.5 / 15.29  (+4.20 +- 0.24)
+
+cifar|shift|batch 128->16 (n=3)  corr(d, h): v2 deep 0.618, v3 pair 0.662
+  single v1              0.7 /  4.44  (+0.00 +- 0.00)
+  single v2 deep        10.2 /  3.03  (-1.41 +- 0.42)
+  nested v2 deep        24.7 /  5.20  (+0.76 +- 0.66)
+  single v3 pair         7.1 /  4.19  (-0.25 +- 1.38)
+  nested v3 pair        17.8 /  7.07  (+2.63 +- 1.13)
+
+cifar|shift|batch 16->128 (n=3)  corr(d, h): v2 deep 0.685, v3 pair 0.699
+  single v1              6.0 /  7.09  (+0.00 +- 0.00)
+  single v2 deep         7.1 /  7.10  (+0.02 +- 0.05)
+  nested v2 deep         9.1 /  9.80  (+2.71 +- 0.15)
+  single v3 pair         4.2 /  7.21  (+0.13 +- 0.06)
+  nested v3 pair         8.2 / 10.11  (+3.03 +- 0.17)
+
+cifar|shift|prior uniform->skewed (n=3)  corr(d, h): v2 deep 0.250, v3 pair 0.346
+  single v1             41.3 / -2.92  (+0.00 +- 0.00)
+  single v2 deep        51.3 / -5.18  (-2.26 +- 2.74)
+  nested v2 deep        75.8 / -6.06  (-3.14 +- 2.36)
+  single v3 pair        43.8 / -3.54  (-0.62 +- 2.16)
+  nested v3 pair        73.1 / -3.75  (-0.83 +- 2.26)
+
+cifar|shift|severity low->high (n=3)  corr(d, h): v2 deep 0.644, v3 pair 0.672
+  single v1              4.4 / 10.71  (+0.00 +- 0.00)
+  single v2 deep         4.7 / 11.46  (+0.75 +- 0.44)
+  nested v2 deep         2.5 / 14.32  (+3.61 +- 0.25)
+  single v3 pair         6.1 / 11.77  (+1.06 +- 0.41)
+  nested v3 pair         3.6 / 14.88  (+4.18 +- 0.28)
+
+digits_replace|shift|batch >=64 -> <=16 (n=3)  corr(d, h): v2 deep 0.555, v3 pair 0.589
+  single v1              4.9 /  6.17  (+0.00 +- 0.00)
+  single v2 deep         4.5 /  6.01  (-0.17 +- 0.05)
+  nested v2 deep         3.9 /  5.98  (-0.19 +- 0.76)
+  single v3 pair         3.5 /  6.56  (+0.38 +- 0.29)
+  nested v3 pair         3.5 /  6.41  (+0.23 +- 0.73)
+
+digits_replace|shift|one family->two (n=3)  corr(d, h): v2 deep 0.472, v3 pair 0.512
+  single v1             10.0 /  5.75  (+0.00 +- 0.00)
+  single v2 deep        12.5 /  6.24  (+0.49 +- 0.37)
+  nested v2 deep        15.5 /  7.12  (+1.37 +- 0.25)
+  single v3 pair        14.3 /  6.77  (+1.02 +- 0.38)
+  nested v3 pair        14.3 /  7.70  (+1.95 +- 0.31)
+
+digits_replace|shift|photometric->geometric (n=3)  corr(d, h): v2 deep 0.361, v3 pair 0.397
+  single v1             20.1 /  4.29  (+0.00 +- 0.00)
+  single v2 deep        20.8 /  4.31  (+0.02 +- 0.31)
+  nested v2 deep        35.1 /  4.32  (+0.03 +- 0.34)
+  single v3 pair        27.9 /  4.85  (+0.56 +- 0.39)
+  nested v3 pair        33.0 /  4.90  (+0.61 +- 0.43)
+
+digits_tta|shift|batch >=64 -> <=16 (n=3)  corr(d, h): v2 deep 0.418, v3 pair 0.505
+  single v1             17.7 /  6.69  (+0.00 +- 0.00)
+  single v2 deep        17.1 /  6.84  (+0.15 +- 0.20)
+  nested v2 deep        16.5 /  6.97  (+0.29 +- 0.26)
+  single v3 pair        19.8 /  7.18  (+0.50 +- 0.10)
+  nested v3 pair        22.6 /  7.45  (+0.76 +- 0.24)
+
+digits_tta|shift|one family->two (n=3)  corr(d, h): v2 deep 0.356, v3 pair 0.484
+  single v1             10.6 /  6.76  (+0.00 +- 0.00)
+  single v2 deep         7.6 /  7.00  (+0.24 +- 0.14)
+  nested v2 deep        13.9 /  7.20  (+0.44 +- 0.18)
+  single v3 pair         8.6 /  7.80  (+1.04 +- 0.38)
+  nested v3 pair        20.2 /  8.00  (+1.24 +- 0.34)
+
+digits_tta|shift|photometric->geometric (n=3)  corr(d, h): v2 deep 0.303, v3 pair 0.373
+  single v1             22.3 /  5.54  (+0.00 +- 0.00)
+  single v2 deep        19.5 /  5.18  (-0.36 +- 0.11)
+  nested v2 deep        22.9 /  5.41  (-0.13 +- 0.09)
+  single v3 pair        29.1 /  5.77  (+0.23 +- 0.13)
+  nested v3 pair        32.1 /  5.94  (+0.40 +- 0.10)

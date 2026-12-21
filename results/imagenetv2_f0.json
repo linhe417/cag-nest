@@ -1,0 +1,9 @@
+{
+ "n_worlds": 96,
+ "f0_accuracy_uniform": 0.7068333333333333,
+ "by_variant": {
+  "matched-frequency": 0.636,
+  "threshold0.7": 0.7092499999999999,
+  "top-images": 0.77525
+ }
+}

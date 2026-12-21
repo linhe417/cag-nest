@@ -1,0 +1,14 @@
+{
+ "task": "coverage",
+ "source": "California 2014",
+ "n_train": 122140,
+ "n_val": 30536,
+ "val_acc": 0.7780324816703796,
+ "majority_rate_val": 0.7061828661252292,
+ "sanity_ok": true,
+ "d": 102,
+ "prior": [
+  107166,
+  45510
+ ]
+}

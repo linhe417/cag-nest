@@ -1,0 +1,476 @@
+
+cifar_modern|heldout (n=30)
+  CAG conformal                      5.7 /  3.38  (-2.85 +- 0.50)  splits > alpha 3/30
+  atc conformal                     10.5 / -0.94  (-7.17 +- 1.19)  splits > alpha 9/30
+  conf conformal                    10.2 / -0.74  (-6.97 +- 1.16)  splits > alpha 8/30
+  learned selector conformal         6.8 /  5.89  (-0.35 +- 0.19)  splits > alpha 8/30
+  risk monitor (conformal)           9.2 /  1.24  (-4.99 +- 0.93)  splits > alpha 8/30
+  Dis2 finite critic (conformal)     9.8 /  1.32  (-4.91 +- 0.59)  splits > alpha 11/30
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-6.23 +- 1.04)  splits > alpha 0/30
+  always best-on-cal                59.3 / -1.42  (-7.65 +- 0.76)  splits > alpha 30/30
+  CAG-blend                          4.7 /  6.23  (+0.00 +- 0.00)  splits > alpha 4/30
+  nested + gate                      6.5 /  9.46  (+3.23 +- 0.25)  splits > alpha 5/30
+  nested + gate (v3)                 6.7 /  9.63  (+3.40 +- 0.26)  splits > alpha 5/30
+  oracle                             0.0 /  6.96  (+0.73 +- 0.14)  splits > alpha 0/30
+
+cifar_modern|seen|N=160 (n=12)
+  CAG conformal                      5.9 /  3.48  (-2.43 +- 0.18)  splits > alpha 1/12
+  atc conformal                      8.4 / -0.85  (-6.75 +- 0.26)  splits > alpha 2/12
+  conf conformal                     8.7 / -0.75  (-6.65 +- 0.26)  splits > alpha 4/12
+  learned selector conformal         6.0 /  5.21  (-0.70 +- 0.19)  splits > alpha 2/12
+  risk monitor (conformal)           7.7 /  1.16  (-4.75 +- 0.24)  splits > alpha 1/12
+  Dis2 finite critic (conformal)    10.1 /  1.15  (-4.75 +- 0.25)  splits > alpha 6/12
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-5.90 +- 0.18)  splits > alpha 0/12
+  always best-on-cal                61.2 / -1.80  (-7.71 +- 0.21)  splits > alpha 12/12
+  CAG-blend                          2.8 /  5.90  (+0.00 +- 0.00)  splits > alpha 1/12
+  nested + gate                      6.3 /  9.12  (+3.22 +- 0.13)  splits > alpha 0/12
+  nested + gate (v3)                 6.0 /  9.48  (+3.58 +- 0.13)  splits > alpha 0/12
+  oracle                             0.0 /  6.57  (+0.67 +- 0.08)  splits > alpha 0/12
+
+cifar_modern|seen|N=20 (n=6)
+  CAG conformal                      9.6 /  3.08  (-1.74 +- 0.48)  splits > alpha 1/6
+  atc conformal                     15.4 / -2.44  (-7.27 +- 1.68)  splits > alpha 4/6
+  conf conformal                    15.6 / -2.41  (-7.24 +- 1.74)  splits > alpha 3/6
+  learned selector conformal         0.0 /  0.00  (-4.83 +- 0.24)  splits > alpha 0/6
+  risk monitor (conformal)          12.0 /  1.28  (-3.54 +- 0.52)  splits > alpha 1/6
+  Dis2 finite critic (conformal)    10.3 /  0.77  (-4.06 +- 0.58)  splits > alpha 2/6
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-4.83 +- 0.24)  splits > alpha 0/6
+  always best-on-cal                60.2 / -1.68  (-6.51 +- 0.37)  splits > alpha 6/6
+  CAG-blend                          8.4 /  4.83  (+0.00 +- 0.00)  splits > alpha 2/6
+  nested + gate                      5.0 /  6.17  (+1.34 +- 0.76)  splits > alpha 1/6
+  nested + gate (v3)                 5.7 /  6.53  (+1.70 +- 0.56)  splits > alpha 1/6
+  oracle                             0.0 /  6.95  (+2.12 +- 0.29)  splits > alpha 0/6
+
+cifar_modern|seen|N=240 (n=6)
+  CAG conformal                      5.8 /  2.91  (-2.52 +- 0.55)  splits > alpha 1/6
+  atc conformal                      9.2 / -0.82  (-6.26 +- 0.56)  splits > alpha 1/6
+  conf conformal                     8.9 / -0.59  (-6.02 +- 0.50)  splits > alpha 1/6
+  learned selector conformal         5.3 /  5.35  (-0.08 +- 0.18)  splits > alpha 0/6
+  risk monitor (conformal)           7.2 /  1.38  (-4.06 +- 0.33)  splits > alpha 1/6
+  Dis2 finite critic (conformal)    12.5 /  0.62  (-4.81 +- 0.64)  splits > alpha 2/6
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-5.44 +- 0.39)  splits > alpha 0/6
+  always best-on-cal                61.7 / -2.49  (-7.92 +- 0.27)  splits > alpha 6/6
+  CAG-blend                          4.2 /  5.44  (+0.00 +- 0.00)  splits > alpha 1/6
+  nested + gate                      6.7 /  8.77  (+3.33 +- 0.23)  splits > alpha 1/6
+  nested + gate (v3)                 6.1 /  9.12  (+3.68 +- 0.23)  splits > alpha 0/6
+  oracle                             0.0 /  6.18  (+0.74 +- 0.06)  splits > alpha 0/6
+
+cifar_modern|seen|N=64 (n=12)
+  CAG conformal                      6.6 /  3.16  (-2.38 +- 0.41)  splits > alpha 3/12
+  atc conformal                      8.3 / -0.62  (-6.16 +- 0.24)  splits > alpha 4/12
+  conf conformal                     8.2 / -0.48  (-6.02 +- 0.24)  splits > alpha 4/12
+  learned selector conformal         4.1 /  4.71  (-0.83 +- 0.29)  splits > alpha 1/12
+  risk monitor (conformal)           7.6 /  0.83  (-4.72 +- 0.29)  splits > alpha 4/12
+  Dis2 finite critic (conformal)     9.6 /  1.29  (-4.26 +- 0.25)  splits > alpha 6/12
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-5.54 +- 0.21)  splits > alpha 0/12
+  always best-on-cal                59.8 / -1.57  (-7.11 +- 0.26)  splits > alpha 12/12
+  CAG-blend                          6.0 /  5.54  (+0.00 +- 0.00)  splits > alpha 3/12
+  nested + gate                      7.3 /  8.54  (+2.99 +- 0.23)  splits > alpha 2/12
+  nested + gate (v3)                 5.9 /  8.72  (+3.18 +- 0.27)  splits > alpha 3/12
+  oracle                             0.0 /  6.91  (+1.36 +- 0.27)  splits > alpha 0/12
+
+cifar_modern|shift|batch 128->16 (n=3)
+  CAG conformal                      0.0 /  0.67  (-4.30 +- 0.47)  splits > alpha 0/3
+  atc conformal                     51.8 / -16.02  (-20.99 +- 1.09)  splits > alpha 3/3
+  conf conformal                    50.7 / -15.46  (-20.43 +- 0.91)  splits > alpha 3/3
+  learned selector conformal        10.7 /  4.47  (-0.50 +- 0.41)  splits > alpha 1/3
+  risk monitor (conformal)          34.9 / -6.01  (-10.99 +- 0.65)  splits > alpha 3/3
+  Dis2 finite critic (conformal)     0.0 /  1.41  (-3.56 +- 0.39)  splits > alpha 0/3
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-4.97 +- 0.44)  splits > alpha 0/3
+  always best-on-cal                68.7 / -4.63  (-9.60 +- 0.44)  splits > alpha 3/3
+  CAG-blend                          0.7 /  4.97  (+0.00 +- 0.00)  splits > alpha 0/3
+  nested + gate                      7.6 /  8.42  (+3.45 +- 0.50)  splits > alpha 0/3
+  nested + gate (v3)                 9.3 /  8.82  (+3.85 +- 0.43)  splits > alpha 1/3
+  oracle                             0.0 /  6.39  (+1.42 +- 0.44)  splits > alpha 0/3
+
+cifar_modern|shift|batch 16->128 (n=3)
+  CAG conformal                     43.8 / -0.05  (-6.75 +- 0.08)  splits > alpha 3/3
+  atc conformal                      0.0 /  0.96  (-5.73 +- 0.04)  splits > alpha 0/3
+  conf conformal                     0.0 /  1.16  (-5.53 +- 0.07)  splits > alpha 0/3
+  learned selector conformal        18.9 /  3.06  (-3.63 +- 1.25)  splits > alpha 2/3
+  risk monitor (conformal)           0.0 /  1.93  (-4.77 +- 0.33)  splits > alpha 0/3
+  Dis2 finite critic (conformal)    20.2 / -0.90  (-7.59 +- 0.41)  splits > alpha 3/3
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-6.70 +- 0.05)  splits > alpha 0/3
+  always best-on-cal                55.3 / -0.44  (-7.14 +- 0.05)  splits > alpha 3/3
+  CAG-blend                          5.8 /  6.70  (+0.00 +- 0.00)  splits > alpha 0/3
+  nested + gate                      7.3 /  9.43  (+2.73 +- 0.06)  splits > alpha 0/3
+  nested + gate (v3)                 6.0 /  9.70  (+3.01 +- 0.04)  splits > alpha 0/3
+  oracle                             0.0 /  7.53  (+0.84 +- 0.05)  splits > alpha 0/3
+
+cifar_modern|shift|prior uniform->skewed (n=3)
+  CAG conformal                     33.3 / -3.06  (+1.61 +- 0.33)  splits > alpha 3/3
+  atc conformal                      4.9 /  0.10  (+4.77 +- 0.36)  splits > alpha 0/3
+  conf conformal                     4.7 /  0.32  (+4.98 +- 0.35)  splits > alpha 0/3
+  learned selector conformal        66.4 / -10.23  (-5.56 +- 1.09)  splits > alpha 3/3
+  risk monitor (conformal)           4.2 /  0.45  (+5.12 +- 0.30)  splits > alpha 0/3
+  Dis2 finite critic (conformal)    42.4 / -4.22  (+0.44 +- 0.37)  splits > alpha 3/3
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (+4.67 +- 0.35)  splits > alpha 0/3
+  always best-on-cal                76.0 / -10.35  (-5.68 +- 0.35)  splits > alpha 3/3
+  CAG-blend                         47.3 / -4.67  (+0.00 +- 0.00)  splits > alpha 3/3
+  nested + gate                     72.9 / -6.09  (-1.42 +- 0.49)  splits > alpha 3/3
+  nested + gate (v3)                71.1 / -3.95  (+0.72 +- 0.39)  splits > alpha 3/3
+  oracle                             0.0 /  4.40  (+9.07 +- 0.35)  splits > alpha 0/3
+
+cifar_modern|shift|severity low->high (n=3)
+  CAG conformal                      5.3 /  8.31  (-2.78 +- 0.73)  splits > alpha 0/3
+  atc conformal                     27.5 / -2.40  (-13.49 +- 0.77)  splits > alpha 3/3
+  conf conformal                    25.0 / -1.67  (-12.75 +- 0.63)  splits > alpha 3/3
+  learned selector conformal         5.3 /  8.10  (-2.98 +- 0.64)  splits > alpha 0/3
+  risk monitor (conformal)          17.2 /  4.74  (-6.35 +- 0.61)  splits > alpha 3/3
+  Dis2 finite critic (conformal)     1.4 /  2.70  (-8.39 +- 0.19)  splits > alpha 0/3
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-11.09 +- 0.23)  splits > alpha 0/3
+  always best-on-cal                37.5 /  7.20  (-3.88 +- 0.23)  splits > alpha 3/3
+  CAG-blend                          4.2 / 11.09  (+0.00 +- 0.00)  splits > alpha 0/3
+  nested + gate                      2.5 / 14.58  (+3.50 +- 0.12)  splits > alpha 0/3
+  nested + gate (v3)                 2.5 / 15.29  (+4.20 +- 0.24)  splits > alpha 0/3
+  oracle                             0.0 / 12.70  (+1.61 +- 0.23)  splits > alpha 0/3
+
+cifar_wild10|seen|N=160 (n=6)
+  CAG conformal                      4.8 /  1.20  (-1.20 +- 0.11)  splits > alpha 0/6
+  atc conformal                      8.2 / -2.02  (-4.42 +- 0.40)  splits > alpha 2/6
+  conf conformal                     8.9 / -2.31  (-4.71 +- 0.48)  splits > alpha 2/6
+  learned selector conformal         6.9 /  2.69  (+0.29 +- 0.24)  splits > alpha 1/6
+  risk monitor (conformal)           8.6 / -2.25  (-4.64 +- 0.53)  splits > alpha 1/6
+  Dis2 finite critic (conformal)     7.7 /  0.04  (-2.35 +- 0.12)  splits > alpha 1/6
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-2.39 +- 0.13)  splits > alpha 0/6
+  always best-on-cal                53.8 /  1.87  (-0.53 +- 0.10)  splits > alpha 6/6
+  CAG-blend                          1.5 /  2.39  (+0.00 +- 0.00)  splits > alpha 0/6
+  nested + gate                      2.4 /  3.17  (+0.78 +- 0.34)  splits > alpha 0/6
+  nested + gate (v3)                 7.6 /  4.41  (+2.02 +- 0.46)  splits > alpha 3/6
+  oracle                             0.0 /  4.76  (+2.37 +- 0.16)  splits > alpha 0/6
+
+cifar_wild10|seen|N=64 (n=6)
+  CAG conformal                      4.2 /  0.76  (-1.20 +- 0.92)  splits > alpha 1/6
+  atc conformal                      5.2 / -1.20  (-3.16 +- 0.56)  splits > alpha 1/6
+  conf conformal                     5.5 / -1.26  (-3.22 +- 0.54)  splits > alpha 1/6
+  learned selector conformal         4.7 /  1.48  (-0.48 +- 0.27)  splits > alpha 1/6
+  risk monitor (conformal)           5.6 / -1.38  (-3.33 +- 0.34)  splits > alpha 0/6
+  Dis2 finite critic (conformal)     7.6 /  0.04  (-1.92 +- 0.29)  splits > alpha 1/6
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-1.96 +- 0.30)  splits > alpha 0/6
+  always best-on-cal                53.5 /  1.51  (-0.45 +- 0.44)  splits > alpha 6/6
+  CAG-blend                          2.4 /  1.96  (+0.00 +- 0.00)  splits > alpha 0/6
+  nested + gate                      4.0 /  2.51  (+0.55 +- 0.21)  splits > alpha 1/6
+  nested + gate (v3)                 4.8 /  3.18  (+1.22 +- 0.42)  splits > alpha 1/6
+  oracle                             0.0 /  4.96  (+3.01 +- 0.27)  splits > alpha 0/6
+
+cifar|heldout (n=30)
+  CAG conformal                      6.8 /  4.38  (-1.74 +- 0.28)  splits > alpha 5/30
+  atc conformal                      9.8 / -0.80  (-6.92 +- 1.17)  splits > alpha 9/30
+  conf conformal                    10.0 / -0.64  (-6.75 +- 1.19)  splits > alpha 9/30
+  learned selector conformal         7.0 /  5.96  (-0.15 +- 0.11)  splits > alpha 6/30
+  risk monitor (conformal)           8.3 /  2.13  (-3.99 +- 0.75)  splits > alpha 8/30
+  Dis2 finite critic (conformal)     9.5 /  1.42  (-4.70 +- 0.53)  splits > alpha 8/30
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-6.12 +- 1.14)  splits > alpha 0/30
+  always best-on-cal                58.0 / -1.74  (-7.86 +- 0.77)  splits > alpha 30/30
+  CAG-blend                          7.5 /  6.12  (+0.00 +- 0.00)  splits > alpha 9/30
+  nested + gate                      6.5 /  9.36  (+3.24 +- 0.24)  splits > alpha 6/30
+  nested + gate (v3)                 6.3 /  9.49  (+3.37 +- 0.33)  splits > alpha 5/30
+  oracle                             0.0 /  6.89  (+0.77 +- 0.14)  splits > alpha 0/30
+
+cifar|seen|N=160 (n=12)
+  CAG conformal                      6.0 /  4.40  (-1.48 +- 0.12)  splits > alpha 0/12
+  atc conformal                     10.0 / -1.01  (-6.89 +- 0.29)  splits > alpha 5/12
+  conf conformal                     9.7 / -0.78  (-6.67 +- 0.28)  splits > alpha 3/12
+  learned selector conformal         6.7 /  5.47  (-0.41 +- 0.09)  splits > alpha 2/12
+  risk monitor (conformal)           8.9 /  1.57  (-4.31 +- 0.26)  splits > alpha 3/12
+  Dis2 finite critic (conformal)     9.6 /  1.30  (-4.58 +- 0.41)  splits > alpha 4/12
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-5.89 +- 0.18)  splits > alpha 0/12
+  always best-on-cal                58.9 / -1.92  (-7.81 +- 0.25)  splits > alpha 12/12
+  CAG-blend                          7.3 /  5.89  (+0.00 +- 0.00)  splits > alpha 3/12
+  nested + gate                      6.2 /  9.16  (+3.28 +- 0.10)  splits > alpha 0/12
+  nested + gate (v3)                 6.1 /  9.49  (+3.61 +- 0.09)  splits > alpha 0/12
+  oracle                             0.0 /  6.60  (+0.72 +- 0.07)  splits > alpha 0/12
+
+cifar|seen|N=20 (n=6)
+  CAG conformal                     10.4 /  4.22  (-0.15 +- 1.05)  splits > alpha 2/6
+  atc conformal                     17.6 / -3.01  (-7.38 +- 2.32)  splits > alpha 4/6
+  conf conformal                    18.7 / -3.30  (-7.67 +- 2.35)  splits > alpha 4/6
+  learned selector conformal         0.0 /  0.00  (-4.37 +- 0.72)  splits > alpha 0/6
+  risk monitor (conformal)          14.6 /  0.19  (-4.18 +- 1.35)  splits > alpha 3/6
+  Dis2 finite critic (conformal)    13.8 /  1.18  (-3.19 +- 0.91)  splits > alpha 3/6
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-4.37 +- 0.72)  splits > alpha 0/6
+  always best-on-cal                59.0 / -2.10  (-6.47 +- 0.89)  splits > alpha 6/6
+  CAG-blend                          5.2 /  4.37  (+0.00 +- 0.00)  splits > alpha 1/6
+  nested + gate                      5.4 /  6.64  (+2.27 +- 0.99)  splits > alpha 1/6
+  nested + gate (v3)                 6.0 /  7.10  (+2.74 +- 0.76)  splits > alpha 1/6
+  oracle                             0.0 /  6.85  (+2.48 +- 0.77)  splits > alpha 0/6
+
+cifar|seen|N=240 (n=6)
+  CAG conformal                      5.6 /  4.36  (-1.50 +- 0.29)  splits > alpha 0/6
+  atc conformal                      8.9 / -0.61  (-6.46 +- 0.41)  splits > alpha 2/6
+  conf conformal                     8.9 / -0.37  (-6.23 +- 0.35)  splits > alpha 2/6
+  learned selector conformal         6.9 /  5.70  (-0.16 +- 0.06)  splits > alpha 0/6
+  risk monitor (conformal)           7.5 /  2.42  (-3.44 +- 0.50)  splits > alpha 1/6
+  Dis2 finite critic (conformal)    10.3 /  0.76  (-5.09 +- 0.63)  splits > alpha 2/6
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-5.86 +- 0.38)  splits > alpha 0/6
+  always best-on-cal                60.6 / -2.79  (-8.65 +- 0.35)  splits > alpha 6/6
+  CAG-blend                          6.9 /  5.86  (+0.00 +- 0.00)  splits > alpha 1/6
+  nested + gate                      6.9 /  8.78  (+2.92 +- 0.15)  splits > alpha 0/6
+  nested + gate (v3)                 5.8 /  9.21  (+3.35 +- 0.20)  splits > alpha 0/6
+  oracle                             0.0 /  6.58  (+0.72 +- 0.13)  splits > alpha 0/6
+
+cifar|seen|N=64 (n=12)
+  CAG conformal                      5.9 /  4.28  (-1.36 +- 0.20)  splits > alpha 0/12
+  atc conformal                      8.9 / -0.79  (-6.43 +- 0.39)  splits > alpha 3/12
+  conf conformal                     8.9 / -0.72  (-6.36 +- 0.36)  splits > alpha 3/12
+  learned selector conformal         5.9 /  4.26  (-1.38 +- 0.27)  splits > alpha 3/12
+  risk monitor (conformal)           8.1 /  0.96  (-4.68 +- 0.18)  splits > alpha 3/12
+  Dis2 finite critic (conformal)     7.8 /  1.55  (-4.09 +- 0.29)  splits > alpha 3/12
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-5.64 +- 0.16)  splits > alpha 0/12
+  always best-on-cal                58.4 / -1.97  (-7.61 +- 0.24)  splits > alpha 12/12
+  CAG-blend                          4.5 /  5.64  (+0.00 +- 0.00)  splits > alpha 1/12
+  nested + gate                      6.2 /  8.52  (+2.88 +- 0.11)  splits > alpha 1/12
+  nested + gate (v3)                 6.0 /  8.78  (+3.14 +- 0.12)  splits > alpha 0/12
+  oracle                             0.0 /  6.77  (+1.13 +- 0.19)  splits > alpha 0/12
+
+cifar|shift|batch 128->16 (n=3)
+  CAG conformal                      0.0 /  0.68  (-3.76 +- 0.75)  splits > alpha 0/3
+  atc conformal                     49.1 / -15.17  (-19.61 +- 0.45)  splits > alpha 3/3
+  conf conformal                    46.2 / -13.87  (-18.31 +- 0.81)  splits > alpha 3/3
+  learned selector conformal         8.0 /  4.21  (-0.23 +- 0.47)  splits > alpha 0/3
+  risk monitor (conformal)          30.7 / -6.35  (-10.79 +- 0.64)  splits > alpha 3/3
+  Dis2 finite critic (conformal)     2.2 /  1.40  (-3.04 +- 0.35)  splits > alpha 0/3
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-4.44 +- 0.53)  splits > alpha 0/3
+  always best-on-cal                69.3 / -5.99  (-10.43 +- 0.53)  splits > alpha 3/3
+  CAG-blend                          0.7 /  4.44  (+0.00 +- 0.00)  splits > alpha 0/3
+  nested + gate                     24.7 /  5.20  (+0.76 +- 0.66)  splits > alpha 3/3
+  nested + gate (v3)                17.8 /  7.07  (+2.63 +- 1.13)  splits > alpha 2/3
+  oracle                             0.0 /  5.90  (+1.46 +- 0.53)  splits > alpha 0/3
+
+cifar|shift|batch 16->128 (n=3)
+  CAG conformal                     19.8 /  3.83  (-3.25 +- 0.65)  splits > alpha 3/3
+  atc conformal                      0.0 /  0.90  (-6.19 +- 0.07)  splits > alpha 0/3
+  conf conformal                     0.0 /  1.08  (-6.00 +- 0.22)  splits > alpha 0/3
+  learned selector conformal        11.3 /  5.63  (-1.45 +- 0.43)  splits > alpha 1/3
+  risk monitor (conformal)           0.0 /  1.25  (-5.84 +- 0.17)  splits > alpha 0/3
+  Dis2 finite critic (conformal)    16.4 / -1.75  (-8.83 +- 0.19)  splits > alpha 3/3
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-7.09 +- 0.04)  splits > alpha 0/3
+  always best-on-cal                52.7 /  0.08  (-7.01 +- 0.04)  splits > alpha 3/3
+  CAG-blend                          6.0 /  7.09  (+0.00 +- 0.00)  splits > alpha 0/3
+  nested + gate                      9.1 /  9.80  (+2.71 +- 0.15)  splits > alpha 1/3
+  nested + gate (v3)                 8.2 / 10.11  (+3.03 +- 0.17)  splits > alpha 1/3
+  oracle                             0.0 /  7.89  (+0.80 +- 0.04)  splits > alpha 0/3
+
+cifar|shift|prior uniform->skewed (n=3)
+  CAG conformal                     34.0 / -2.22  (+0.70 +- 2.84)  splits > alpha 3/3
+  atc conformal                      7.3 / -0.36  (+2.56 +- 2.18)  splits > alpha 1/3
+  conf conformal                     7.3 / -0.17  (+2.75 +- 2.25)  splits > alpha 1/3
+  learned selector conformal        74.9 / -11.40  (-8.48 +- 2.52)  splits > alpha 3/3
+  risk monitor (conformal)           8.9 /  0.36  (+3.28 +- 2.23)  splits > alpha 1/3
+  Dis2 finite critic (conformal)    51.8 / -5.56  (-2.64 +- 2.52)  splits > alpha 3/3
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (+2.92 +- 2.36)  splits > alpha 0/3
+  always best-on-cal                78.0 / -10.98  (-8.05 +- 2.36)  splits > alpha 3/3
+  CAG-blend                         41.3 / -2.92  (+0.00 +- 0.00)  splits > alpha 3/3
+  nested + gate                     75.8 / -6.06  (-3.14 +- 2.36)  splits > alpha 3/3
+  nested + gate (v3)                73.1 / -3.75  (-0.83 +- 2.26)  splits > alpha 3/3
+  oracle                             0.0 /  4.34  (+7.26 +- 2.36)  splits > alpha 0/3
+
+cifar|shift|severity low->high (n=3)
+  CAG conformal                      6.9 /  8.11  (-2.59 +- 0.32)  splits > alpha 0/3
+  atc conformal                     29.4 / -2.53  (-13.24 +- 0.98)  splits > alpha 3/3
+  conf conformal                    29.2 / -2.55  (-13.25 +- 0.83)  splits > alpha 3/3
+  learned selector conformal         6.1 /  8.77  (-1.94 +- 1.96)  splits > alpha 0/3
+  risk monitor (conformal)          22.5 /  4.08  (-6.63 +- 0.40)  splits > alpha 3/3
+  Dis2 finite critic (conformal)     8.1 /  1.60  (-9.10 +- 0.01)  splits > alpha 0/3
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-10.71 +- 0.42)  splits > alpha 0/3
+  always best-on-cal                38.3 /  6.96  (-3.75 +- 0.42)  splits > alpha 3/3
+  CAG-blend                          4.4 / 10.71  (+0.00 +- 0.00)  splits > alpha 0/3
+  nested + gate                      2.5 / 14.32  (+3.61 +- 0.25)  splits > alpha 0/3
+  nested + gate (v3)                 3.6 / 14.88  (+4.18 +- 0.28)  splits > alpha 0/3
+  oracle                             0.0 / 12.46  (+1.76 +- 0.42)  splits > alpha 0/3
+
+digits_replace|heldout (n=32)
+  CAG conformal                     10.8 /  5.16  (-0.12 +- 0.21)  splits > alpha 16/32
+  atc conformal                     12.2 /  3.35  (-1.92 +- 0.57)  splits > alpha 15/32
+  conf conformal                     7.8 /  1.64  (-3.64 +- 0.82)  splits > alpha 8/32
+  learned selector conformal        10.2 /  5.51  (+0.23 +- 0.20)  splits > alpha 13/32
+  risk monitor (conformal)           5.3 /  2.43  (-2.85 +- 0.62)  splits > alpha 6/32
+  Dis2 finite critic (conformal)     8.5 /  2.52  (-2.76 +- 0.53)  splits > alpha 11/32
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-5.28 +- 1.04)  splits > alpha 0/32
+  always best-on-cal                26.9 /  6.03  (+0.75 +- 0.24)  splits > alpha 22/32
+  CAG-blend                          7.6 /  5.28  (+0.00 +- 0.00)  splits > alpha 10/32
+  nested + gate                      9.0 /  6.12  (+0.84 +- 0.16)  splits > alpha 9/32
+  nested + gate (v3)                12.0 /  6.82  (+1.54 +- 0.21)  splits > alpha 15/32
+  oracle                             0.0 /  8.62  (+3.34 +- 0.34)  splits > alpha 0/32
+
+digits_replace|seen|N=160 (n=12)
+  CAG conformal                      9.2 /  5.86  (-0.22 +- 0.18)  splits > alpha 5/12
+  atc conformal                      8.6 /  3.92  (-2.16 +- 0.16)  splits > alpha 5/12
+  conf conformal                     7.2 /  1.83  (-4.25 +- 0.17)  splits > alpha 0/12
+  learned selector conformal         8.8 /  5.29  (-0.79 +- 0.23)  splits > alpha 5/12
+  risk monitor (conformal)           3.8 /  2.36  (-3.72 +- 0.29)  splits > alpha 0/12
+  Dis2 finite critic (conformal)     7.0 /  2.56  (-3.52 +- 0.11)  splits > alpha 1/12
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-6.08 +- 0.14)  splits > alpha 0/12
+  always best-on-cal                26.8 /  6.56  (+0.48 +- 0.13)  splits > alpha 12/12
+  CAG-blend                          6.8 /  6.08  (+0.00 +- 0.00)  splits > alpha 1/12
+  nested + gate                      7.6 /  6.62  (+0.54 +- 0.24)  splits > alpha 3/12
+  nested + gate (v3)                 7.7 /  7.39  (+1.31 +- 0.16)  splits > alpha 3/12
+  oracle                             0.0 /  8.95  (+2.87 +- 0.14)  splits > alpha 0/12
+
+digits_replace|seen|N=20 (n=6)
+  CAG conformal                      6.5 /  3.82  (+0.11 +- 0.33)  splits > alpha 2/6
+  atc conformal                      5.9 /  3.14  (-0.57 +- 0.57)  splits > alpha 1/6
+  conf conformal                     5.4 /  1.56  (-2.14 +- 0.79)  splits > alpha 0/6
+  learned selector conformal         0.0 /  0.00  (-3.71 +- 0.83)  splits > alpha 0/6
+  risk monitor (conformal)           5.2 /  1.40  (-2.31 +- 0.91)  splits > alpha 1/6
+  Dis2 finite critic (conformal)     7.0 /  2.37  (-1.33 +- 1.09)  splits > alpha 2/6
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-3.71 +- 0.83)  splits > alpha 0/6
+  always best-on-cal                26.5 /  6.34  (+2.63 +- 0.84)  splits > alpha 6/6
+  CAG-blend                         10.2 /  3.71  (+0.00 +- 0.00)  splits > alpha 3/6
+  nested + gate                     10.4 /  3.64  (-0.06 +- 0.51)  splits > alpha 3/6
+  nested + gate (v3)                 9.4 /  3.68  (-0.03 +- 0.63)  splits > alpha 2/6
+  oracle                             0.0 /  8.71  (+5.00 +- 0.85)  splits > alpha 0/6
+
+digits_replace|seen|N=64 (n=12)
+  CAG conformal                      6.8 /  4.96  (+0.14 +- 0.30)  splits > alpha 3/12
+  atc conformal                      8.5 /  3.33  (-1.49 +- 0.28)  splits > alpha 5/12
+  conf conformal                     6.0 /  1.50  (-3.32 +- 0.21)  splits > alpha 0/12
+  learned selector conformal         5.7 /  3.59  (-1.23 +- 0.47)  splits > alpha 2/12
+  risk monitor (conformal)           3.5 /  2.00  (-2.82 +- 0.34)  splits > alpha 1/12
+  Dis2 finite critic (conformal)     5.7 /  2.44  (-2.38 +- 0.31)  splits > alpha 1/12
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-4.82 +- 0.20)  splits > alpha 0/12
+  always best-on-cal                26.7 /  6.19  (+1.37 +- 0.21)  splits > alpha 12/12
+  CAG-blend                          6.4 /  4.82  (+0.00 +- 0.00)  splits > alpha 3/12
+  nested + gate                      6.6 /  5.25  (+0.44 +- 0.31)  splits > alpha 3/12
+  nested + gate (v3)                 4.4 /  5.21  (+0.40 +- 0.27)  splits > alpha 2/12
+  oracle                             0.0 /  8.60  (+3.79 +- 0.21)  splits > alpha 0/12
+
+digits_replace|shift|batch >=64 -> <=16 (n=3)
+  CAG conformal                      1.4 /  5.03  (-1.15 +- 0.65)  splits > alpha 0/3
+  atc conformal                      4.9 /  3.15  (-3.02 +- 0.45)  splits > alpha 0/3
+  conf conformal                     8.8 /  0.76  (-5.41 +- 0.24)  splits > alpha 0/3
+  learned selector conformal        12.8 /  6.28  (+0.11 +- 0.35)  splits > alpha 3/3
+  risk monitor (conformal)           4.1 /  2.84  (-3.34 +- 0.34)  splits > alpha 0/3
+  Dis2 finite critic (conformal)     7.0 /  2.72  (-3.45 +- 0.43)  splits > alpha 0/3
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-6.17 +- 0.31)  splits > alpha 0/3
+  always best-on-cal                25.3 /  6.79  (+0.61 +- 0.31)  splits > alpha 3/3
+  CAG-blend                          4.9 /  6.17  (+0.00 +- 0.00)  splits > alpha 0/3
+  nested + gate                      3.9 /  5.98  (-0.19 +- 0.76)  splits > alpha 0/3
+  nested + gate (v3)                 3.5 /  6.41  (+0.23 +- 0.73)  splits > alpha 0/3
+  oracle                             0.0 /  9.63  (+3.45 +- 0.31)  splits > alpha 0/3
+
+digits_replace|shift|one family->two (n=3)
+  CAG conformal                     21.5 /  5.73  (-0.02 +- 0.21)  splits > alpha 3/3
+  atc conformal                     19.4 /  3.53  (-2.22 +- 0.14)  splits > alpha 3/3
+  conf conformal                    15.5 /  1.97  (-3.78 +- 0.17)  splits > alpha 3/3
+  learned selector conformal        17.2 /  6.05  (+0.30 +- 0.19)  splits > alpha 3/3
+  risk monitor (conformal)           9.6 /  0.76  (-4.99 +- 0.24)  splits > alpha 1/3
+  Dis2 finite critic (conformal)    13.1 /  3.18  (-2.57 +- 0.28)  splits > alpha 3/3
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-5.75 +- 0.16)  splits > alpha 0/3
+  always best-on-cal                27.6 /  5.96  (+0.21 +- 0.16)  splits > alpha 3/3
+  CAG-blend                         10.0 /  5.75  (+0.00 +- 0.00)  splits > alpha 1/3
+  nested + gate                     15.5 /  7.12  (+1.37 +- 0.25)  splits > alpha 3/3
+  nested + gate (v3)                14.3 /  7.70  (+1.95 +- 0.31)  splits > alpha 3/3
+  oracle                             0.0 /  9.13  (+3.38 +- 0.16)  splits > alpha 0/3
+
+digits_replace|shift|photometric->geometric (n=3)
+  CAG conformal                     27.7 /  4.85  (+0.56 +- 0.06)  splits > alpha 3/3
+  atc conformal                     26.0 /  2.79  (-1.50 +- 0.27)  splits > alpha 3/3
+  conf conformal                     7.2 / -0.03  (-4.32 +- 0.25)  splits > alpha 0/3
+  learned selector conformal        32.3 /  1.77  (-2.52 +- 1.03)  splits > alpha 3/3
+  risk monitor (conformal)           5.9 /  0.06  (-4.23 +- 0.32)  splits > alpha 0/3
+  Dis2 finite critic (conformal)    16.4 /  2.80  (-1.49 +- 0.20)  splits > alpha 3/3
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-4.29 +- 0.25)  splits > alpha 0/3
+  always best-on-cal                35.1 /  5.55  (+1.26 +- 0.25)  splits > alpha 3/3
+  CAG-blend                         20.1 /  4.29  (+0.00 +- 0.00)  splits > alpha 2/3
+  nested + gate                     35.1 /  4.32  (+0.03 +- 0.34)  splits > alpha 3/3
+  nested + gate (v3)                33.0 /  4.90  (+0.61 +- 0.43)  splits > alpha 3/3
+  oracle                             0.0 /  7.48  (+3.19 +- 0.25)  splits > alpha 0/3
+
+digits_tta|heldout (n=32)
+  CAG conformal                      7.7 /  6.40  (+0.13 +- 0.12)  splits > alpha 8/32
+  atc conformal                     12.6 /  2.67  (-3.59 +- 0.70)  splits > alpha 8/32
+  conf conformal                    13.3 /  2.48  (-3.78 +- 0.76)  splits > alpha 11/32
+  learned selector conformal        10.5 /  6.23  (-0.03 +- 0.16)  splits > alpha 11/32
+  risk monitor (conformal)          10.9 /  3.01  (-3.25 +- 0.68)  splits > alpha 9/32
+  Dis2 finite critic (conformal)    10.0 /  6.13  (-0.13 +- 0.10)  splits > alpha 13/32
+  DISCERN zero-label (eps=0.01)      1.3 / -0.00  (-6.26 +- 1.16)  splits > alpha 0/32
+  always best-on-cal                25.3 /  6.68  (+0.42 +- 0.13)  splits > alpha 24/32
+  CAG-blend                          7.7 /  6.26  (+0.00 +- 0.00)  splits > alpha 7/32
+  nested + gate                      9.1 /  6.46  (+0.19 +- 0.09)  splits > alpha 13/32
+  nested + gate (v3)                 9.7 /  7.10  (+0.83 +- 0.12)  splits > alpha 10/32
+  oracle                             0.0 /  8.22  (+1.96 +- 0.19)  splits > alpha 0/32
+
+digits_tta|seen|N=160 (n=12)
+  CAG conformal                      6.0 /  6.79  (+0.22 +- 0.08)  splits > alpha 1/12
+  atc conformal                      8.6 /  3.38  (-3.19 +- 0.17)  splits > alpha 3/12
+  conf conformal                     9.0 /  3.07  (-3.50 +- 0.17)  splits > alpha 4/12
+  learned selector conformal         6.9 /  6.18  (-0.38 +- 0.22)  splits > alpha 1/12
+  risk monitor (conformal)           7.2 /  3.65  (-2.92 +- 0.16)  splits > alpha 1/12
+  Dis2 finite critic (conformal)     6.2 /  6.55  (-0.02 +- 0.08)  splits > alpha 0/12
+  DISCERN zero-label (eps=0.01)      1.5 / -0.00  (-6.57 +- 0.12)  splits > alpha 0/12
+  always best-on-cal                25.2 /  7.01  (+0.44 +- 0.11)  splits > alpha 12/12
+  CAG-blend                          5.0 /  6.57  (+0.00 +- 0.00)  splits > alpha 0/12
+  nested + gate                      7.1 /  6.82  (+0.26 +- 0.10)  splits > alpha 1/12
+  nested + gate (v3)                 7.6 /  7.54  (+0.97 +- 0.12)  splits > alpha 2/12
+  oracle                             0.0 /  8.59  (+2.02 +- 0.10)  splits > alpha 0/12
+
+digits_tta|seen|N=20 (n=6)
+  CAG conformal                      6.8 /  5.03  (+1.03 +- 0.87)  splits > alpha 1/6
+  atc conformal                      9.9 /  2.95  (-1.05 +- 0.60)  splits > alpha 3/6
+  conf conformal                    10.0 /  2.79  (-1.21 +- 0.60)  splits > alpha 3/6
+  learned selector conformal         0.0 /  0.00  (-4.00 +- 0.71)  splits > alpha 0/6
+  risk monitor (conformal)           9.0 /  2.79  (-1.21 +- 0.36)  splits > alpha 2/6
+  Dis2 finite critic (conformal)     8.8 /  5.62  (+1.62 +- 0.93)  splits > alpha 2/6
+  DISCERN zero-label (eps=0.01)      1.8 / -0.00  (-4.00 +- 0.71)  splits > alpha 0/6
+  always best-on-cal                25.9 /  6.66  (+2.67 +- 0.87)  splits > alpha 6/6
+  CAG-blend                          9.6 /  4.00  (+0.00 +- 0.00)  splits > alpha 3/6
+  nested + gate                      4.3 /  3.94  (-0.06 +- 1.09)  splits > alpha 1/6
+  nested + gate (v3)                 8.0 /  4.37  (+0.37 +- 1.05)  splits > alpha 1/6
+  oracle                             0.0 /  8.30  (+4.30 +- 0.75)  splits > alpha 0/6
+
+digits_tta|seen|N=64 (n=12)
+  CAG conformal                      5.6 /  6.18  (+0.09 +- 0.17)  splits > alpha 2/12
+  atc conformal                      7.1 /  2.55  (-3.54 +- 0.19)  splits > alpha 1/12
+  conf conformal                     7.4 /  2.47  (-3.62 +- 0.20)  splits > alpha 3/12
+  learned selector conformal         3.9 /  3.42  (-2.67 +- 0.61)  splits > alpha 0/12
+  risk monitor (conformal)           6.9 /  2.75  (-3.34 +- 0.20)  splits > alpha 3/12
+  Dis2 finite critic (conformal)     5.9 /  5.72  (-0.38 +- 0.38)  splits > alpha 2/12
+  DISCERN zero-label (eps=0.01)      1.8 / -0.00  (-6.10 +- 0.20)  splits > alpha 0/12
+  always best-on-cal                26.5 /  6.42  (+0.33 +- 0.24)  splits > alpha 12/12
+  CAG-blend                          9.0 /  6.09  (+0.00 +- 0.00)  splits > alpha 3/12
+  nested + gate                      8.2 /  6.20  (+0.11 +- 0.12)  splits > alpha 3/12
+  nested + gate (v3)                 5.5 /  6.39  (+0.30 +- 0.08)  splits > alpha 0/12
+  oracle                             0.0 /  8.19  (+2.10 +- 0.19)  splits > alpha 0/12
+
+digits_tta|shift|batch >=64 -> <=16 (n=3)
+  CAG conformal                      4.5 /  7.32  (+0.64 +- 0.25)  splits > alpha 0/3
+  atc conformal                     24.3 /  3.55  (-3.13 +- 0.17)  splits > alpha 3/3
+  conf conformal                    24.9 /  3.41  (-3.27 +- 0.17)  splits > alpha 3/3
+  learned selector conformal        24.9 /  6.49  (-0.20 +- 0.22)  splits > alpha 3/3
+  risk monitor (conformal)          23.5 /  3.56  (-3.13 +- 0.19)  splits > alpha 3/3
+  Dis2 finite critic (conformal)    11.3 /  7.39  (+0.70 +- 0.15)  splits > alpha 2/3
+  DISCERN zero-label (eps=0.01)      1.2 / -0.00  (-6.69 +- 0.16)  splits > alpha 0/3
+  always best-on-cal                34.0 /  5.90  (-0.79 +- 0.16)  splits > alpha 3/3
+  CAG-blend                         17.7 /  6.69  (+0.00 +- 0.00)  splits > alpha 2/3
+  nested + gate                     16.5 /  6.97  (+0.29 +- 0.26)  splits > alpha 3/3
+  nested + gate (v3)                22.6 /  7.45  (+0.76 +- 0.24)  splits > alpha 3/3
+  oracle                             0.0 /  9.92  (+3.24 +- 0.16)  splits > alpha 0/3
+
+digits_tta|shift|one family->two (n=3)
+  CAG conformal                     22.3 /  7.06  (+0.29 +- 0.38)  splits > alpha 3/3
+  atc conformal                     24.7 /  3.23  (-3.53 +- 0.23)  splits > alpha 3/3
+  conf conformal                    26.6 /  2.99  (-3.77 +- 0.36)  splits > alpha 3/3
+  learned selector conformal        21.7 /  6.26  (-0.50 +- 0.09)  splits > alpha 3/3
+  risk monitor (conformal)          20.7 /  3.41  (-3.35 +- 0.37)  splits > alpha 3/3
+  Dis2 finite critic (conformal)    19.8 /  7.30  (+0.54 +- 0.40)  splits > alpha 3/3
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-6.76 +- 0.40)  splits > alpha 0/3
+  always best-on-cal                26.4 /  7.19  (+0.43 +- 0.40)  splits > alpha 3/3
+  CAG-blend                         10.6 /  6.76  (+0.00 +- 0.00)  splits > alpha 2/3
+  nested + gate                     13.9 /  7.20  (+0.44 +- 0.18)  splits > alpha 2/3
+  nested + gate (v3)                20.2 /  8.00  (+1.24 +- 0.34)  splits > alpha 3/3
+  oracle                             0.0 /  9.03  (+2.27 +- 0.40)  splits > alpha 0/3
+
+digits_tta|shift|photometric->geometric (n=3)
+  CAG conformal                     20.6 /  5.45  (-0.09 +- 0.35)  splits > alpha 3/3
+  atc conformal                     32.5 /  2.07  (-3.47 +- 0.01)  splits > alpha 3/3
+  conf conformal                    34.7 /  2.50  (-3.05 +- 0.11)  splits > alpha 3/3
+  learned selector conformal        32.1 /  3.39  (-2.15 +- 1.18)  splits > alpha 3/3
+  risk monitor (conformal)          28.8 /  1.56  (-3.98 +- 0.12)  splits > alpha 3/3
+  Dis2 finite critic (conformal)    23.2 /  5.73  (+0.19 +- 0.08)  splits > alpha 3/3
+  DISCERN zero-label (eps=0.01)      0.0 /  0.00  (-5.54 +- 0.13)  splits > alpha 0/3
+  always best-on-cal                33.5 /  5.81  (+0.27 +- 0.13)  splits > alpha 3/3
+  CAG-blend                         22.3 /  5.54  (+0.00 +- 0.00)  splits > alpha 2/3
+  nested + gate                     22.9 /  5.41  (-0.13 +- 0.09)  splits > alpha 2/3
+  nested + gate (v3)                32.1 /  5.94  (+0.40 +- 0.10)  splits > alpha 3/3
+  oracle                             0.0 /  7.57  (+2.03 +- 0.13)  splits > alpha 0/3

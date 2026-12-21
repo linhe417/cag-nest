@@ -1,0 +1,3776 @@
+{
+ "cifar_modern|heldout": {
+  "_n": 30,
+  "CAG conformal": {
+   "harm": 0.05666666666666667,
+   "gain": 3.3800000000000003,
+   "diff": [
+    -2.854333333333334,
+    0.4992566735193831
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "atc conformal": {
+   "harm": 0.105,
+   "gain": -0.9380000000000001,
+   "diff": [
+    -7.1723333333333334,
+    1.192926078326939
+   ],
+   "splits_harm_over_alpha": 9
+  },
+  "conf conformal": {
+   "harm": 0.10166666666666666,
+   "gain": -0.7390000000000001,
+   "diff": [
+    -6.973333333333334,
+    1.1648182565882228
+   ],
+   "splits_harm_over_alpha": 8
+  },
+  "learned selector conformal": {
+   "harm": 0.06833333333333333,
+   "gain": 5.887666666666667,
+   "diff": [
+    -0.34666666666666696,
+    0.19030108227676693
+   ],
+   "splits_harm_over_alpha": 8
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.09166666666666665,
+   "gain": 1.244833333333333,
+   "diff": [
+    -4.989500000000001,
+    0.9250051988048998
+   ],
+   "splits_harm_over_alpha": 8
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.09833333333333334,
+   "gain": 1.3228333333333333,
+   "diff": [
+    -4.9115,
+    0.5920676389403999
+   ],
+   "splits_harm_over_alpha": 11
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "diff": [
+    -6.234333333333334,
+    1.0393763252998742
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.5933333333333334,
+   "gain": -1.4160000000000001,
+   "diff": [
+    -7.650333333333334,
+    0.7591208592360001
+   ],
+   "splits_harm_over_alpha": 30
+  },
+  "CAG-blend": {
+   "harm": 0.04666666666666667,
+   "gain": 6.234333333333334,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 4
+  },
+  "nested + gate": {
+   "harm": 0.065,
+   "gain": 9.4635,
+   "diff": [
+    3.229166666666667,
+    0.2494268237809557
+   ],
+   "splits_harm_over_alpha": 5
+  },
+  "nested + gate (v3)": {
+   "harm": 0.06666666666666668,
+   "gain": 9.634833333333335,
+   "diff": [
+    3.4004999999999996,
+    0.2591752336241601
+   ],
+   "splits_harm_over_alpha": 5
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 6.9620000000000015,
+   "diff": [
+    0.7276666666666666,
+    0.14269103616123294
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "cifar_modern|seen|N=160": {
+  "_n": 12,
+  "CAG conformal": {
+   "harm": 0.058928571428571414,
+   "gain": 3.4755357142857153,
+   "diff": [
+    -2.427976190476191,
+    0.1822752645240373
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "atc conformal": {
+   "harm": 0.08392857142857142,
+   "gain": -0.850952380952381,
+   "diff": [
+    -6.754464285714286,
+    0.2556341189273065
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "conf conformal": {
+   "harm": 0.08690476190476192,
+   "gain": -0.7457738095238095,
+   "diff": [
+    -6.649285714285713,
+    0.25825762451170575
+   ],
+   "splits_harm_over_alpha": 4
+  },
+  "learned selector conformal": {
+   "harm": 0.059523809523809514,
+   "gain": 5.206785714285714,
+   "diff": [
+    -0.6967261904761904,
+    0.19065780286076003
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.07678571428571428,
+   "gain": 1.155059523809524,
+   "diff": [
+    -4.748452380952381,
+    0.24179531101401716
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.10059523809523808,
+   "gain": 1.1529761904761906,
+   "diff": [
+    -4.750535714285714,
+    0.2488493639005917
+   ],
+   "splits_harm_over_alpha": 6
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "diff": [
+    -5.903511904761904,
+    0.18446353836933324
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.611904761904762,
+   "gain": -1.8030357142857145,
+   "diff": [
+    -7.706547619047619,
+    0.21408675527882937
+   ],
+   "splits_harm_over_alpha": 12
+  },
+  "CAG-blend": {
+   "harm": 0.027976190476190474,
+   "gain": 5.903511904761904,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "nested + gate": {
+   "harm": 0.0630952380952381,
+   "gain": 9.118809523809524,
+   "diff": [
+    3.2152976190476195,
+    0.12741426896703853
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "nested + gate (v3)": {
+   "harm": 0.06011904761904762,
+   "gain": 9.479464285714284,
+   "diff": [
+    3.575952380952381,
+    0.12609505908228097
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 6.573333333333333,
+   "diff": [
+    0.6698214285714285,
+    0.07929040024567523
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "cifar_modern|seen|N=20": {
+  "_n": 6,
+  "CAG conformal": {
+   "harm": 0.09642857142857142,
+   "gain": 3.0849999999999995,
+   "diff": [
+    -1.7426190476190477,
+    0.4789178442982699
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "atc conformal": {
+   "harm": 0.15416666666666667,
+   "gain": -2.4419642857142856,
+   "diff": [
+    -7.269583333333333,
+    1.6841502566209514
+   ],
+   "splits_harm_over_alpha": 4
+  },
+  "conf conformal": {
+   "harm": 0.15595238095238095,
+   "gain": -2.4080952380952385,
+   "diff": [
+    -7.235714285714287,
+    1.744385446721766
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "learned selector conformal": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "diff": [
+    -4.827619047619049,
+    0.2422615537612997
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.11964285714285715,
+   "gain": 1.2845833333333332,
+   "diff": [
+    -3.5430357142857143,
+    0.5155830837425687
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.10297619047619049,
+   "gain": 0.7663095238095238,
+   "diff": [
+    -4.061309523809524,
+    0.581901912353712
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "diff": [
+    -4.827619047619049,
+    0.2422615537612997
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.6017857142857144,
+   "gain": -1.6836309523809525,
+   "diff": [
+    -6.51125,
+    0.37409066334882246
+   ],
+   "splits_harm_over_alpha": 6
+  },
+  "CAG-blend": {
+   "harm": 0.08392857142857142,
+   "gain": 4.827619047619049,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "nested + gate": {
+   "harm": 0.05000000000000001,
+   "gain": 6.167261904761905,
+   "diff": [
+    1.339642857142857,
+    0.756271646117378
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "nested + gate (v3)": {
+   "harm": 0.05654761904761904,
+   "gain": 6.530059523809524,
+   "diff": [
+    1.7024404761904763,
+    0.5589115957917056
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 6.9505357142857145,
+   "diff": [
+    2.122916666666667,
+    0.2893665879996636
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "cifar_modern|seen|N=240": {
+  "_n": 6,
+  "CAG conformal": {
+   "harm": 0.05833333333333334,
+   "gain": 2.9122222222222227,
+   "diff": [
+    -2.5238888888888886,
+    0.5496538753761765
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "atc conformal": {
+   "harm": 0.09166666666666667,
+   "gain": -0.8219444444444445,
+   "diff": [
+    -6.258055555555555,
+    0.5648712433864361
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "conf conformal": {
+   "harm": 0.0888888888888889,
+   "gain": -0.5863888888888887,
+   "diff": [
+    -6.0225,
+    0.5012459937957573
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "learned selector conformal": {
+   "harm": 0.05277777777777778,
+   "gain": 5.354722222222222,
+   "diff": [
+    -0.08138888888888902,
+    0.181314856425208
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.07222222222222222,
+   "gain": 1.3788888888888888,
+   "diff": [
+    -4.057222222222221,
+    0.3287720325433964
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.12500000000000003,
+   "gain": 0.6230555555555556,
+   "diff": [
+    -4.813055555555555,
+    0.6362813576157821
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "diff": [
+    -5.436111111111111,
+    0.3918417260471439
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.6166666666666666,
+   "gain": -2.4863888888888894,
+   "diff": [
+    -7.9225,
+    0.27424264398116127
+   ],
+   "splits_harm_over_alpha": 6
+  },
+  "CAG-blend": {
+   "harm": 0.041666666666666664,
+   "gain": 5.436111111111111,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "nested + gate": {
+   "harm": 0.06666666666666667,
+   "gain": 8.768055555555554,
+   "diff": [
+    3.331944444444444,
+    0.22976212202199406
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "nested + gate (v3)": {
+   "harm": 0.061111111111111116,
+   "gain": 9.117222222222223,
+   "diff": [
+    3.681111111111111,
+    0.2342915509876479
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 6.177500000000001,
+   "diff": [
+    0.7413888888888893,
+    0.0586916245313028
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "cifar_modern|seen|N=64": {
+  "_n": 12,
+  "CAG conformal": {
+   "harm": 0.06567796610169492,
+   "gain": 3.1621468926553677,
+   "diff": [
+    -2.3821327683615823,
+    0.4081114369974339
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "atc conformal": {
+   "harm": 0.08262711864406778,
+   "gain": -0.6192796610169492,
+   "diff": [
+    -6.163559322033898,
+    0.2417328232600368
+   ],
+   "splits_harm_over_alpha": 4
+  },
+  "conf conformal": {
+   "harm": 0.08227401129943503,
+   "gain": -0.4765183615819209,
+   "diff": [
+    -6.020798022598869,
+    0.23641309428027177
+   ],
+   "splits_harm_over_alpha": 4
+  },
+  "learned selector conformal": {
+   "harm": 0.0413135593220339,
+   "gain": 4.711158192090395,
+   "diff": [
+    -0.8331214689265538,
+    0.29112772395091435
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.0759180790960452,
+   "gain": 0.8252824858757061,
+   "diff": [
+    -4.718997175141243,
+    0.2882257198453923
+   ],
+   "splits_harm_over_alpha": 4
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.09639830508474574,
+   "gain": 1.2883121468926553,
+   "diff": [
+    -4.255967514124294,
+    0.24770613661904414
+   ],
+   "splits_harm_over_alpha": 6
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "diff": [
+    -5.54427966101695,
+    0.21438997690411726
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.5981638418079096,
+   "gain": -1.5693502824858756,
+   "diff": [
+    -7.113629943502826,
+    0.25576201237805934
+   ],
+   "splits_harm_over_alpha": 12
+  },
+  "CAG-blend": {
+   "harm": 0.05967514124293785,
+   "gain": 5.54427966101695,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "nested + gate": {
+   "harm": 0.07274011299435028,
+   "gain": 8.537711864406779,
+   "diff": [
+    2.9934322033898297,
+    0.229815305961993
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "nested + gate (v3)": {
+   "harm": 0.05861581920903954,
+   "gain": 8.720056497175142,
+   "diff": [
+    3.1757768361581924,
+    0.2682985296471571
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 6.905932203389831,
+   "diff": [
+    1.3616525423728818,
+    0.2663035995014231
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "cifar_modern|shift|batch 128->16": {
+  "_n": 3,
+  "CAG conformal": {
+   "harm": 0.0,
+   "gain": 0.6735555555555556,
+   "diff": [
+    -4.297111111111111,
+    0.46757440815392565
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "atc conformal": {
+   "harm": 0.5177777777777778,
+   "gain": -16.02088888888889,
+   "diff": [
+    -20.991555555555557,
+    1.0913203917873362
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "conf conformal": {
+   "harm": 0.5066666666666667,
+   "gain": -15.462222222222223,
+   "diff": [
+    -20.432888888888886,
+    0.9083593132540176
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "learned selector conformal": {
+   "harm": 0.10666666666666665,
+   "gain": 4.469777777777778,
+   "diff": [
+    -0.500888888888889,
+    0.4112357768939015
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.34888888888888886,
+   "gain": -6.014666666666667,
+   "diff": [
+    -10.985333333333335,
+    0.6455044538963303
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.0,
+   "gain": 1.4071111111111112,
+   "diff": [
+    -3.563555555555555,
+    0.38639498757068935
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "diff": [
+    -4.970666666666666,
+    0.43586287344122854
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.6866666666666666,
+   "gain": -4.632666666666667,
+   "diff": [
+    -9.603333333333333,
+    0.43586287344122854
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "CAG-blend": {
+   "harm": 0.006666666666666667,
+   "gain": 4.970666666666666,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "nested + gate": {
+   "harm": 0.07555555555555556,
+   "gain": 8.416666666666666,
+   "diff": [
+    3.446,
+    0.5043003220451231
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "nested + gate (v3)": {
+   "harm": 0.09333333333333334,
+   "gain": 8.816222222222223,
+   "diff": [
+    3.8455555555555563,
+    0.43025751691771436
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 6.389333333333333,
+   "diff": [
+    1.4186666666666665,
+    0.4358628734412286
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "cifar_modern|shift|batch 16->128": {
+  "_n": 3,
+  "CAG conformal": {
+   "harm": 0.4377777777777778,
+   "gain": -0.05444444444444408,
+   "diff": [
+    -6.749555555555555,
+    0.08366629777106259
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "atc conformal": {
+   "harm": 0.0,
+   "gain": 0.9620000000000001,
+   "diff": [
+    -5.733111111111111,
+    0.043574259022761894
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "conf conformal": {
+   "harm": 0.0,
+   "gain": 1.1648888888888889,
+   "diff": [
+    -5.530222222222222,
+    0.07367831314003181
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "learned selector conformal": {
+   "harm": 0.18888888888888888,
+   "gain": 3.0648888888888894,
+   "diff": [
+    -3.6302222222222214,
+    1.2502556380572039
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.0,
+   "gain": 1.9288888888888887,
+   "diff": [
+    -4.766222222222222,
+    0.3310307881693932
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.20222222222222222,
+   "gain": -0.8957777777777777,
+   "diff": [
+    -7.590888888888888,
+    0.4135906606391171
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "diff": [
+    -6.69511111111111,
+    0.046469955779228335
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.5533333333333333,
+   "gain": -0.44199999999999956,
+   "diff": [
+    -7.1371111111111105,
+    0.04646995577922835
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "CAG-blend": {
+   "harm": 0.05777777777777778,
+   "gain": 6.69511111111111,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "nested + gate": {
+   "harm": 0.07333333333333332,
+   "gain": 9.428222222222221,
+   "diff": [
+    2.73311111111111,
+    0.05602160077225882
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "nested + gate (v3)": {
+   "harm": 0.06,
+   "gain": 9.702888888888888,
+   "diff": [
+    3.0077777777777785,
+    0.037714980486359
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 7.5346666666666655,
+   "diff": [
+    0.8395555555555546,
+    0.04646995577922835
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "cifar_modern|shift|prior uniform->skewed": {
+  "_n": 3,
+  "CAG conformal": {
+   "harm": 0.3333333333333333,
+   "gain": -3.0588888888888888,
+   "diff": [
+    1.6077777777777775,
+    0.33044287528582106
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "atc conformal": {
+   "harm": 0.04888888888888889,
+   "gain": 0.09955555555555563,
+   "diff": [
+    4.766222222222222,
+    0.3595431944036424
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "conf conformal": {
+   "harm": 0.04666666666666667,
+   "gain": 0.3153333333333334,
+   "diff": [
+    4.981999999999999,
+    0.3541903652201948
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "learned selector conformal": {
+   "harm": 0.6644444444444445,
+   "gain": -10.230666666666666,
+   "diff": [
+    -5.564,
+    1.0949017882558814
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.042222222222222223,
+   "gain": 0.45177777777777783,
+   "diff": [
+    5.118444444444444,
+    0.30136291234700996
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.42444444444444446,
+   "gain": -4.222666666666666,
+   "diff": [
+    0.4439999999999998,
+    0.3712160197692628
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "diff": [
+    4.666666666666667,
+    0.3541903652201948
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.7600000000000001,
+   "gain": -10.349333333333334,
+   "diff": [
+    -5.682666666666667,
+    0.3541903652201948
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "CAG-blend": {
+   "harm": 0.47333333333333333,
+   "gain": -4.666666666666667,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "nested + gate": {
+   "harm": 0.7288888888888888,
+   "gain": -6.089555555555556,
+   "diff": [
+    -1.4228888888888898,
+    0.4913306698756898
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "nested + gate (v3)": {
+   "harm": 0.7111111111111111,
+   "gain": -3.945777777777778,
+   "diff": [
+    0.7208888888888884,
+    0.3899145838719679
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 4.398666666666667,
+   "diff": [
+    9.065333333333333,
+    0.3541903652201948
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "cifar_modern|shift|severity low->high": {
+  "_n": 3,
+  "CAG conformal": {
+   "harm": 0.05277777777777778,
+   "gain": 8.30861111111111,
+   "diff": [
+    -2.777777777777777,
+    0.7289169942921498
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "atc conformal": {
+   "harm": 0.27499999999999997,
+   "gain": -2.4002777777777773,
+   "diff": [
+    -13.486666666666665,
+    0.7679185129898827
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "conf conformal": {
+   "harm": 0.25,
+   "gain": -1.6680555555555554,
+   "diff": [
+    -12.754444444444445,
+    0.627641147865425
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "learned selector conformal": {
+   "harm": 0.05277777777777778,
+   "gain": 8.104444444444445,
+   "diff": [
+    -2.9819444444444443,
+    0.6373333720750024
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.17222222222222225,
+   "gain": 4.738333333333333,
+   "diff": [
+    -6.348055555555554,
+    0.6051905755347238
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.013888888888888888,
+   "gain": 2.6980555555555554,
+   "diff": [
+    -8.388333333333332,
+    0.18573116274555287
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "diff": [
+    -11.086388888888886,
+    0.22570072640830113
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.375,
+   "gain": 7.202499999999998,
+   "diff": [
+    -3.883888888888889,
+    0.22570072640830113
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "CAG-blend": {
+   "harm": 0.041666666666666664,
+   "gain": 11.086388888888886,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "nested + gate": {
+   "harm": 0.025000000000000005,
+   "gain": 14.582222222222223,
+   "diff": [
+    3.495833333333335,
+    0.11584931944044845
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "nested + gate (v3)": {
+   "harm": 0.025000000000000005,
+   "gain": 15.286944444444444,
+   "diff": [
+    4.200555555555558,
+    0.23954061615960573
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 12.69833333333333,
+   "diff": [
+    1.6119444444444426,
+    0.22570072640830113
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "cifar_wild10|seen|N=160": {
+  "_n": 6,
+  "CAG conformal": {
+   "harm": 0.047619047619047616,
+   "gain": 1.1958333333333335,
+   "diff": [
+    -1.1983333333333333,
+    0.11034988674968786
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "atc conformal": {
+   "harm": 0.08214285714285714,
+   "gain": -2.0239285714285713,
+   "diff": [
+    -4.418095238095238,
+    0.3977153148362895
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "conf conformal": {
+   "harm": 0.08928571428571429,
+   "gain": -2.3145238095238096,
+   "diff": [
+    -4.708690476190476,
+    0.4812211796005505
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "learned selector conformal": {
+   "harm": 0.06904761904761904,
+   "gain": 2.688690476190476,
+   "diff": [
+    0.29452380952380963,
+    0.24075354114466543
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.0857142857142857,
+   "gain": -2.250595238095238,
+   "diff": [
+    -4.644761904761904,
+    0.5262265770852316
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.07738095238095237,
+   "gain": 0.041666666666666664,
+   "diff": [
+    -2.3525,
+    0.11550418168358471
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "diff": [
+    -2.394166666666666,
+    0.12720629993740157
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.5380952380952382,
+   "gain": 1.8673809523809524,
+   "diff": [
+    -0.5267857142857143,
+    0.10444976496555912
+   ],
+   "splits_harm_over_alpha": 6
+  },
+  "CAG-blend": {
+   "harm": 0.015476190476190477,
+   "gain": 2.394166666666666,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "nested + gate": {
+   "harm": 0.023809523809523808,
+   "gain": 3.1720238095238096,
+   "diff": [
+    0.7778571428571427,
+    0.3427923053772509
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "nested + gate (v3)": {
+   "harm": 0.07619047619047618,
+   "gain": 4.414642857142857,
+   "diff": [
+    2.0204761904761908,
+    0.45775694121832833
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 4.76202380952381,
+   "diff": [
+    2.3678571428571433,
+    0.15620597338914072
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "cifar_wild10|seen|N=64": {
+  "_n": 6,
+  "CAG conformal": {
+   "harm": 0.041666666666666664,
+   "gain": 0.7581214689265536,
+   "diff": [
+    -1.2005649717514124,
+    0.9168393411137513
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "atc conformal": {
+   "harm": 0.051553672316384185,
+   "gain": -1.200141242937853,
+   "diff": [
+    -3.158827683615819,
+    0.5645489846543383
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "conf conformal": {
+   "harm": 0.05508474576271186,
+   "gain": -1.2627118644067796,
+   "diff": [
+    -3.2213983050847457,
+    0.5421069345992995
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "learned selector conformal": {
+   "harm": 0.04661016949152542,
+   "gain": 1.4785310734463277,
+   "diff": [
+    -0.4801553672316383,
+    0.27275026715584616
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.0557909604519774,
+   "gain": -1.3755649717514125,
+   "diff": [
+    -3.334251412429379,
+    0.33744828084730266
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.07627118644067797,
+   "gain": 0.03622881355932203,
+   "diff": [
+    -1.922457627118644,
+    0.29319227274973186
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "diff": [
+    -1.958686440677966,
+    0.2961122687451953
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.5353107344632767,
+   "gain": 1.5127118644067796,
+   "diff": [
+    -0.44597457627118625,
+    0.43583393662614606
+   ],
+   "splits_harm_over_alpha": 6
+  },
+  "CAG-blend": {
+   "harm": 0.024011299435028246,
+   "gain": 1.958686440677966,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "nested + gate": {
+   "harm": 0.03954802259887006,
+   "gain": 2.5132062146892653,
+   "diff": [
+    0.5545197740112995,
+    0.21120744659189106
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "nested + gate (v3)": {
+   "harm": 0.0480225988700565,
+   "gain": 3.1829802259887003,
+   "diff": [
+    1.2242937853107347,
+    0.42489405693899224
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 4.963841807909605,
+   "diff": [
+    3.0051553672316387,
+    0.26821775992964547
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "cifar|heldout": {
+  "_n": 30,
+  "CAG conformal": {
+   "harm": 0.06833333333333333,
+   "gain": 4.378166666666666,
+   "diff": [
+    -1.7391666666666663,
+    0.2810536500644662
+   ],
+   "splits_harm_over_alpha": 5
+  },
+  "atc conformal": {
+   "harm": 0.09833333333333333,
+   "gain": -0.8028333333333334,
+   "diff": [
+    -6.920166666666666,
+    1.1736488069395594
+   ],
+   "splits_harm_over_alpha": 9
+  },
+  "conf conformal": {
+   "harm": 0.09999999999999999,
+   "gain": -0.6356666666666667,
+   "diff": [
+    -6.753,
+    1.1945241586159911
+   ],
+   "splits_harm_over_alpha": 9
+  },
+  "learned selector conformal": {
+   "harm": 0.07,
+   "gain": 5.964166666666666,
+   "diff": [
+    -0.15316666666666676,
+    0.10706225585308997
+   ],
+   "splits_harm_over_alpha": 6
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.08333333333333334,
+   "gain": 2.1275,
+   "diff": [
+    -3.989833333333333,
+    0.7453616912387458
+   ],
+   "splits_harm_over_alpha": 8
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.09500000000000001,
+   "gain": 1.4211666666666667,
+   "diff": [
+    -4.696166666666667,
+    0.5274554338276641
+   ],
+   "splits_harm_over_alpha": 8
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "diff": [
+    -6.117333333333333,
+    1.1386148757367618
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.58,
+   "gain": -1.740666666666667,
+   "diff": [
+    -7.858,
+    0.7707003681530613
+   ],
+   "splits_harm_over_alpha": 30
+  },
+  "CAG-blend": {
+   "harm": 0.07499999999999998,
+   "gain": 6.117333333333333,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 9
+  },
+  "nested + gate": {
+   "harm": 0.065,
+   "gain": 9.362166666666665,
+   "diff": [
+    3.2448333333333346,
+    0.2397333867931103
+   ],
+   "splits_harm_over_alpha": 6
+  },
+  "nested + gate (v3)": {
+   "harm": 0.06333333333333334,
+   "gain": 9.487166666666667,
+   "diff": [
+    3.3698333333333337,
+    0.33331912182348616
+   ],
+   "splits_harm_over_alpha": 5
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 6.8919999999999995,
+   "diff": [
+    0.774666666666667,
+    0.1446493845283984
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "cifar|seen|N=160": {
+  "_n": 12,
+  "CAG conformal": {
+   "harm": 0.05952380952380953,
+   "gain": 4.403214285714285,
+   "diff": [
+    -1.4821428571428574,
+    0.11683569564720152
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "atc conformal": {
+   "harm": 0.10000000000000002,
+   "gain": -1.0064285714285715,
+   "diff": [
+    -6.891785714285715,
+    0.28819333729263064
+   ],
+   "splits_harm_over_alpha": 5
+  },
+  "conf conformal": {
+   "harm": 0.09702380952380951,
+   "gain": -0.7811309523809524,
+   "diff": [
+    -6.666488095238097,
+    0.27760211894637404
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "learned selector conformal": {
+   "harm": 0.06666666666666667,
+   "gain": 5.471964285714285,
+   "diff": [
+    -0.41339285714285706,
+    0.09154167808452399
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.08869047619047617,
+   "gain": 1.5745238095238097,
+   "diff": [
+    -4.310833333333333,
+    0.2583845506512621
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.09642857142857142,
+   "gain": 1.3022619047619048,
+   "diff": [
+    -4.583095238095238,
+    0.4144099617139521
+   ],
+   "splits_harm_over_alpha": 4
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "diff": [
+    -5.885357142857142,
+    0.1805252955788929
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.5892857142857142,
+   "gain": -1.9227976190476193,
+   "diff": [
+    -7.808154761904762,
+    0.2488278249602288
+   ],
+   "splits_harm_over_alpha": 12
+  },
+  "CAG-blend": {
+   "harm": 0.0732142857142857,
+   "gain": 5.885357142857142,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "nested + gate": {
+   "harm": 0.0625,
+   "gain": 9.164880952380951,
+   "diff": [
+    3.2795238095238104,
+    0.10421498570115457
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "nested + gate (v3)": {
+   "harm": 0.060714285714285714,
+   "gain": 9.492202380952381,
+   "diff": [
+    3.606845238095238,
+    0.09156335009434105
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 6.602559523809524,
+   "diff": [
+    0.7172023809523805,
+    0.07315766781008277
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "cifar|seen|N=20": {
+  "_n": 6,
+  "CAG conformal": {
+   "harm": 0.10357142857142858,
+   "gain": 4.218333333333334,
+   "diff": [
+    -0.15142857142857147,
+    1.0548430260108894
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "atc conformal": {
+   "harm": 0.17559523809523814,
+   "gain": -3.012857142857143,
+   "diff": [
+    -7.382619047619047,
+    2.3188302503975433
+   ],
+   "splits_harm_over_alpha": 4
+  },
+  "conf conformal": {
+   "harm": 0.1869047619047619,
+   "gain": -3.3017857142857143,
+   "diff": [
+    -7.67154761904762,
+    2.3499277139458945
+   ],
+   "splits_harm_over_alpha": 4
+  },
+  "learned selector conformal": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "diff": [
+    -4.369761904761904,
+    0.7241654865619029
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.14583333333333334,
+   "gain": 0.18934523809523798,
+   "diff": [
+    -4.180416666666667,
+    1.3458122418367946
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.1375,
+   "gain": 1.1817857142857142,
+   "diff": [
+    -3.1879761904761903,
+    0.9070189907308916
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "diff": [
+    -4.369761904761904,
+    0.7241654865619029
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.5904761904761905,
+   "gain": -2.098095238095238,
+   "diff": [
+    -6.4678571428571425,
+    0.8900765034382097
+   ],
+   "splits_harm_over_alpha": 6
+  },
+  "CAG-blend": {
+   "harm": 0.05238095238095238,
+   "gain": 4.369761904761904,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "nested + gate": {
+   "harm": 0.05357142857142857,
+   "gain": 6.638035714285714,
+   "diff": [
+    2.26827380952381,
+    0.9873983044882898
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "nested + gate (v3)": {
+   "harm": 0.06011904761904763,
+   "gain": 7.104761904761904,
+   "diff": [
+    2.7350000000000008,
+    0.7647330077414285
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 6.853750000000001,
+   "diff": [
+    2.483988095238096,
+    0.7712871421097984
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "cifar|seen|N=240": {
+  "_n": 6,
+  "CAG conformal": {
+   "harm": 0.05555555555555556,
+   "gain": 4.358055555555555,
+   "diff": [
+    -1.4980555555555561,
+    0.29428048369951393
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "atc conformal": {
+   "harm": 0.08888888888888889,
+   "gain": -0.6080555555555556,
+   "diff": [
+    -6.464166666666667,
+    0.4096131304861536
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "conf conformal": {
+   "harm": 0.08888888888888889,
+   "gain": -0.37027777777777776,
+   "diff": [
+    -6.226388888888889,
+    0.3520778051286356
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "learned selector conformal": {
+   "harm": 0.06944444444444443,
+   "gain": 5.6994444444444445,
+   "diff": [
+    -0.1566666666666663,
+    0.06119943112783294
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.075,
+   "gain": 2.4202777777777773,
+   "diff": [
+    -3.4358333333333335,
+    0.5040474606548402
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.10277777777777779,
+   "gain": 0.7633333333333333,
+   "diff": [
+    -5.092777777777779,
+    0.6320537756462199
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "diff": [
+    -5.856111111111112,
+    0.38158651916038433
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.6055555555555555,
+   "gain": -2.7919444444444443,
+   "diff": [
+    -8.648055555555556,
+    0.3484121167330718
+   ],
+   "splits_harm_over_alpha": 6
+  },
+  "CAG-blend": {
+   "harm": 0.06944444444444443,
+   "gain": 5.856111111111112,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "nested + gate": {
+   "harm": 0.06944444444444443,
+   "gain": 8.780555555555555,
+   "diff": [
+    2.9244444444444433,
+    0.14676553906414871
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "nested + gate (v3)": {
+   "harm": 0.05833333333333333,
+   "gain": 9.210277777777778,
+   "diff": [
+    3.3541666666666665,
+    0.20334596955271422
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 6.578333333333333,
+   "diff": [
+    0.7222222222222213,
+    0.13366186377258268
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "cifar|seen|N=64": {
+  "_n": 12,
+  "CAG conformal": {
+   "harm": 0.05896892655367231,
+   "gain": 4.276483050847458,
+   "diff": [
+    -1.3629590395480227,
+    0.20156425462993016
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "atc conformal": {
+   "harm": 0.0893361581920904,
+   "gain": -0.7900776836158192,
+   "diff": [
+    -6.4295197740113,
+    0.39359771893713624
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "conf conformal": {
+   "harm": 0.08862994350282487,
+   "gain": -0.7173728813559324,
+   "diff": [
+    -6.356814971751413,
+    0.35885563351556754
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "learned selector conformal": {
+   "harm": 0.05861581920903955,
+   "gain": 4.262111581920904,
+   "diff": [
+    -1.3773305084745762,
+    0.2743178754568438
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.08121468926553671,
+   "gain": 0.9630649717514124,
+   "diff": [
+    -4.6763771186440675,
+    0.18180852781315002
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.0780367231638418,
+   "gain": 1.5514124293785312,
+   "diff": [
+    -4.088029661016949,
+    0.28835410234159836
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "diff": [
+    -5.639442090395481,
+    0.1566252281004068
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.5840395480225989,
+   "gain": -1.9657132768361585,
+   "diff": [
+    -7.605155367231639,
+    0.2401656686007322
+   ],
+   "splits_harm_over_alpha": 12
+  },
+  "CAG-blend": {
+   "harm": 0.044844632768361585,
+   "gain": 5.639442090395481,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "nested + gate": {
+   "harm": 0.06179378531073448,
+   "gain": 8.51927966101695,
+   "diff": [
+    2.87983757062147,
+    0.10773034051116911
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "nested + gate (v3)": {
+   "harm": 0.060381355932203375,
+   "gain": 8.77531779661017,
+   "diff": [
+    3.135875706214689,
+    0.11752928625125035
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 6.771892655367232,
+   "diff": [
+    1.1324505649717516,
+    0.19358637956030797
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "cifar|shift|batch 128->16": {
+  "_n": 3,
+  "CAG conformal": {
+   "harm": 0.0,
+   "gain": 0.6808888888888888,
+   "diff": [
+    -3.7584444444444447,
+    0.7480980657971138
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "atc conformal": {
+   "harm": 0.4911111111111111,
+   "gain": -15.174222222222221,
+   "diff": [
+    -19.613555555555553,
+    0.4473587231299885
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "conf conformal": {
+   "harm": 0.46222222222222226,
+   "gain": -13.87422222222222,
+   "diff": [
+    -18.313555555555556,
+    0.8055489348386935
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "learned selector conformal": {
+   "harm": 0.08,
+   "gain": 4.209333333333333,
+   "diff": [
+    -0.2300000000000003,
+    0.4669886191015475
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.3066666666666667,
+   "gain": -6.349777777777778,
+   "diff": [
+    -10.789111111111112,
+    0.6441145899125958
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.022222222222222223,
+   "gain": 1.4015555555555554,
+   "diff": [
+    -3.037777777777778,
+    0.35389187160787317
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "diff": [
+    -4.439333333333334,
+    0.5328593727345998
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.6933333333333334,
+   "gain": -5.991333333333333,
+   "diff": [
+    -10.430666666666667,
+    0.5328593727346
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "CAG-blend": {
+   "harm": 0.006666666666666667,
+   "gain": 4.439333333333334,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "nested + gate": {
+   "harm": 0.24666666666666667,
+   "gain": 5.203777777777778,
+   "diff": [
+    0.7644444444444441,
+    0.6583515140480672
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "nested + gate (v3)": {
+   "harm": 0.17777777777777778,
+   "gain": 7.066222222222223,
+   "diff": [
+    2.626888888888889,
+    1.1305216320326772
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 5.896000000000001,
+   "diff": [
+    1.4566666666666672,
+    0.5328593727345998
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "cifar|shift|batch 16->128": {
+  "_n": 3,
+  "CAG conformal": {
+   "harm": 0.1977777777777778,
+   "gain": 3.8308888888888895,
+   "diff": [
+    -3.2544444444444447,
+    0.6546026596152117
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "atc conformal": {
+   "harm": 0.0,
+   "gain": 0.8962222222222223,
+   "diff": [
+    -6.189111111111111,
+    0.07178809695344747
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "conf conformal": {
+   "harm": 0.0,
+   "gain": 1.0815555555555554,
+   "diff": [
+    -6.0037777777777785,
+    0.2224657554449204
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "learned selector conformal": {
+   "harm": 0.11333333333333334,
+   "gain": 5.630888888888889,
+   "diff": [
+    -1.4544444444444447,
+    0.43335048399108644
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.0,
+   "gain": 1.25,
+   "diff": [
+    -5.835333333333334,
+    0.1698134052205319
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.16444444444444442,
+   "gain": -1.7491111111111113,
+   "diff": [
+    -8.834444444444445,
+    0.19473070991170358
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "diff": [
+    -7.085333333333334,
+    0.03939731143299195
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.5266666666666666,
+   "gain": 0.07866666666666688,
+   "diff": [
+    -7.006666666666667,
+    0.03939731143299195
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "CAG-blend": {
+   "harm": 0.060000000000000005,
+   "gain": 7.085333333333334,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "nested + gate": {
+   "harm": 0.0911111111111111,
+   "gain": 9.796888888888889,
+   "diff": [
+    2.711555555555556,
+    0.15314594024114875
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "nested + gate (v3)": {
+   "harm": 0.08222222222222222,
+   "gain": 10.111333333333334,
+   "diff": [
+    3.026,
+    0.17253190794534023
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 7.888000000000001,
+   "diff": [
+    0.8026666666666671,
+    0.03939731143299195
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "cifar|shift|prior uniform->skewed": {
+  "_n": 3,
+  "CAG conformal": {
+   "harm": 0.34,
+   "gain": -2.223333333333333,
+   "diff": [
+    0.6973333333333335,
+    2.839194277985948
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "atc conformal": {
+   "harm": 0.07333333333333333,
+   "gain": -0.36133333333333334,
+   "diff": [
+    2.5593333333333335,
+    2.179111847621513
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "conf conformal": {
+   "harm": 0.07333333333333335,
+   "gain": -0.17022222222222214,
+   "diff": [
+    2.750444444444445,
+    2.2504410870804317
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "learned selector conformal": {
+   "harm": 0.748888888888889,
+   "gain": -11.396,
+   "diff": [
+    -8.475333333333333,
+    2.523748035788865
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.08888888888888889,
+   "gain": 0.3604444444444444,
+   "diff": [
+    3.281111111111111,
+    2.2343731354995247
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.5177777777777778,
+   "gain": -5.562666666666668,
+   "diff": [
+    -2.642,
+    2.5217521245708867
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "diff": [
+    2.920666666666667,
+    2.356663586356623
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.7799999999999999,
+   "gain": -10.975333333333333,
+   "diff": [
+    -8.054666666666668,
+    2.356663586356623
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "CAG-blend": {
+   "harm": 0.4133333333333334,
+   "gain": -2.920666666666667,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "nested + gate": {
+   "harm": 0.7577777777777778,
+   "gain": -6.057777777777777,
+   "diff": [
+    -3.1371111111111105,
+    2.35546225182088
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "nested + gate (v3)": {
+   "harm": 0.7311111111111112,
+   "gain": -3.7471111111111113,
+   "diff": [
+    -0.8264444444444446,
+    2.257131491052579
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 4.339333333333333,
+   "diff": [
+    7.260000000000001,
+    2.356663586356623
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "cifar|shift|severity low->high": {
+  "_n": 3,
+  "CAG conformal": {
+   "harm": 0.06944444444444443,
+   "gain": 8.114722222222222,
+   "diff": [
+    -2.5933333333333346,
+    0.31733080939705877
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "atc conformal": {
+   "harm": 0.29444444444444445,
+   "gain": -2.5319444444444446,
+   "diff": [
+    -13.240000000000002,
+    0.9772264465198316
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "conf conformal": {
+   "harm": 0.2916666666666667,
+   "gain": -2.545277777777778,
+   "diff": [
+    -13.253333333333336,
+    0.8335932927859826
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "learned selector conformal": {
+   "harm": 0.061111111111111116,
+   "gain": 8.773055555555555,
+   "diff": [
+    -1.9350000000000014,
+    1.9557188812793609
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.225,
+   "gain": 4.078055555555554,
+   "diff": [
+    -6.630000000000002,
+    0.40496999202958817
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.08055555555555555,
+   "gain": 1.603888888888889,
+   "diff": [
+    -9.104166666666668,
+    0.009610468828892525
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "diff": [
+    -10.708055555555555,
+    0.41933046648610744
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.38333333333333336,
+   "gain": 6.955833333333334,
+   "diff": [
+    -3.752222222222222,
+    0.41933046648610744
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "CAG-blend": {
+   "harm": 0.044444444444444446,
+   "gain": 10.708055555555555,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "nested + gate": {
+   "harm": 0.025000000000000005,
+   "gain": 14.317777777777778,
+   "diff": [
+    3.609722222222221,
+    0.2517532656990241
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "nested + gate (v3)": {
+   "harm": 0.036111111111111115,
+   "gain": 14.884444444444442,
+   "diff": [
+    4.176388888888886,
+    0.27822450189871933
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 12.463333333333333,
+   "diff": [
+    1.7552777777777766,
+    0.41933046648610744
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "digits_replace|heldout": {
+  "_n": 32,
+  "CAG conformal": {
+   "harm": 0.10836998065628439,
+   "gain": 5.159488994153612,
+   "diff": [
+    -0.11880233351081972,
+    0.20612752839200246
+   ],
+   "splits_harm_over_alpha": 16
+  },
+  "atc conformal": {
+   "harm": 0.12215679220227896,
+   "gain": 3.353920961211627,
+   "diff": [
+    -1.924370366452805,
+    0.5661627763281031
+   ],
+   "splits_harm_over_alpha": 15
+  },
+  "conf conformal": {
+   "harm": 0.07769587669857611,
+   "gain": 1.64088973102338,
+   "diff": [
+    -3.637401596641052,
+    0.8241238467056298
+   ],
+   "splits_harm_over_alpha": 8
+  },
+  "learned selector conformal": {
+   "harm": 0.10238059600339433,
+   "gain": 5.507682328229288,
+   "diff": [
+    0.2293910005648554,
+    0.20405078020495612
+   ],
+   "splits_harm_over_alpha": 13
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.05305187096958691,
+   "gain": 2.4330248206139737,
+   "diff": [
+    -2.845266507050458,
+    0.6201411178809382
+   ],
+   "splits_harm_over_alpha": 6
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.0848508581180061,
+   "gain": 2.522851569355416,
+   "diff": [
+    -2.7554397583090164,
+    0.5267901454562489
+   ],
+   "splits_harm_over_alpha": 11
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0009174318219544351,
+   "diff": [
+    -5.277373895842477,
+    1.0411871301107356
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.26901532860184885,
+   "gain": 6.025643646518249,
+   "diff": [
+    0.747352318853817,
+    0.2387901663039331
+   ],
+   "splits_harm_over_alpha": 22
+  },
+  "CAG-blend": {
+   "harm": 0.0760017837781624,
+   "gain": 5.278291327664432,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 10
+  },
+  "nested + gate": {
+   "harm": 0.08981079062675447,
+   "gain": 6.115564964201198,
+   "diff": [
+    0.8372736365367661,
+    0.15693024126515687
+   ],
+   "splits_harm_over_alpha": 9
+  },
+  "nested + gate (v3)": {
+   "harm": 0.1200743422633506,
+   "gain": 6.8156215642139415,
+   "diff": [
+    1.5373302365495083,
+    0.20541986359718026
+   ],
+   "splits_harm_over_alpha": 15
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 8.617945256112238,
+   "diff": [
+    3.339653928447806,
+    0.33823956290317025
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "digits_replace|seen|N=160": {
+  "_n": 12,
+  "CAG conformal": {
+   "harm": 0.0920138888888889,
+   "gain": 5.856016192071468,
+   "diff": [
+    -0.22380420621626662,
+    0.18067703639972757
+   ],
+   "splits_harm_over_alpha": 5
+  },
+  "atc conformal": {
+   "harm": 0.08645833333333335,
+   "gain": 3.9208193746510336,
+   "diff": [
+    -2.159001023636702,
+    0.15818760170125978
+   ],
+   "splits_harm_over_alpha": 5
+  },
+  "conf conformal": {
+   "harm": 0.07187499999999998,
+   "gain": 1.8326586636888145,
+   "diff": [
+    -4.24716173459892,
+    0.1694744059134008
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "learned selector conformal": {
+   "harm": 0.08750000000000001,
+   "gain": 5.286560115391773,
+   "diff": [
+    -0.7932602828959613,
+    0.22873853848449194
+   ],
+   "splits_harm_over_alpha": 5
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.03819444444444445,
+   "gain": 2.3627396240461565,
+   "diff": [
+    -3.717080774241578,
+    0.2911008245770175
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.07048611111111111,
+   "gain": 2.5607784291829514,
+   "diff": [
+    -3.519041969104783,
+    0.11105065574110869
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0009887399962776845,
+   "diff": [
+    -6.078831658291457,
+    0.1407726657384174
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.2677083333333333,
+   "gain": 6.555404336497301,
+   "diff": [
+    0.47558393820956696,
+    0.12578919850935893
+   ],
+   "splits_harm_over_alpha": 12
+  },
+  "CAG-blend": {
+   "harm": 0.06805555555555555,
+   "gain": 6.079820398287734,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "nested + gate": {
+   "harm": 0.07569444444444444,
+   "gain": 6.616997022147775,
+   "diff": [
+    0.5371766238600414,
+    0.23693490834475597
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "nested + gate (v3)": {
+   "harm": 0.07673611111111112,
+   "gain": 7.388214219244371,
+   "diff": [
+    1.3083938209566346,
+    0.15570922129675907
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 8.95391308393821,
+   "diff": [
+    2.8740926856504756,
+    0.13740477093157377
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "digits_replace|seen|N=20": {
+  "_n": 6,
+  "CAG conformal": {
+   "harm": 0.06535087719298245,
+   "gain": 3.8159364071821096,
+   "diff": [
+    0.11005318992623958,
+    0.33350332765294277
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "atc conformal": {
+   "harm": 0.05921052631578947,
+   "gain": 3.137764847629962,
+   "diff": [
+    -0.5681183696259076,
+    0.567658058797088
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "conf conformal": {
+   "harm": 0.05350877192982456,
+   "gain": 1.5646213523759147,
+   "diff": [
+    -2.1412618648799557,
+    0.7885485166619138
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "learned selector conformal": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "diff": [
+    -3.70588321725587,
+    0.8326557621941335
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.05219298245614035,
+   "gain": 1.3975579652649213,
+   "diff": [
+    -2.308325251990949,
+    0.9089470902715234
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.07017543859649122,
+   "gain": 2.374298392547533,
+   "diff": [
+    -1.3315848247083368,
+    1.090974456505656
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0008081342384436804,
+   "diff": [
+    -3.7050750830174266,
+    0.8326729311722072
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.2653508771929825,
+   "gain": 6.335992829645303,
+   "diff": [
+    2.6301096123894325,
+    0.8388673339240418
+   ],
+   "splits_harm_over_alpha": 6
+  },
+  "CAG-blend": {
+   "harm": 0.10175438596491228,
+   "gain": 3.70588321725587,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "nested + gate": {
+   "harm": 0.1043859649122807,
+   "gain": 3.6429956801551615,
+   "diff": [
+    -0.06288753710070853,
+    0.5093360426892939
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "nested + gate (v3)": {
+   "harm": 0.09385964912280702,
+   "gain": 3.6801698551235713,
+   "diff": [
+    -0.025713362132299133,
+    0.6340454307012066
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 8.707499485732757,
+   "diff": [
+    5.001616268476887,
+    0.8473900405838737
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "digits_replace|seen|N=64": {
+  "_n": 12,
+  "CAG conformal": {
+   "harm": 0.06820436507936507,
+   "gain": 4.957824838478104,
+   "diff": [
+    0.14099930871287666,
+    0.2966257491118775
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "atc conformal": {
+   "harm": 0.08457341269841269,
+   "gain": 3.3304335832602168,
+   "diff": [
+    -1.4863919465050117,
+    0.27948138841738124
+   ],
+   "splits_harm_over_alpha": 5
+  },
+  "conf conformal": {
+   "harm": 0.060267857142857144,
+   "gain": 1.4972348515062082,
+   "diff": [
+    -3.31959067825902,
+    0.2120399945459334
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "learned selector conformal": {
+   "harm": 0.05704365079365079,
+   "gain": 3.5884199436335114,
+   "diff": [
+    -1.2284055861317167,
+    0.4690762122566648
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.03497023809523809,
+   "gain": 1.9994566084390204,
+   "diff": [
+    -2.817368921326207,
+    0.3444665562940081
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.057291666666666664,
+   "gain": 2.43608086729946,
+   "diff": [
+    -2.380744662465768,
+    0.3113379982885111
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0008308739464518359,
+   "diff": [
+    -4.815994655818776,
+    0.20486361643774825
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.26686507936507936,
+   "gain": 6.189180027119726,
+   "diff": [
+    1.3723544973544974,
+    0.20664448544056202
+   ],
+   "splits_harm_over_alpha": 12
+  },
+  "CAG-blend": {
+   "harm": 0.06398809523809523,
+   "gain": 4.816825529765229,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "nested + gate": {
+   "harm": 0.06597222222222222,
+   "gain": 5.25378213820425,
+   "diff": [
+    0.4369566084390208,
+    0.30936727845004547
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "nested + gate (v3)": {
+   "harm": 0.043898809523809514,
+   "gain": 5.213817101379916,
+   "diff": [
+    0.3969915716146874,
+    0.2717414458453442
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 8.60399052139002,
+   "diff": [
+    3.7871649916247914,
+    0.2140902622571348
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "digits_replace|shift|batch >=64 -> <=16": {
+  "_n": 3,
+  "CAG conformal": {
+   "harm": 0.014403292181069957,
+   "gain": 5.027882898718559,
+   "diff": [
+    -1.1466799015654405,
+    0.6458913685266187
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "atc conformal": {
+   "harm": 0.04938271604938271,
+   "gain": 3.1515602704882437,
+   "diff": [
+    -3.023002529795756,
+    0.44942995013700976
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "conf conformal": {
+   "harm": 0.08847736625514402,
+   "gain": 0.7647979265325254,
+   "diff": [
+    -5.409764873751474,
+    0.24246913491497463
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "learned selector conformal": {
+   "harm": 0.12757201646090535,
+   "gain": 6.280028399886952,
+   "diff": [
+    0.10546559960295217,
+    0.3462617220402083
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.0411522633744856,
+   "gain": 2.8386100599017037,
+   "diff": [
+    -3.3359527403822966,
+    0.33777197619607613
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.06995884773662552,
+   "gain": 2.721081401520635,
+   "diff": [
+    -3.453481398763365,
+    0.43437021965640504
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0020679529333912363,
+   "diff": [
+    -6.172494847350609,
+    0.3069199874535741
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.25308641975308643,
+   "gain": 6.789089480323429,
+   "diff": [
+    0.6145266800394283,
+    0.3069199874535741
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "CAG-blend": {
+   "harm": 0.04938271604938271,
+   "gain": 6.174562800284,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "nested + gate": {
+   "harm": 0.03909465020576131,
+   "gain": 5.982932495123078,
+   "diff": [
+    -0.19163030516092228,
+    0.7616082678325313
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "nested + gate (v3)": {
+   "harm": 0.03497942386831276,
+   "gain": 6.40858614057944,
+   "diff": [
+    0.23402334029544067,
+    0.7326169785149422
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 9.62942283433629,
+   "diff": [
+    3.4548600340522913,
+    0.3069199874535741
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "digits_replace|shift|one family->two": {
+  "_n": 3,
+  "CAG conformal": {
+   "harm": 0.21472392638036808,
+   "gain": 5.728711724950588,
+   "diff": [
+    -0.021580294108580016,
+    0.20940529338291883
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "atc conformal": {
+   "harm": 0.19427402862985685,
+   "gain": 3.5340300685431245,
+   "diff": [
+    -2.2162619505160435,
+    0.1439668714518479
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "conf conformal": {
+   "harm": 0.15541922290388546,
+   "gain": 1.974083094408649,
+   "diff": [
+    -3.776208924650519,
+    0.17077510740211752
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "learned selector conformal": {
+   "harm": 0.17177914110429449,
+   "gain": 6.054128858333933,
+   "diff": [
+    0.30383683927476596,
+    0.18699000083369088
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.09611451942740286,
+   "gain": 0.7607910034151674,
+   "diff": [
+    -4.9895010156440005,
+    0.23794112956878327
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.130879345603272,
+   "gain": 3.1770988548742345,
+   "diff": [
+    -2.573193164184933,
+    0.27801035424633824
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.00102763305278951,
+   "diff": [
+    -5.749264386006378,
+    0.16096523168022453
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.27607361963190186,
+   "gain": 5.958216440073579,
+   "diff": [
+    0.2079244210144108,
+    0.16096523168022456
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "CAG-blend": {
+   "harm": 0.10020449897750512,
+   "gain": 5.7502920190591675,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "nested + gate": {
+   "harm": 0.15541922290388546,
+   "gain": 7.115673801865497,
+   "diff": [
+    1.3653817828063284,
+    0.24563965032501303
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "nested + gate (v3)": {
+   "harm": 0.14314928425357873,
+   "gain": 7.703479908061097,
+   "diff": [
+    1.9531878890019285,
+    0.3093854433639031
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 9.130519674034796,
+   "diff": [
+    3.3802276549756276,
+    0.16096523168022453
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "digits_replace|shift|photometric->geometric": {
+  "_n": 3,
+  "CAG conformal": {
+   "harm": 0.2774869109947644,
+   "gain": 4.85235952888351,
+   "diff": [
+    0.5621475615424414,
+    0.05645496922459058
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "atc conformal": {
+   "harm": 0.2600349040139616,
+   "gain": 2.794952072754698,
+   "diff": [
+    -1.4952598945863702,
+    0.26693651248302075
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "conf conformal": {
+   "harm": 0.07155322862129145,
+   "gain": -0.027478871963073036,
+   "diff": [
+    -4.317690839304141,
+    0.24868697156706332
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "learned selector conformal": {
+   "harm": 0.3228621291448517,
+   "gain": 1.768294643666266,
+   "diff": [
+    -2.5219173236748027,
+    1.031888161331631
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.05933682373472949,
+   "gain": 0.060511984003788606,
+   "diff": [
+    -4.22969998333728,
+    0.3203510093532618
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.16404886561954624,
+   "gain": 2.8013832981077584,
+   "diff": [
+    -1.4888286692333104,
+    0.2000252843255691
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "diff": [
+    -4.290211967341069,
+    0.24832211417857086
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.3507853403141361,
+   "gain": 5.553070763941874,
+   "diff": [
+    1.2628587966008056,
+    0.24832211417857086
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "CAG-blend": {
+   "harm": 0.2006980802792321,
+   "gain": 4.290211967341069,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "nested + gate": {
+   "harm": 0.3507853403141361,
+   "gain": 4.315644540328168,
+   "diff": [
+    0.02543257298709915,
+    0.3427939391240098
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "nested + gate (v3)": {
+   "harm": 0.3298429319371728,
+   "gain": 4.895624135804092,
+   "diff": [
+    0.6054121684630246,
+    0.4266117485168476
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 7.475422487656432,
+   "diff": [
+    3.1852105203153633,
+    0.2483221141785709
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "digits_tta|heldout": {
+  "_n": 32,
+  "CAG conformal": {
+   "harm": 0.07666351464865524,
+   "gain": 6.396482255905558,
+   "diff": [
+    0.1345252724608545,
+    0.11588283802931365
+   ],
+   "splits_harm_over_alpha": 8
+  },
+  "atc conformal": {
+   "harm": 0.1264197632180396,
+   "gain": 2.67157718302721,
+   "diff": [
+    -3.590379800417494,
+    0.7023741359626319
+   ],
+   "splits_harm_over_alpha": 8
+  },
+  "conf conformal": {
+   "harm": 0.1331225905478019,
+   "gain": 2.4774198074547447,
+   "diff": [
+    -3.7845371759899593,
+    0.7566139797038415
+   ],
+   "splits_harm_over_alpha": 11
+  },
+  "learned selector conformal": {
+   "harm": 0.10543474888368343,
+   "gain": 6.230792286711393,
+   "diff": [
+    -0.031164696733310848,
+    0.15778652434281662
+   ],
+   "splits_harm_over_alpha": 11
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.10870434044692359,
+   "gain": 3.00774299839188,
+   "diff": [
+    -3.2542139850528238,
+    0.6801144932560701
+   ],
+   "splits_harm_over_alpha": 9
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.09978619136032506,
+   "gain": 6.134204274173209,
+   "diff": [
+    -0.12775270927149396,
+    0.0990172072181433
+   ],
+   "splits_harm_over_alpha": 13
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.012955447330447331,
+   "gain": -0.0006391052120298903,
+   "diff": [
+    -6.262596088656734,
+    1.156092345699088
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.25337275133512993,
+   "gain": 6.677457907609368,
+   "diff": [
+    0.415500924164663,
+    0.13322695013907487
+   ],
+   "splits_harm_over_alpha": 24
+  },
+  "CAG-blend": {
+   "harm": 0.07679952064501154,
+   "gain": 6.261956983444705,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 7
+  },
+  "nested + gate": {
+   "harm": 0.09058257198020679,
+   "gain": 6.45583545294115,
+   "diff": [
+    0.19387846949644508,
+    0.08557770938646102
+   ],
+   "splits_harm_over_alpha": 13
+  },
+  "nested + gate (v3)": {
+   "harm": 0.09734644844163541,
+   "gain": 7.096935052948102,
+   "diff": [
+    0.8349780695033975,
+    0.11583546013102923
+   ],
+   "splits_harm_over_alpha": 10
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 8.21860576881601,
+   "diff": [
+    1.9566487853713055,
+    0.19261111939669384
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "digits_tta|seen|N=160": {
+  "_n": 12,
+  "CAG conformal": {
+   "harm": 0.06006944444444443,
+   "gain": 6.79037548855388,
+   "diff": [
+    0.22182672622371102,
+    0.08448562647380482
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "atc conformal": {
+   "harm": 0.08645833333333332,
+   "gain": 3.3778847943420813,
+   "diff": [
+    -3.1906639679880886,
+    0.16865829015319433
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "conf conformal": {
+   "harm": 0.08958333333333335,
+   "gain": 3.066024567280849,
+   "diff": [
+    -3.5025241950493213,
+    0.1732138817836304
+   ],
+   "splits_harm_over_alpha": 4
+  },
+  "learned selector conformal": {
+   "harm": 0.06875,
+   "gain": 6.184219709659408,
+   "diff": [
+    -0.3843290526707612,
+    0.22198067778450656
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.07222222222222223,
+   "gain": 3.6515912897822442,
+   "diff": [
+    -2.916957472547925,
+    0.1601300479230629
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.0625,
+   "gain": 6.545458775358273,
+   "diff": [
+    -0.023089986971896497,
+    0.07775332980292317
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.014583333333333335,
+   "gain": -0.00046528941001302816,
+   "diff": [
+    -6.569014051740183,
+    0.1154285809272877
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.25243055555555555,
+   "gain": 7.005455518332403,
+   "diff": [
+    0.43690675600223366,
+    0.10508346433162272
+   ],
+   "splits_harm_over_alpha": 12
+  },
+  "CAG-blend": {
+   "harm": 0.05034722222222222,
+   "gain": 6.5685487623301695,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "nested + gate": {
+   "harm": 0.07083333333333335,
+   "gain": 6.824981388423599,
+   "diff": [
+    0.25643262609343,
+    0.10092364604768601
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "nested + gate (v3)": {
+   "harm": 0.07638888888888888,
+   "gain": 7.541294435138656,
+   "diff": [
+    0.9727456728084869,
+    0.12443217435571
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 8.591103666480551,
+   "diff": [
+    2.0225549041503825,
+    0.09762630989759291
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "digits_tta|seen|N=20": {
+  "_n": 6,
+  "CAG conformal": {
+   "harm": 0.06798245614035088,
+   "gain": 5.0305621675629615,
+   "diff": [
+    1.0319139557436303,
+    0.8652656497681056
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "atc conformal": {
+   "harm": 0.09868421052631578,
+   "gain": 2.9535102412648033,
+   "diff": [
+    -1.0451379705545272,
+    0.6011963183392464
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "conf conformal": {
+   "harm": 0.09999999999999999,
+   "gain": 2.787475388639102,
+   "diff": [
+    -1.2111728231802288,
+    0.6033948096948097
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "learned selector conformal": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "diff": [
+    -3.9986482118193307,
+    0.7067902906661397
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.08991228070175439,
+   "gain": 2.785050985923771,
+   "diff": [
+    -1.2135972258955596,
+    0.3590010746949865
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.0881578947368421,
+   "gain": 5.621381762614241,
+   "diff": [
+    1.6227335507949097,
+    0.9345036355181182
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.017543859649122806,
+   "gain": -0.0008081342384436804,
+   "diff": [
+    -3.9994563460577743,
+    0.7068999972079271
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.25877192982456143,
+   "gain": 6.664903464691881,
+   "diff": [
+    2.6662552528725505,
+    0.8656162809099757
+   ],
+   "splits_harm_over_alpha": 6
+  },
+  "CAG-blend": {
+   "harm": 0.09605263157894738,
+   "gain": 3.9986482118193307,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "nested + gate": {
+   "harm": 0.04254385964912281,
+   "gain": 3.9386993446765994,
+   "diff": [
+    -0.059948867142731434,
+    1.086687610441057
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "nested + gate (v3)": {
+   "harm": 0.08026315789473684,
+   "gain": 4.371345029239765,
+   "diff": [
+    0.3726968174204354,
+    1.0481800167151785
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 8.301301830791383,
+   "diff": [
+    4.302653618972054,
+    0.7503111643610619
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "digits_tta|seen|N=64": {
+  "_n": 12,
+  "CAG conformal": {
+   "harm": 0.055803571428571425,
+   "gain": 6.179583433038206,
+   "diff": [
+    0.0855800164845389,
+    0.17336015696104823
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "atc conformal": {
+   "harm": 0.0709325396825397,
+   "gain": 2.5519877828294915,
+   "diff": [
+    -3.5420156337241764,
+    0.1858381887670828
+   ],
+   "splits_harm_over_alpha": 1
+  },
+  "conf conformal": {
+   "harm": 0.07390873015873016,
+   "gain": 2.471143747839728,
+   "diff": [
+    -3.6228596687139407,
+    0.20305731729217058
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "learned selector conformal": {
+   "harm": 0.03918650793650793,
+   "gain": 3.4214558240940147,
+   "diff": [
+    -2.672547592459653,
+    0.6055979534841169
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.0689484126984127,
+   "gain": 2.754471763579804,
+   "diff": [
+    -3.339531652973864,
+    0.20291019850756262
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.058531746031746025,
+   "gain": 5.715166440668953,
+   "diff": [
+    -0.3788369758847146,
+    0.3805929716696663
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.018353174603174604,
+   "gain": -0.000997048735742203,
+   "diff": [
+    -6.09500046528941,
+    0.20417312709185445
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.26512896825396826,
+   "gain": 6.421284664061045,
+   "diff": [
+    0.3272812475073781,
+    0.24284145732416496
+   ],
+   "splits_harm_over_alpha": 12
+  },
+  "CAG-blend": {
+   "harm": 0.0900297619047619,
+   "gain": 6.094003416553668,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "nested + gate": {
+   "harm": 0.08159722222222222,
+   "gain": 6.202224748079019,
+   "diff": [
+    0.10822133152535167,
+    0.1217205215594955
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "nested + gate (v3)": {
+   "harm": 0.054563492063492064,
+   "gain": 6.391788638962006,
+   "diff": [
+    0.297785222408338,
+    0.0763045181490476
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 8.192500199409748,
+   "diff": [
+    2.09849678285608,
+    0.1918175701317393
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "digits_tta|shift|batch >=64 -> <=16": {
+  "_n": 3,
+  "CAG conformal": {
+   "harm": 0.04526748971193415,
+   "gain": 7.322276678316135,
+   "diff": [
+    0.6369295034845003,
+    0.2450858682270529
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "atc conformal": {
+   "harm": 0.242798353909465,
+   "gain": 3.5548110924995355,
+   "diff": [
+    -3.1305360823320996,
+    0.16514769029602572
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "conf conformal": {
+   "harm": 0.24897119341563786,
+   "gain": 3.4121223400955394,
+   "diff": [
+    -3.2732248347360957,
+    0.17273322279762815
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "learned selector conformal": {
+   "harm": 0.24897119341563786,
+   "gain": 6.488891646159467,
+   "diff": [
+    -0.19645552867216795,
+    0.21831436348665054
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.23456790123456786,
+   "gain": 3.5551557513217666,
+   "diff": [
+    -3.1301914235098676,
+    0.18521972802879658
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.11316872427983538,
+   "gain": 7.3887958310068855,
+   "diff": [
+    0.7034486561752514,
+    0.146560262690086
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.012345679012345678,
+   "gain": -0.0010339764666956182,
+   "diff": [
+    -6.68638115129833,
+    0.1642703389565722
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.3395061728395062,
+   "gain": 5.898835742498501,
+   "diff": [
+    -0.7865114323331346,
+    0.1642703389565722
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "CAG-blend": {
+   "harm": 0.17695473251028807,
+   "gain": 6.685347174831635,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "nested + gate": {
+   "harm": 0.1646090534979424,
+   "gain": 6.971069338461856,
+   "diff": [
+    0.28572216363022146,
+    0.2597005940806023
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "nested + gate (v3)": {
+   "harm": 0.22633744855967078,
+   "gain": 7.45014510136416,
+   "diff": [
+    0.7647979265325251,
+    0.24415957913797198
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 9.922038174411151,
+   "diff": [
+    3.236690999579517,
+    0.1642703389565722
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "digits_tta|shift|one family->two": {
+  "_n": 3,
+  "CAG conformal": {
+   "harm": 0.22290388548057258,
+   "gain": 7.055385996101845,
+   "diff": [
+    0.2949306861505896,
+    0.3795978758402975
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "atc conformal": {
+   "harm": 0.24744376278118607,
+   "gain": 3.227795418811851,
+   "diff": [
+    -3.532659891139405,
+    0.2308901388044996
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "conf conformal": {
+   "harm": 0.26584867075664625,
+   "gain": 2.9921249053721226,
+   "diff": [
+    -3.768330404579133,
+    0.36418876575758036
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "learned selector conformal": {
+   "harm": 0.21676891615541924,
+   "gain": 6.262395823699273,
+   "diff": [
+    -0.49805948625198226,
+    0.09466193150489996
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.20654396728016358,
+   "gain": 3.4120842796121025,
+   "diff": [
+    -3.348371030339153,
+    0.3700365375947697
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.1983640081799591,
+   "gain": 7.29619467480552,
+   "diff": [
+    0.5357393648542642,
+    0.3984038203137314
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "diff": [
+    -6.760455309951255,
+    0.3989856552370066
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.26380368098159507,
+   "gain": 7.19137610342099,
+   "diff": [
+    0.43092079346973505,
+    0.3989856552370066
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "CAG-blend": {
+   "harm": 0.10633946830265849,
+   "gain": 6.760455309951255,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "nested + gate": {
+   "harm": 0.13905930470347647,
+   "gain": 7.199597167843308,
+   "diff": [
+    0.43914185789205124,
+    0.18362965282322752
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "nested + gate (v3)": {
+   "harm": 0.20245398773006137,
+   "gain": 7.997382961158896,
+   "diff": [
+    1.236927651207641,
+    0.3366552300108075
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 9.027756368755844,
+   "diff": [
+    2.267301058804588,
+    0.3989856552370066
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ },
+ "digits_tta|shift|photometric->geometric": {
+  "_n": 3,
+  "CAG conformal": {
+   "harm": 0.20593368237347295,
+   "gain": 5.453386770969448,
+   "diff": [
+    -0.0876985275417231,
+    0.3493661025378571
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "atc conformal": {
+   "harm": 0.3246073298429319,
+   "gain": 2.0731931910863217,
+   "diff": [
+    -3.46789210742485,
+    0.009062181179311412
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "conf conformal": {
+   "harm": 0.3472949389179756,
+   "gain": 2.4956077654122857,
+   "diff": [
+    -3.045477533098886,
+    0.11343585976508064
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "learned selector conformal": {
+   "harm": 0.32111692844677137,
+   "gain": 3.394810001140081,
+   "diff": [
+    -2.146275297371091,
+    1.1821419228961538
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "risk monitor (conformal)": {
+   "harm": 0.28795811518324604,
+   "gain": 1.5563565354404363,
+   "diff": [
+    -3.9847287630707346,
+    0.11536533058989798
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "Dis2 finite critic (conformal)": {
+   "harm": 0.23211169284467714,
+   "gain": 5.727883162175041,
+   "diff": [
+    0.18679786366386933,
+    0.08317193221497465
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "DISCERN zero-label (eps=0.01)": {
+   "harm": 0.0,
+   "gain": 0.0008769852754172256,
+   "diff": [
+    -5.5402083132357545,
+    0.12551038463573708
+   ],
+   "splits_harm_over_alpha": 0
+  },
+  "always best-on-cal": {
+   "harm": 0.3350785340314137,
+   "gain": 5.8100274496391195,
+   "diff": [
+    0.2689421511279481,
+    0.12551038463573708
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "CAG-blend": {
+   "harm": 0.22338568935427575,
+   "gain": 5.541085298511171,
+   "diff": [
+    0.0,
+    0.0
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "nested + gate": {
+   "harm": 0.2286212914485166,
+   "gain": 5.4069065513723364,
+   "diff": [
+    -0.13417874713883501,
+    0.08759907949130939
+   ],
+   "splits_harm_over_alpha": 2
+  },
+  "nested + gate (v3)": {
+   "harm": 0.3211169284467714,
+   "gain": 5.943621539927679,
+   "diff": [
+    0.4025362414165065,
+    0.10463846875219317
+   ],
+   "splits_harm_over_alpha": 3
+  },
+  "oracle": {
+   "harm": 0.0,
+   "gain": 7.567505941575241,
+   "diff": [
+    2.026420643064069,
+    0.12551038463573708
+   ],
+   "splits_harm_over_alpha": 0
+  }
+ }
+}

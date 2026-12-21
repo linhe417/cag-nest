@@ -1,0 +1,297 @@
+
+acs_tta_full|heldout (n=18)  chosen: {'nested t=-0.1 k=0.25': 4, 'nested t=0 k=0.5': 2, 'nested t=-0.1 k=0.75': 2, 'nested t=-0.2 k=0.75': 1, 'nested t=-0.2 k=0.5': 2, 'nested t=0 k=0.25': 2, 'nested t=-0.1 k=0.5': 3, 'CAG-blend': 1, 'nested t=-0.2 k=0.25': 1}
+  CAG-blend                        7.9 /  0.10  (+0.00 +- 0.00)  deploy  22.2  worst group  14.0
+  nested                           7.6 /  0.22  (+0.13 +- 0.04)  deploy  29.2  worst group  11.7
+  nested | local H=3               1.9 /  0.09  (-0.00 +- 0.03)  deploy   9.0  worst group   2.3
+  nested | local H=4               2.8 /  0.12  (+0.03 +- 0.04)  deploy  13.3  worst group   4.0
+  nested | local H=6               4.9 /  0.20  (+0.10 +- 0.04)  deploy  22.5  worst group   8.0
+  nested | local H=8               6.5 /  0.20  (+0.11 +- 0.04)  deploy  25.0  worst group   9.7
+  nested | mass H=2 m=1            7.6 /  0.22  (+0.13 +- 0.04)  deploy  29.2  worst group  11.7
+  nested | mass H=2 m=3            7.2 /  0.22  (+0.12 +- 0.04)  deploy  28.3  worst group  11.0
+  nested | mass H=2 m=9            6.7 /  0.20  (+0.10 +- 0.04)  deploy  25.3  worst group   9.7
+  nested | mass H=3 m=1            7.6 /  0.22  (+0.13 +- 0.04)  deploy  29.2  worst group  11.7
+  nested | mass H=3 m=3            7.6 /  0.22  (+0.13 +- 0.04)  deploy  29.2  worst group  11.7
+  nested | mass H=3 m=9            7.2 /  0.22  (+0.13 +- 0.04)  deploy  28.5  worst group  11.0
+  nested | mass H=4 m=1            7.6 /  0.22  (+0.13 +- 0.04)  deploy  29.2  worst group  11.7
+  nested | mass H=4 m=3            7.6 /  0.22  (+0.13 +- 0.04)  deploy  29.2  worst group  11.7
+  nested | mass H=4 m=9            7.6 /  0.22  (+0.13 +- 0.04)  deploy  29.2  worst group  11.7
+  self-tuned                       6.6 /  0.22  (+0.13 +- 0.04)  deploy  27.7  worst group  11.0
+  self-tuned | local H=3           1.2 /  0.08  (-0.01 +- 0.03)  deploy   7.4  worst group   1.3
+  self-tuned | local H=4           1.8 /  0.10  (+0.01 +- 0.03)  deploy  10.9  worst group   2.3
+  self-tuned | local H=6           4.5 /  0.21  (+0.11 +- 0.04)  deploy  22.7  worst group   8.0
+  self-tuned | local H=8           5.7 /  0.21  (+0.12 +- 0.04)  deploy  25.1  worst group   9.7
+  self-tuned | mass H=2 m=1        6.6 /  0.22  (+0.13 +- 0.04)  deploy  27.7  worst group  11.0
+  self-tuned | mass H=2 m=3        6.5 /  0.22  (+0.12 +- 0.04)  deploy  27.0  worst group  10.7
+  self-tuned | mass H=2 m=9        5.7 /  0.20  (+0.10 +- 0.04)  deploy  23.8  worst group   8.7
+  self-tuned | mass H=3 m=1        6.6 /  0.22  (+0.13 +- 0.04)  deploy  27.7  worst group  11.0
+  self-tuned | mass H=3 m=3        6.6 /  0.22  (+0.13 +- 0.04)  deploy  27.7  worst group  11.0
+  self-tuned | mass H=3 m=9        6.5 /  0.22  (+0.12 +- 0.04)  deploy  27.2  worst group  10.7
+  self-tuned | mass H=4 m=1        6.6 /  0.22  (+0.13 +- 0.04)  deploy  27.7  worst group  11.0
+  self-tuned | mass H=4 m=3        6.6 /  0.22  (+0.13 +- 0.04)  deploy  27.7  worst group  11.0
+  self-tuned | mass H=4 m=9        6.6 /  0.22  (+0.13 +- 0.04)  deploy  27.7  worst group  11.0
+  CAG-blend | local H=4            2.2 /  0.03  (-0.07 +- 0.02)  deploy   6.2  worst group   4.0
+  oracle single                    0.0 /  0.57  (+0.47 +- 0.04)  deploy  57.8  worst group   0.0
+
+acs_tta_full|seen|N=160 (n=20)  chosen: {'nested t=-0.1 k=0.75': 1, 'nested t=0 k=0.25': 2, 'nested t=0 k=0.75': 1, 'nested t=-0.2 k=0.75': 2, 'nested t=0 k=0.5': 1, 'nested t=-0.2 k=0.5': 2, 'nested t=-0.2 k=0.25': 4, 'nested t=-0.1 k=0.25': 6, 'nested t=-0.2 k=1': 1}
+  CAG-blend                        5.1 /  0.08  (+0.00 +- 0.00)  deploy  15.8  worst group   9.3
+  nested                           4.6 /  0.17  (+0.09 +- 0.03)  deploy  22.2  worst group   7.5
+  nested | local H=3               1.8 /  0.08  (+0.00 +- 0.02)  deploy   9.9  worst group   2.5
+  nested | local H=4               2.4 /  0.10  (+0.02 +- 0.02)  deploy  12.7  worst group   3.5
+  nested | local H=6               3.1 /  0.12  (+0.04 +- 0.02)  deploy  15.1  worst group   4.7
+  nested | local H=8               3.4 /  0.13  (+0.05 +- 0.02)  deploy  16.5  worst group   5.3
+  nested | mass H=2 m=1            4.5 /  0.17  (+0.09 +- 0.03)  deploy  22.0  worst group   7.3
+  nested | mass H=2 m=3            4.2 /  0.17  (+0.09 +- 0.03)  deploy  21.5  worst group   7.0
+  nested | mass H=2 m=9            3.4 /  0.14  (+0.06 +- 0.02)  deploy  17.8  worst group   5.5
+  nested | mass H=3 m=1            4.6 /  0.17  (+0.09 +- 0.03)  deploy  22.2  worst group   7.5
+  nested | mass H=3 m=3            4.5 /  0.17  (+0.09 +- 0.03)  deploy  22.0  worst group   7.3
+  nested | mass H=3 m=9            4.2 /  0.17  (+0.09 +- 0.03)  deploy  21.6  worst group   7.0
+  nested | mass H=4 m=1            4.6 /  0.17  (+0.09 +- 0.03)  deploy  22.2  worst group   7.5
+  nested | mass H=4 m=3            4.6 /  0.17  (+0.09 +- 0.03)  deploy  22.1  worst group   7.5
+  nested | mass H=4 m=9            4.4 /  0.17  (+0.09 +- 0.03)  deploy  21.9  worst group   7.2
+  self-tuned                       3.5 /  0.10  (+0.02 +- 0.03)  deploy  14.6  worst group   5.4
+  self-tuned | local H=3           1.9 /  0.06  (-0.02 +- 0.02)  deploy   8.6  worst group   3.2
+  self-tuned | local H=4           2.6 /  0.08  (-0.00 +- 0.03)  deploy  11.0  worst group   4.4
+  self-tuned | local H=6           2.8 /  0.09  (+0.01 +- 0.03)  deploy  12.2  worst group   4.8
+  self-tuned | local H=8           3.1 /  0.09  (+0.01 +- 0.03)  deploy  13.1  worst group   4.8
+  self-tuned | mass H=2 m=1        3.3 /  0.11  (+0.02 +- 0.03)  deploy  14.4  worst group   5.2
+  self-tuned | mass H=2 m=3        3.1 /  0.11  (+0.03 +- 0.03)  deploy  14.1  worst group   4.9
+  self-tuned | mass H=2 m=9        2.7 /  0.09  (+0.01 +- 0.03)  deploy  11.7  worst group   4.3
+  self-tuned | mass H=3 m=1        3.5 /  0.10  (+0.02 +- 0.03)  deploy  14.6  worst group   5.4
+  self-tuned | mass H=3 m=3        3.3 /  0.11  (+0.03 +- 0.03)  deploy  14.4  worst group   5.1
+  self-tuned | mass H=3 m=9        3.1 /  0.11  (+0.03 +- 0.03)  deploy  14.1  worst group   4.9
+  self-tuned | mass H=4 m=1        3.5 /  0.10  (+0.02 +- 0.03)  deploy  14.6  worst group   5.4
+  self-tuned | mass H=4 m=3        3.5 /  0.10  (+0.02 +- 0.03)  deploy  14.6  worst group   5.4
+  self-tuned | mass H=4 m=9        3.2 /  0.11  (+0.03 +- 0.03)  deploy  14.3  worst group   5.1
+  CAG-blend | local H=4            2.6 /  0.05  (-0.03 +- 0.01)  deploy   8.4  worst group   4.9
+  oracle single                    0.0 /  0.60  (+0.52 +- 0.01)  deploy  57.9  worst group   0.0
+
+acs_tta_full|seen|N=20 (n=20)  chosen: {'nested t=-0.1 k=0.5': 20}
+  CAG-blend                        1.4 /  0.00  (+0.00 +- 0.00)  deploy   3.2  worst group   2.1
+  nested                           2.2 /  0.03  (+0.03 +- 0.01)  deploy   7.9  worst group   3.5
+  nested | local H=3               0.0 /  0.00  (-0.00 +- 0.01)  deploy   0.0  worst group   0.0
+  nested | local H=4               0.1 /  0.00  (-0.00 +- 0.01)  deploy   0.2  worst group   0.1
+  nested | local H=6               1.6 /  0.03  (+0.02 +- 0.01)  deploy   5.7  worst group   2.5
+  nested | local H=8               2.0 /  0.03  (+0.03 +- 0.01)  deploy   7.5  worst group   3.1
+  nested | mass H=2 m=1            2.2 /  0.03  (+0.03 +- 0.01)  deploy   7.7  worst group   3.3
+  nested | mass H=2 m=3            2.0 /  0.03  (+0.03 +- 0.01)  deploy   7.4  worst group   3.1
+  nested | mass H=2 m=9            0.0 /  0.00  (-0.00 +- 0.01)  deploy   0.0  worst group   0.0
+  nested | mass H=3 m=1            2.2 /  0.03  (+0.03 +- 0.01)  deploy   7.9  worst group   3.5
+  nested | mass H=3 m=3            2.1 /  0.03  (+0.03 +- 0.01)  deploy   7.7  worst group   3.3
+  nested | mass H=3 m=9            0.0 /  0.00  (-0.00 +- 0.01)  deploy   0.0  worst group   0.0
+  nested | mass H=4 m=1            2.2 /  0.03  (+0.03 +- 0.01)  deploy   7.9  worst group   3.5
+  nested | mass H=4 m=3            2.2 /  0.03  (+0.03 +- 0.01)  deploy   7.9  worst group   3.5
+  nested | mass H=4 m=9            0.1 /  0.00  (-0.00 +- 0.01)  deploy   0.2  worst group   0.1
+  self-tuned                       2.2 /  0.03  (+0.03 +- 0.01)  deploy   7.9  worst group   3.5
+  self-tuned | local H=3           0.0 /  0.00  (-0.00 +- 0.01)  deploy   0.0  worst group   0.0
+  self-tuned | local H=4           0.1 /  0.00  (-0.00 +- 0.01)  deploy   0.2  worst group   0.1
+  self-tuned | local H=6           1.6 /  0.03  (+0.02 +- 0.01)  deploy   5.7  worst group   2.5
+  self-tuned | local H=8           2.0 /  0.03  (+0.03 +- 0.01)  deploy   7.5  worst group   3.1
+  self-tuned | mass H=2 m=1        2.2 /  0.03  (+0.03 +- 0.01)  deploy   7.7  worst group   3.3
+  self-tuned | mass H=2 m=3        2.0 /  0.03  (+0.03 +- 0.01)  deploy   7.4  worst group   3.1
+  self-tuned | mass H=2 m=9        0.0 /  0.00  (-0.00 +- 0.01)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=3 m=1        2.2 /  0.03  (+0.03 +- 0.01)  deploy   7.9  worst group   3.5
+  self-tuned | mass H=3 m=3        2.1 /  0.03  (+0.03 +- 0.01)  deploy   7.7  worst group   3.3
+  self-tuned | mass H=3 m=9        0.0 /  0.00  (-0.00 +- 0.01)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=4 m=1        2.2 /  0.03  (+0.03 +- 0.01)  deploy   7.9  worst group   3.5
+  self-tuned | mass H=4 m=3        2.2 /  0.03  (+0.03 +- 0.01)  deploy   7.9  worst group   3.5
+  self-tuned | mass H=4 m=9        0.1 /  0.00  (-0.00 +- 0.01)  deploy   0.2  worst group   0.1
+  CAG-blend | local H=4            0.1 /  0.00  (-0.00 +- 0.01)  deploy   0.3  worst group   0.2
+  oracle single                    0.0 /  0.60  (+0.60 +- 0.01)  deploy  57.9  worst group   0.0
+
+acs_tta_full|seen|N=240 (n=20)  chosen: {'nested t=-0.1 k=0.25': 4, 'nested t=0 k=0.5': 3, 'nested t=-0.2 k=0.75': 1, 'nested t=-0.1 k=0.5': 6, 'nested t=-0.2 k=0.5': 2, 'nested t=-0.2 k=0.25': 2, 'nested t=-0.1 k=0.75': 2}
+  CAG-blend                        5.8 /  0.09  (+0.00 +- 0.00)  deploy  18.8  worst group  10.9
+  nested                           6.8 /  0.25  (+0.15 +- 0.03)  deploy  31.7  worst group  11.6
+  nested | local H=3               2.6 /  0.10  (+0.01 +- 0.03)  deploy  12.0  worst group   3.6
+  nested | local H=4               3.8 /  0.16  (+0.06 +- 0.03)  deploy  18.6  worst group   5.8
+  nested | local H=6               5.8 /  0.21  (+0.11 +- 0.02)  deploy  26.5  worst group   9.6
+  nested | local H=8               6.2 /  0.22  (+0.13 +- 0.02)  deploy  29.0  worst group  10.3
+  nested | mass H=2 m=1            6.7 /  0.25  (+0.15 +- 0.03)  deploy  31.7  worst group  11.4
+  nested | mass H=2 m=3            6.7 /  0.25  (+0.15 +- 0.03)  deploy  31.4  worst group  11.3
+  nested | mass H=2 m=9            6.3 /  0.22  (+0.13 +- 0.02)  deploy  28.5  worst group  10.8
+  nested | mass H=3 m=1            6.8 /  0.25  (+0.15 +- 0.03)  deploy  31.7  worst group  11.6
+  nested | mass H=3 m=3            6.7 /  0.25  (+0.15 +- 0.03)  deploy  31.7  worst group  11.4
+  nested | mass H=3 m=9            6.7 /  0.25  (+0.15 +- 0.03)  deploy  31.5  worst group  11.3
+  nested | mass H=4 m=1            6.8 /  0.25  (+0.15 +- 0.03)  deploy  31.7  worst group  11.6
+  nested | mass H=4 m=3            6.8 /  0.25  (+0.15 +- 0.03)  deploy  31.7  worst group  11.6
+  nested | mass H=4 m=9            6.7 /  0.25  (+0.15 +- 0.03)  deploy  31.6  worst group  11.4
+  self-tuned                       6.4 /  0.22  (+0.13 +- 0.03)  deploy  29.8  worst group  10.3
+  self-tuned | local H=3           2.2 /  0.10  (+0.00 +- 0.03)  deploy  11.2  worst group   3.0
+  self-tuned | local H=4           3.4 /  0.13  (+0.04 +- 0.03)  deploy  16.6  worst group   5.0
+  self-tuned | local H=6           4.2 /  0.17  (+0.08 +- 0.03)  deploy  21.0  worst group   6.5
+  self-tuned | local H=8           5.0 /  0.19  (+0.09 +- 0.03)  deploy  23.9  worst group   8.0
+  self-tuned | mass H=2 m=1        6.3 /  0.22  (+0.13 +- 0.03)  deploy  29.8  worst group  10.1
+  self-tuned | mass H=2 m=3        6.2 /  0.22  (+0.13 +- 0.03)  deploy  29.3  worst group  10.0
+  self-tuned | mass H=2 m=9        5.9 /  0.20  (+0.10 +- 0.03)  deploy  26.8  worst group   9.5
+  self-tuned | mass H=3 m=1        6.4 /  0.22  (+0.13 +- 0.03)  deploy  29.8  worst group  10.3
+  self-tuned | mass H=3 m=3        6.4 /  0.22  (+0.13 +- 0.03)  deploy  29.8  worst group  10.3
+  self-tuned | mass H=3 m=9        6.2 /  0.22  (+0.13 +- 0.03)  deploy  29.4  worst group  10.0
+  self-tuned | mass H=4 m=1        6.4 /  0.22  (+0.13 +- 0.03)  deploy  29.8  worst group  10.3
+  self-tuned | mass H=4 m=3        6.4 /  0.22  (+0.13 +- 0.03)  deploy  29.8  worst group  10.3
+  self-tuned | mass H=4 m=9        6.3 /  0.22  (+0.13 +- 0.03)  deploy  29.7  worst group  10.1
+  CAG-blend | local H=4            2.2 /  0.03  (-0.06 +- 0.01)  deploy   6.7  worst group   4.0
+  oracle single                    0.0 /  0.57  (+0.48 +- 0.02)  deploy  56.9  worst group   0.0
+
+acs_tta_full|seen|N=64 (n=20)  chosen: {'nested t=0 k=0': 1, 'nested t=-0.1 k=0.5': 2, 'nested t=-0.2 k=1': 2, 'nested t=0 k=0.25': 1, 'nested t=-0.2 k=0': 1, 'nested t=-0.2 k=0.5': 3, 'CAG-blend': 2, 'nested t=-0.1 k=0.75': 2, 'nested t=-0.2 k=0.25': 5, 'nested t=0 k=0.5': 1}
+  CAG-blend                        3.2 /  0.06  (+0.00 +- 0.00)  deploy  10.2  worst group   6.1
+  nested                           2.8 /  0.08  (+0.02 +- 0.02)  deploy  11.9  worst group   4.9
+  nested | local H=3               1.7 /  0.05  (-0.01 +- 0.01)  deploy   7.5  worst group   3.0
+  nested | local H=4               2.4 /  0.07  (+0.01 +- 0.02)  deploy  10.4  worst group   4.2
+  nested | local H=6               2.4 /  0.06  (+0.01 +- 0.02)  deploy  10.3  worst group   4.3
+  nested | local H=8               2.5 /  0.07  (+0.01 +- 0.02)  deploy  10.7  worst group   4.4
+  nested | mass H=2 m=1            2.5 /  0.08  (+0.02 +- 0.02)  deploy  11.6  worst group   4.5
+  nested | mass H=2 m=3            2.4 /  0.07  (+0.02 +- 0.02)  deploy  11.3  worst group   4.3
+  nested | mass H=2 m=9            1.5 /  0.04  (-0.01 +- 0.01)  deploy   6.7  worst group   2.8
+  nested | mass H=3 m=1            2.7 /  0.08  (+0.02 +- 0.02)  deploy  11.8  worst group   4.7
+  nested | mass H=3 m=3            2.6 /  0.08  (+0.02 +- 0.02)  deploy  11.6  worst group   4.6
+  nested | mass H=3 m=9            2.4 /  0.07  (+0.02 +- 0.02)  deploy  11.3  worst group   4.3
+  nested | mass H=4 m=1            2.7 /  0.08  (+0.02 +- 0.02)  deploy  11.8  worst group   4.8
+  nested | mass H=4 m=3            2.7 /  0.08  (+0.02 +- 0.02)  deploy  11.8  worst group   4.7
+  nested | mass H=4 m=9            2.5 /  0.08  (+0.02 +- 0.02)  deploy  11.6  worst group   4.5
+  self-tuned                       3.2 /  0.08  (+0.03 +- 0.02)  deploy  12.8  worst group   4.9
+  self-tuned | local H=3           1.7 /  0.05  (-0.00 +- 0.02)  deploy   7.9  worst group   3.2
+  self-tuned | local H=4           2.0 /  0.06  (+0.01 +- 0.02)  deploy   9.0  worst group   3.7
+  self-tuned | local H=6           2.6 /  0.08  (+0.02 +- 0.02)  deploy  11.3  worst group   4.3
+  self-tuned | local H=8           3.1 /  0.08  (+0.03 +- 0.02)  deploy  12.5  worst group   4.8
+  self-tuned | mass H=2 m=1        3.0 /  0.08  (+0.03 +- 0.02)  deploy  12.4  worst group   4.7
+  self-tuned | mass H=2 m=3        2.8 /  0.08  (+0.03 +- 0.02)  deploy  12.1  worst group   4.3
+  self-tuned | mass H=2 m=9        1.8 /  0.06  (+0.00 +- 0.02)  deploy   8.3  worst group   2.5
+  self-tuned | mass H=3 m=1        3.2 /  0.08  (+0.03 +- 0.02)  deploy  12.7  worst group   4.9
+  self-tuned | mass H=3 m=3        3.1 /  0.08  (+0.03 +- 0.02)  deploy  12.5  worst group   4.7
+  self-tuned | mass H=3 m=9        2.8 /  0.08  (+0.03 +- 0.02)  deploy  12.1  worst group   4.3
+  self-tuned | mass H=4 m=1        3.2 /  0.08  (+0.03 +- 0.02)  deploy  12.7  worst group   4.9
+  self-tuned | mass H=4 m=3        3.2 /  0.08  (+0.03 +- 0.02)  deploy  12.7  worst group   4.9
+  self-tuned | mass H=4 m=9        2.9 /  0.08  (+0.03 +- 0.02)  deploy  12.4  worst group   4.6
+  CAG-blend | local H=4            2.1 /  0.04  (-0.02 +- 0.01)  deploy   6.7  worst group   4.0
+  oracle single                    0.0 /  0.61  (+0.56 +- 0.01)  deploy  58.5  worst group   0.0
+
+acs_tta_full|shift|batch 128->16 (n=5)  chosen: {'nested t=-0.1 k=0.25': 1, 'nested t=0 k=0.25': 1, 'nested t=0 k=0': 1, 'nested t=-0.1 k=0.75': 1, 'nested t=-0.2 k=0': 1}
+  CAG-blend                        0.3 / -0.00  (+0.00 +- 0.00)  deploy   0.4  worst group   0.3
+  nested                           0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  nested | local H=3               0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  nested | local H=4               0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  nested | local H=6               0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  nested | local H=8               0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  nested | mass H=2 m=1            0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  nested | mass H=2 m=3            0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  nested | mass H=2 m=9            0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  nested | mass H=3 m=1            0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  nested | mass H=3 m=3            0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  nested | mass H=3 m=9            0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  nested | mass H=4 m=1            0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  nested | mass H=4 m=3            0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  nested | mass H=4 m=9            0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  self-tuned                       0.4 /  0.00  (+0.01 +- 0.01)  deploy   1.5  worst group   0.4
+  self-tuned | local H=3           0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  self-tuned | local H=4           0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  self-tuned | local H=6           0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  self-tuned | local H=8           0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=2 m=1        0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=2 m=3        0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=2 m=9        0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=3 m=1        0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=3 m=3        0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=3 m=9        0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=4 m=1        0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=4 m=3        0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=4 m=9        0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  CAG-blend | local H=4            0.0 /  0.00  (+0.00 +- 0.00)  deploy   0.0  worst group   0.0
+  oracle single                    0.0 /  0.44  (+0.44 +- 0.00)  deploy  43.3  worst group   0.0
+
+acs_tta_full|shift|batch 16->128 (n=5)  chosen: {'nested t=-0.1 k=0.25': 2, 'nested t=0 k=0.25': 3}
+  CAG-blend                       15.5 /  0.21  (+0.00 +- 0.00)  deploy  45.6  worst group  15.5
+  nested                          14.5 /  0.36  (+0.15 +- 0.03)  deploy  58.7  worst group  14.5
+  nested | local H=3               0.0 /  0.00  (-0.21 +- 0.02)  deploy   0.0  worst group   0.0
+  nested | local H=4               0.0 /  0.00  (-0.21 +- 0.02)  deploy   0.0  worst group   0.0
+  nested | local H=6               0.0 /  0.00  (-0.21 +- 0.02)  deploy   0.0  worst group   0.0
+  nested | local H=8               0.0 /  0.00  (-0.21 +- 0.02)  deploy   0.0  worst group   0.0
+  nested | mass H=2 m=1            0.0 /  0.00  (-0.21 +- 0.02)  deploy   0.0  worst group   0.0
+  nested | mass H=2 m=3            0.0 /  0.00  (-0.21 +- 0.02)  deploy   0.0  worst group   0.0
+  nested | mass H=2 m=9            0.0 /  0.00  (-0.21 +- 0.02)  deploy   0.0  worst group   0.0
+  nested | mass H=3 m=1            0.0 /  0.00  (-0.21 +- 0.02)  deploy   0.0  worst group   0.0
+  nested | mass H=3 m=3            0.0 /  0.00  (-0.21 +- 0.02)  deploy   0.0  worst group   0.0
+  nested | mass H=3 m=9            0.0 /  0.00  (-0.21 +- 0.02)  deploy   0.0  worst group   0.0
+  nested | mass H=4 m=1            0.0 /  0.00  (-0.21 +- 0.02)  deploy   0.0  worst group   0.0
+  nested | mass H=4 m=3            0.0 /  0.00  (-0.21 +- 0.02)  deploy   0.0  worst group   0.0
+  nested | mass H=4 m=9            0.0 /  0.00  (-0.21 +- 0.02)  deploy   0.0  worst group   0.0
+  self-tuned                      14.1 /  0.32  (+0.10 +- 0.09)  deploy  56.5  worst group  14.1
+  self-tuned | local H=3           0.0 /  0.00  (-0.21 +- 0.02)  deploy   0.0  worst group   0.0
+  self-tuned | local H=4           0.0 /  0.00  (-0.21 +- 0.02)  deploy   0.0  worst group   0.0
+  self-tuned | local H=6           0.0 /  0.00  (-0.21 +- 0.02)  deploy   0.0  worst group   0.0
+  self-tuned | local H=8           0.0 /  0.00  (-0.21 +- 0.02)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=2 m=1        0.0 /  0.00  (-0.21 +- 0.02)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=2 m=3        0.0 /  0.00  (-0.21 +- 0.02)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=2 m=9        0.0 /  0.00  (-0.21 +- 0.02)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=3 m=1        0.0 /  0.00  (-0.21 +- 0.02)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=3 m=3        0.0 /  0.00  (-0.21 +- 0.02)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=3 m=9        0.0 /  0.00  (-0.21 +- 0.02)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=4 m=1        0.0 /  0.00  (-0.21 +- 0.02)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=4 m=3        0.0 /  0.00  (-0.21 +- 0.02)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=4 m=9        0.0 /  0.00  (-0.21 +- 0.02)  deploy   0.0  worst group   0.0
+  CAG-blend | local H=4            0.0 /  0.00  (-0.21 +- 0.02)  deploy   0.0  worst group   0.0
+  oracle single                    0.0 /  0.77  (+0.56 +- 0.02)  deploy  72.7  worst group   0.0
+
+acs_tta_full|shift|income low->high states (n=5)  chosen: {'nested t=-0.1 k=0.25': 1, 'nested t=-0.1 k=0.5': 1, 'nested t=-0.1 k=0': 1, 'nested t=-0.2 k=0': 1, 'nested t=0 k=0.25': 1}
+  CAG-blend                        3.6 / -0.03  (+0.00 +- 0.00)  deploy   6.4  worst group   5.9
+  nested                          11.7 / -0.06  (-0.03 +- 0.06)  deploy  19.7  worst group  12.0
+  nested | local H=3               5.1 /  0.01  (+0.04 +- 0.04)  deploy  10.5  worst group   7.2
+  nested | local H=4              10.3 / -0.04  (-0.01 +- 0.05)  deploy  17.7  worst group  12.3
+  nested | local H=6              13.3 / -0.06  (-0.04 +- 0.07)  deploy  23.1  worst group  13.9
+  nested | local H=8              12.1 / -0.05  (-0.03 +- 0.07)  deploy  21.3  worst group  12.3
+  nested | mass H=2 m=1            9.5 / -0.04  (-0.01 +- 0.05)  deploy  16.4  worst group   9.6
+  nested | mass H=2 m=3            6.7 / -0.00  (+0.02 +- 0.02)  deploy  12.7  worst group   7.5
+  nested | mass H=2 m=9            2.7 /  0.01  (+0.04 +- 0.02)  deploy   6.3  worst group   3.5
+  nested | mass H=3 m=1           11.7 / -0.06  (-0.03 +- 0.06)  deploy  19.7  worst group  12.0
+  nested | mass H=3 m=3           10.8 / -0.05  (-0.02 +- 0.06)  deploy  18.4  worst group  11.5
+  nested | mass H=3 m=9            7.9 / -0.02  (+0.01 +- 0.03)  deploy  14.4  worst group   8.0
+  nested | mass H=4 m=1           11.7 / -0.06  (-0.03 +- 0.06)  deploy  19.7  worst group  12.0
+  nested | mass H=4 m=3           11.6 / -0.06  (-0.03 +- 0.06)  deploy  19.6  worst group  12.0
+  nested | mass H=4 m=9           10.8 / -0.05  (-0.02 +- 0.06)  deploy  18.4  worst group  11.5
+  self-tuned                      20.4 / -0.11  (-0.09 +- 0.08)  deploy  35.2  worst group  20.5
+  self-tuned | local H=3           6.9 / -0.01  (+0.02 +- 0.03)  deploy  14.7  worst group   8.5
+  self-tuned | local H=4          12.4 / -0.03  (+0.00 +- 0.06)  deploy  24.8  worst group  15.5
+  self-tuned | local H=6          18.1 / -0.08  (-0.06 +- 0.07)  deploy  33.6  worst group  19.5
+  self-tuned | local H=8          19.9 / -0.11  (-0.08 +- 0.08)  deploy  35.3  worst group  20.0
+  self-tuned | mass H=2 m=1       17.1 / -0.08  (-0.05 +- 0.07)  deploy  31.2  worst group  17.3
+  self-tuned | mass H=2 m=3       12.9 / -0.03  (+0.00 +- 0.04)  deploy  25.9  worst group  14.4
+  self-tuned | mass H=2 m=9        6.3 /  0.03  (+0.05 +- 0.02)  deploy  14.8  worst group   7.5
+  self-tuned | mass H=3 m=1       20.4 / -0.11  (-0.09 +- 0.08)  deploy  35.2  worst group  20.5
+  self-tuned | mass H=3 m=3       19.6 / -0.10  (-0.07 +- 0.08)  deploy  34.4  worst group  19.7
+  self-tuned | mass H=3 m=9       15.2 / -0.06  (-0.03 +- 0.05)  deploy  28.8  worst group  16.0
+  self-tuned | mass H=4 m=1       20.4 / -0.11  (-0.09 +- 0.08)  deploy  35.2  worst group  20.5
+  self-tuned | mass H=4 m=3       20.3 / -0.11  (-0.08 +- 0.08)  deploy  35.1  worst group  20.3
+  self-tuned | mass H=4 m=9       19.7 / -0.11  (-0.08 +- 0.08)  deploy  34.5  worst group  19.7
+  CAG-blend | local H=4            1.9 / -0.02  (+0.01 +- 0.01)  deploy   2.7  worst group   2.4
+  oracle single                    0.0 /  0.40  (+0.43 +- 0.02)  deploy  47.3  worst group   0.0
+
+acs_tta_full|shift|year 2014,2016->2018 (n=5)  chosen: {'nested t=-0.1 k=0.25': 2, 'nested t=-0.2 k=0.25': 2, 'nested t=-0.2 k=0.5': 1}
+  CAG-blend                       17.6 /  0.01  (+0.00 +- 0.00)  deploy  34.2  worst group  33.2
+  nested                          11.2 /  0.14  (+0.13 +- 0.05)  deploy  32.6  worst group  20.4
+  nested | local H=3               8.8 /  0.12  (+0.12 +- 0.05)  deploy  25.8  worst group  14.4
+  nested | local H=4              10.6 /  0.14  (+0.13 +- 0.05)  deploy  31.0  worst group  18.0
+  nested | local H=6              12.0 /  0.16  (+0.15 +- 0.04)  deploy  35.2  worst group  20.8
+  nested | local H=8              11.8 /  0.16  (+0.15 +- 0.04)  deploy  34.4  worst group  20.4
+  nested | mass H=2 m=1           11.2 /  0.14  (+0.13 +- 0.05)  deploy  32.6  worst group  20.4
+  nested | mass H=2 m=3           11.2 /  0.14  (+0.13 +- 0.05)  deploy  32.6  worst group  20.4
+  nested | mass H=2 m=9           10.0 /  0.13  (+0.12 +- 0.05)  deploy  29.8  worst group  18.4
+  nested | mass H=3 m=1           11.2 /  0.14  (+0.13 +- 0.05)  deploy  32.6  worst group  20.4
+  nested | mass H=3 m=3           11.2 /  0.14  (+0.13 +- 0.05)  deploy  32.6  worst group  20.4
+  nested | mass H=3 m=9           11.2 /  0.14  (+0.13 +- 0.05)  deploy  32.6  worst group  20.4
+  nested | mass H=4 m=1           11.2 /  0.14  (+0.13 +- 0.05)  deploy  32.6  worst group  20.4
+  nested | mass H=4 m=3           11.2 /  0.14  (+0.13 +- 0.05)  deploy  32.6  worst group  20.4
+  nested | mass H=4 m=9           11.2 /  0.14  (+0.13 +- 0.05)  deploy  32.6  worst group  20.4
+  self-tuned                      11.0 /  0.14  (+0.13 +- 0.08)  deploy  30.2  worst group  16.8
+  self-tuned | local H=3           8.2 /  0.11  (+0.10 +- 0.07)  deploy  22.4  worst group  11.2
+  self-tuned | local H=4           8.8 /  0.12  (+0.11 +- 0.08)  deploy  23.8  worst group  12.4
+  self-tuned | local H=6          10.4 /  0.13  (+0.12 +- 0.08)  deploy  28.2  worst group  15.6
+  self-tuned | local H=8          10.8 /  0.14  (+0.13 +- 0.08)  deploy  30.0  worst group  16.4
+  self-tuned | mass H=2 m=1       11.0 /  0.14  (+0.13 +- 0.08)  deploy  30.2  worst group  16.8
+  self-tuned | mass H=2 m=3       10.8 /  0.14  (+0.13 +- 0.08)  deploy  30.0  worst group  16.4
+  self-tuned | mass H=2 m=9        9.6 /  0.13  (+0.12 +- 0.07)  deploy  27.2  worst group  14.4
+  self-tuned | mass H=3 m=1       11.0 /  0.14  (+0.13 +- 0.08)  deploy  30.2  worst group  16.8
+  self-tuned | mass H=3 m=3       11.0 /  0.14  (+0.13 +- 0.08)  deploy  30.2  worst group  16.8
+  self-tuned | mass H=3 m=9       10.8 /  0.14  (+0.13 +- 0.08)  deploy  30.0  worst group  16.4
+  self-tuned | mass H=4 m=1       11.0 /  0.14  (+0.13 +- 0.08)  deploy  30.2  worst group  16.8
+  self-tuned | mass H=4 m=3       11.0 /  0.14  (+0.13 +- 0.08)  deploy  30.2  worst group  16.8
+  self-tuned | mass H=4 m=9       11.0 /  0.14  (+0.13 +- 0.08)  deploy  30.2  worst group  16.8
+  CAG-blend | local H=4            9.4 / -0.03  (-0.04 +- 0.02)  deploy  16.6  worst group  16.8
+  oracle single                    0.0 /  0.51  (+0.50 +- 0.03)  deploy  52.0  worst group   0.0

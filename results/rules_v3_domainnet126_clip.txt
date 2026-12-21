@@ -1,0 +1,21 @@
+
+domainnet126_clip|heldout (n=12)  corr(d, h): v2 deep 0.619, v3 pair 0.629
+  single v1              5.0 /  0.03  (+0.00 +- 0.00, p = nan)
+  single v2 deep         3.0 /  0.03  (+0.01 +- 0.00, p = 0.28)
+  nested v2 deep         8.0 /  0.25  (+0.23 +- 0.05, p = 0.0013)
+  single v3 pair         3.0 /  0.05  (+0.02 +- 0.01, p = 0.15)
+  nested v3 pair         9.9 /  0.39  (+0.36 +- 0.05, p = 3.3e-05)
+
+domainnet126_clip|seen|N=20 (n=20)  corr(d, h): v2 deep 0.563, v3 pair 0.569
+  single v1              3.3 /  0.01  (+0.00 +- 0.00, p = nan)
+  single v2 deep         4.4 /  0.02  (+0.01 +- 0.01, p = 0.12)
+  nested v2 deep         4.6 /  0.03  (+0.03 +- 0.01, p = 0.11)
+  single v3 pair         4.0 /  0.02  (+0.01 +- 0.00, p = 0.13)
+  nested v3 pair         5.2 /  0.06  (+0.05 +- 0.03, p = 0.14)
+
+domainnet126_clip|seen|N=64 (n=20)  corr(d, h): v2 deep 0.622, v3 pair 0.646
+  single v1              4.8 /  0.01  (+0.00 +- 0.00, p = nan)
+  single v2 deep         6.3 /  0.07  (+0.06 +- 0.02, p = 0.0045)
+  nested v2 deep         6.2 /  0.24  (+0.22 +- 0.05, p = 0.00016)
+  single v3 pair         5.3 /  0.07  (+0.05 +- 0.01, p = 0.0014)
+  nested v3 pair         7.7 /  0.30  (+0.29 +- 0.05, p = 4.6e-05)

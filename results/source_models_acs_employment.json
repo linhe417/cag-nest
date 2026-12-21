@@ -1,0 +1,14 @@
+{
+ "task": "employment",
+ "source": "California 2014",
+ "n_train": 234380,
+ "n_val": 58595,
+ "val_acc": 0.7674033641815186,
+ "majority_rate_val": 0.548220837955457,
+ "sanity_ok": true,
+ "d": 110,
+ "prior": [
+  132740,
+  160235
+ ]
+}

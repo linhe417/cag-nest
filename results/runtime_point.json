@@ -1,0 +1,6 @@
+{
+ "offline: fit v2 deep point model, 100 domains (ms)": 50447.96950000091,
+ "score one domain: features, probabilities, bounds (ms)": 122.9968600004213,
+ "nested decision given the bounds (ms)": 0.08608199997979682,
+ "flip points in the domain": 1837
+}

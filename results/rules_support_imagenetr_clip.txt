@@ -1,0 +1,80 @@
+
+imagenetr_clip|heldout (n=30) flagged {0.05: 0.09791666666666667, 0.1: 0.16458333333333333, 0.2: 0.3104166666666667}
+  CAG-blend 7.7/0.02
+  nested 8.3/0.29
+  nested v3 21.0/0.67
+  CAG-blend | abstain 0.05 7.1/0.02
+  nested | abstain 0.05 6.5/0.33
+  nested v3 | abstain 0.05 16.9/0.99
+  nested | fallback 0.05 7.1/0.33
+  nested v3 | fallback 0.05 17.5/0.98
+  CAG-blend | abstain 0.1 6.7/0.02
+  nested | abstain 0.1 5.6/0.30
+  nested v3 | abstain 0.1 15.8/0.90
+  nested | fallback 0.1 6.7/0.30
+  nested v3 | fallback 0.1 16.9/0.90
+  CAG-blend | abstain 0.2 5.6/0.02
+  nested | abstain 0.2 4.4/0.26
+  nested v3 | abstain 0.2 11.2/0.78
+  nested | fallback 0.2 6.5/0.26
+  nested v3 | fallback 0.2 13.3/0.78
+
+imagenetr_clip|seen|N=160 (n=20) flagged {0.05: 0.0375, 0.1: 0.09, 0.2: 0.165625}
+  CAG-blend 6.0/0.04
+  nested 6.1/0.33
+  nested v3 6.0/1.09
+  CAG-blend | abstain 0.05 5.8/0.04
+  nested | abstain 0.05 5.9/0.31
+  nested v3 | abstain 0.05 5.8/1.03
+  nested | fallback 0.05 6.1/0.31
+  nested v3 | fallback 0.05 5.9/1.03
+  CAG-blend | abstain 0.1 5.7/0.04
+  nested | abstain 0.1 5.9/0.27
+  nested v3 | abstain 0.1 5.5/0.95
+  nested | fallback 0.1 6.2/0.28
+  nested v3 | fallback 0.1 5.8/0.95
+  CAG-blend | abstain 0.2 5.4/0.03
+  nested | abstain 0.2 5.2/0.25
+  nested v3 | abstain 0.2 5.1/0.87
+  nested | fallback 0.2 5.8/0.26
+  nested v3 | fallback 0.2 5.7/0.88
+
+imagenetr_clip|seen|N=20 (n=20) flagged {0.05: 0.0, 0.1: 0.08954545454545455, 0.2: 0.17522727272727273}
+  CAG-blend 7.9/0.04
+  nested 5.0/0.06
+  nested v3 5.0/0.05
+  CAG-blend | abstain 0.05 7.9/0.04
+  nested | abstain 0.05 5.0/0.06
+  nested v3 | abstain 0.05 5.0/0.05
+  nested | fallback 0.05 5.0/0.06
+  nested v3 | fallback 0.05 5.0/0.05
+  CAG-blend | abstain 0.1 7.0/0.04
+  nested | abstain 0.1 4.4/0.06
+  nested v3 | abstain 0.1 4.3/0.06
+  nested | fallback 0.1 5.2/0.07
+  nested v3 | fallback 0.1 5.2/0.06
+  CAG-blend | abstain 0.2 6.2/0.03
+  nested | abstain 0.2 4.1/0.06
+  nested v3 | abstain 0.2 3.8/0.06
+  nested | fallback 0.2 5.8/0.07
+  nested v3 | fallback 0.2 5.5/0.07
+
+imagenetr_clip|seen|N=64 (n=20) flagged {0.05: 0.027840909090909093, 0.1: 0.10198863636363638, 0.2: 0.18579545454545457}
+  CAG-blend 6.5/0.02
+  nested 5.9/0.13
+  nested v3 4.3/0.14
+  CAG-blend | abstain 0.05 6.5/0.02
+  nested | abstain 0.05 5.7/0.13
+  nested v3 | abstain 0.05 4.3/0.13
+  nested | fallback 0.05 5.7/0.13
+  nested v3 | fallback 0.05 4.3/0.14
+  CAG-blend | abstain 0.1 6.1/0.02
+  nested | abstain 0.1 5.5/0.11
+  nested v3 | abstain 0.1 4.2/0.12
+  nested | fallback 0.1 5.8/0.12
+  nested v3 | fallback 0.1 4.6/0.12
+  CAG-blend | abstain 0.2 5.7/0.02
+  nested | abstain 0.2 5.2/0.09
+  nested v3 | abstain 0.2 4.0/0.09
+  nested | fallback 0.2 6.0/0.10
+  nested v3 | fallback 0.2 4.8/0.09

@@ -1,0 +1,200 @@
+{
+ "imagenetv2_10|heldout": {
+  "_n": 6,
+  "CAG-blend | marginal": {
+   "harm": 0.057291666666666664,
+   "gain": 0.004166666666666667,
+   "worst_group": "skewed|b<64",
+   "worst_group_harm": 0.08333333333333333,
+   "groups_over_alpha": 0
+  },
+  "nested + gate | marginal": {
+   "harm": 0.041666666666666664,
+   "gain": 0.008333333333333335,
+   "worst_group": "skewed|b>=64",
+   "worst_group_harm": 0.10416666666666667,
+   "groups_over_alpha": 1
+  },
+  "nested + gate (v3) | marginal": {
+   "harm": 0.020833333333333332,
+   "gain": 0.05833333333333334,
+   "worst_group": "uniform|b<64",
+   "worst_group_harm": 0.041666666666666664,
+   "groups_over_alpha": 0
+  },
+  "CAG-blend | batch": {
+   "harm": 0.046875,
+   "gain": 0.008333333333333333,
+   "worst_group": "skewed|b<64",
+   "worst_group_harm": 0.08333333333333333,
+   "groups_over_alpha": 0
+  },
+  "nested + gate | batch": {
+   "harm": 0.015625,
+   "gain": 0.022916666666666672,
+   "worst_group": "uniform|b>=64",
+   "worst_group_harm": 0.041666666666666664,
+   "groups_over_alpha": 0
+  },
+  "nested + gate (v3) | batch": {
+   "harm": 0.020833333333333332,
+   "gain": 0.02916666666666667,
+   "worst_group": "uniform|b<64",
+   "worst_group_harm": 0.041666666666666664,
+   "groups_over_alpha": 0
+  },
+  "CAG-blend | batch x prior": {
+   "harm": 0.015625,
+   "gain": 0.0125,
+   "worst_group": "skewed|b<64",
+   "worst_group_harm": 0.041666666666666664,
+   "groups_over_alpha": 0
+  },
+  "nested + gate | batch x prior": {
+   "harm": 0.020833333333333332,
+   "gain": 0.018750000000000003,
+   "worst_group": "uniform|b>=64",
+   "worst_group_harm": 0.041666666666666664,
+   "groups_over_alpha": 0
+  },
+  "nested + gate (v3) | batch x prior": {
+   "harm": 0.020833333333333332,
+   "gain": 0.0125,
+   "worst_group": "skewed|b<64",
+   "worst_group_harm": 0.041666666666666664,
+   "groups_over_alpha": 0
+  }
+ },
+ "imagenetv2_10|seen|N=20": {
+  "_n": 20,
+  "CAG-blend | marginal": {
+   "harm": 0.03486842105263158,
+   "gain": 0.014736842105263161,
+   "worst_group": "skewed|b<64",
+   "worst_group_harm": 0.047619047619047616,
+   "groups_over_alpha": 0
+  },
+  "nested + gate | marginal": {
+   "harm": 0.05789473684210528,
+   "gain": 0.028421052631578948,
+   "worst_group": "skewed|b>=64",
+   "worst_group_harm": 0.07512953367875648,
+   "groups_over_alpha": 0
+  },
+  "nested + gate (v3) | marginal": {
+   "harm": 0.051315789473684204,
+   "gain": 0.024473684210526314,
+   "worst_group": "skewed|b>=64",
+   "worst_group_harm": 0.07512953367875648,
+   "groups_over_alpha": 0
+  },
+  "CAG-blend | batch": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "worst_group": "uniform|b<64",
+   "worst_group_harm": 0.0,
+   "groups_over_alpha": 0
+  },
+  "nested + gate | batch": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "worst_group": "uniform|b<64",
+   "worst_group_harm": 0.0,
+   "groups_over_alpha": 0
+  },
+  "nested + gate (v3) | batch": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "worst_group": "uniform|b<64",
+   "worst_group_harm": 0.0,
+   "groups_over_alpha": 0
+  },
+  "CAG-blend | batch x prior": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "worst_group": "uniform|b<64",
+   "worst_group_harm": 0.0,
+   "groups_over_alpha": 0
+  },
+  "nested + gate | batch x prior": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "worst_group": "uniform|b<64",
+   "worst_group_harm": 0.0,
+   "groups_over_alpha": 0
+  },
+  "nested + gate (v3) | batch x prior": {
+   "harm": 0.0,
+   "gain": 0.0,
+   "worst_group": "uniform|b<64",
+   "worst_group_harm": 0.0,
+   "groups_over_alpha": 0
+  }
+ },
+ "imagenetv2_10|seen|N=64": {
+  "_n": 20,
+  "CAG-blend | marginal": {
+   "harm": 0.04375,
+   "gain": 0.052500000000000005,
+   "worst_group": "skewed|b<64",
+   "worst_group_harm": 0.07453416149068323,
+   "groups_over_alpha": 0
+  },
+  "nested + gate | marginal": {
+   "harm": 0.0421875,
+   "gain": 0.073125,
+   "worst_group": "skewed|b>=64",
+   "worst_group_harm": 0.05161290322580645,
+   "groups_over_alpha": 0
+  },
+  "nested + gate (v3) | marginal": {
+   "harm": 0.034375,
+   "gain": 0.11312499999999999,
+   "worst_group": "skewed|b<64",
+   "worst_group_harm": 0.055900621118012424,
+   "groups_over_alpha": 0
+  },
+  "CAG-blend | batch": {
+   "harm": 0.03125,
+   "gain": 0.03875000000000001,
+   "worst_group": "skewed|b<64",
+   "worst_group_harm": 0.055900621118012424,
+   "groups_over_alpha": 0
+  },
+  "nested + gate | batch": {
+   "harm": 0.01875,
+   "gain": 0.036875000000000005,
+   "worst_group": "skewed|b<64",
+   "worst_group_harm": 0.043478260869565216,
+   "groups_over_alpha": 0
+  },
+  "nested + gate (v3) | batch": {
+   "harm": 0.021875,
+   "gain": 0.09937500000000003,
+   "worst_group": "skewed|b>=64",
+   "worst_group_harm": 0.03870967741935484,
+   "groups_over_alpha": 0
+  },
+  "CAG-blend | batch x prior": {
+   "harm": 0.015625,
+   "gain": 0.01125,
+   "worst_group": "skewed|b<64",
+   "worst_group_harm": 0.031055900621118012,
+   "groups_over_alpha": 0
+  },
+  "nested + gate | batch x prior": {
+   "harm": 0.0109375,
+   "gain": 0.01875,
+   "worst_group": "uniform|b<64",
+   "worst_group_harm": 0.026845637583892617,
+   "groups_over_alpha": 0
+  },
+  "nested + gate (v3) | batch x prior": {
+   "harm": 0.0140625,
+   "gain": 0.024374999999999997,
+   "worst_group": "skewed|b<64",
+   "worst_group_harm": 0.031055900621118012,
+   "groups_over_alpha": 0
+  }
+ }
+}

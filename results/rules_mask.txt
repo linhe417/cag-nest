@@ -1,0 +1,156 @@
+
+cifar_modern|heldout (n=12)
+  single v1                        7.1 /  8.26  (+0.00 +- 0.00)  deploy 0.48
+  loose t=-0.1 k=0.5              10.8 / 10.42  (+2.16 +- 0.58)  deploy 0.80
+  loose fixed                      5.0 / 11.72  (+3.46 +- 0.41)  deploy 1.00
+  loose point-choice               6.7 / 11.72  (+3.46 +- 0.45)  deploy 1.00
+  loose + strict 0.3 k=0.5        10.8 / 10.42  (+2.16 +- 0.58)  deploy 0.80
+  loose + strict 0.3 k=0           7.1 / 11.14  (+2.88 +- 0.41)  deploy 1.00
+  loose + strict 0.3 fixed         5.0 / 11.72  (+3.46 +- 0.41)  deploy 1.00
+  loose + agree-all               10.8 / 10.42  (+2.16 +- 0.58)  deploy 0.80
+  loose + d&agree                 10.8 / 10.42  (+2.16 +- 0.58)  deploy 0.80
+  ensemble loose                  11.2 / 10.42  (+2.16 +- 0.43)  deploy 0.80
+  ensemble loose + strict         11.2 / 10.42  (+2.16 +- 0.43)  deploy 0.80
+
+cifar_modern|seen|N=160 (n=6)
+  single v1                        3.6 /  5.95  (+0.00 +- 0.00)  deploy 0.38
+  loose t=-0.1 k=0.5               6.5 /  8.32  (+2.37 +- 0.26)  deploy 0.73
+  loose fixed                      6.3 /  9.21  (+3.26 +- 0.22)  deploy 1.00
+  loose point-choice               7.0 /  9.15  (+3.20 +- 0.23)  deploy 0.97
+  loose + strict 0.3 k=0.5         6.5 /  8.32  (+2.37 +- 0.26)  deploy 0.73
+  loose + strict 0.3 k=0           7.5 /  8.53  (+2.58 +- 0.26)  deploy 1.00
+  loose + strict 0.3 fixed         6.4 /  9.20  (+3.25 +- 0.22)  deploy 1.00
+  loose + agree-all                6.5 /  8.32  (+2.37 +- 0.26)  deploy 0.73
+  loose + d&agree                  6.5 /  8.32  (+2.37 +- 0.26)  deploy 0.73
+  ensemble loose                   7.0 /  8.13  (+2.17 +- 0.23)  deploy 0.73
+  ensemble loose + strict          7.0 /  8.13  (+2.17 +- 0.23)  deploy 0.73
+
+cifar_modern|seen|N=64 (n=6)
+  single v1                        4.7 /  5.42  (+0.00 +- 0.00)  deploy 0.36
+  loose t=-0.1 k=0.5               5.9 /  8.36  (+2.94 +- 0.39)  deploy 0.74
+  loose fixed                      8.6 /  8.71  (+3.29 +- 0.43)  deploy 0.93
+  loose point-choice               9.3 /  8.58  (+3.16 +- 0.49)  deploy 0.91
+  loose + strict 0.3 k=0.5         5.9 /  8.36  (+2.94 +- 0.39)  deploy 0.74
+  loose + strict 0.3 k=0           6.3 /  6.87  (+1.45 +- 0.80)  deploy 0.88
+  loose + strict 0.3 fixed         8.6 /  8.71  (+3.29 +- 0.43)  deploy 0.93
+  loose + agree-all                5.9 /  8.36  (+2.94 +- 0.39)  deploy 0.74
+  loose + d&agree                  5.9 /  8.36  (+2.94 +- 0.39)  deploy 0.74
+  ensemble loose                   4.8 /  8.09  (+2.67 +- 0.35)  deploy 0.71
+  ensemble loose + strict          4.8 /  8.09  (+2.67 +- 0.35)  deploy 0.71
+
+cifar|heldout (n=30)
+  single v1                        7.5 /  6.12  (+0.00 +- 0.00)  deploy 0.47
+  loose t=-0.1 k=0.5               5.5 /  8.50  (+2.38 +- 0.25)  deploy 0.74
+  loose fixed                      6.5 /  9.36  (+3.24 +- 0.24)  deploy 1.00
+  loose point-choice               5.7 /  9.36  (+3.25 +- 0.23)  deploy 1.00
+  loose + strict 0.3 k=0.5         5.5 /  8.50  (+2.38 +- 0.25)  deploy 0.74
+  loose + strict 0.3 k=0           5.0 /  8.98  (+2.86 +- 0.21)  deploy 1.00
+  loose + strict 0.3 fixed         6.8 /  9.36  (+3.24 +- 0.24)  deploy 1.00
+  loose + agree-all                5.7 /  8.50  (+2.38 +- 0.25)  deploy 0.74
+  loose + d&agree                  5.5 /  8.50  (+2.38 +- 0.25)  deploy 0.74
+  ensemble loose                   5.0 /  8.53  (+2.41 +- 0.22)  deploy 0.71
+  ensemble loose + strict          5.0 /  8.53  (+2.41 +- 0.22)  deploy 0.71
+
+cifar|seen|N=160 (n=6)
+  single v1                        9.0 /  5.98  (+0.00 +- 0.00)  deploy 0.49
+  loose t=-0.1 k=0.5               3.1 /  8.94  (+2.96 +- 0.13)  deploy 0.72
+  loose fixed                      5.7 /  9.41  (+3.43 +- 0.09)  deploy 0.98
+  loose point-choice               6.7 /  9.31  (+3.33 +- 0.13)  deploy 0.95
+  loose + strict 0.3 k=0.5         3.1 /  8.94  (+2.96 +- 0.13)  deploy 0.72
+  loose + strict 0.3 k=0           4.9 /  8.71  (+2.73 +- 0.35)  deploy 0.99
+  loose + strict 0.3 fixed         6.0 /  9.40  (+3.42 +- 0.09)  deploy 0.98
+  loose + agree-all                3.1 /  8.94  (+2.96 +- 0.13)  deploy 0.72
+  loose + d&agree                  3.1 /  8.94  (+2.96 +- 0.13)  deploy 0.72
+  ensemble loose                   3.7 /  8.68  (+2.70 +- 0.12)  deploy 0.72
+  ensemble loose + strict          3.7 /  8.68  (+2.70 +- 0.12)  deploy 0.72
+
+cifar|seen|N=64 (n=6)
+  single v1                        2.4 /  5.63  (+0.00 +- 0.00)  deploy 0.36
+  loose t=-0.1 k=0.5               5.9 /  8.41  (+2.78 +- 0.16)  deploy 0.78
+  loose fixed                      7.5 /  8.63  (+3.00 +- 0.17)  deploy 0.88
+  loose point-choice               8.3 /  8.66  (+3.02 +- 0.18)  deploy 0.92
+  loose + strict 0.3 k=0.5         5.9 /  8.41  (+2.78 +- 0.16)  deploy 0.78
+  loose + strict 0.3 k=0           4.8 /  7.24  (+1.60 +- 0.64)  deploy 0.89
+  loose + strict 0.3 fixed         7.5 /  8.63  (+3.00 +- 0.17)  deploy 0.88
+  loose + agree-all                5.9 /  8.41  (+2.78 +- 0.16)  deploy 0.78
+  loose + d&agree                  5.9 /  8.41  (+2.78 +- 0.16)  deploy 0.78
+  ensemble loose                   4.7 /  8.01  (+2.37 +- 0.18)  deploy 0.73
+  ensemble loose + strict          4.7 /  8.01  (+2.37 +- 0.18)  deploy 0.73
+
+digits_replace|heldout (n=32)
+  single v1                        7.6 /  5.28  (+0.00 +- 0.00)  deploy 0.50
+  loose t=-0.1 k=0.5               8.8 /  5.93  (+0.65 +- 0.18)  deploy 0.63
+  loose fixed                      9.0 /  6.12  (+0.84 +- 0.16)  deploy 0.66
+  loose point-choice               9.1 /  6.10  (+0.82 +- 0.16)  deploy 0.65
+  loose + strict 0.3 k=0.5        10.8 /  5.64  (+0.37 +- 0.18)  deploy 0.67
+  loose + strict 0.3 k=0           7.4 /  3.89  (-1.39 +- 0.36)  deploy 0.49
+  loose + strict 0.3 fixed        10.1 /  6.13  (+0.85 +- 0.15)  deploy 0.68
+  loose + agree-all                9.0 /  5.90  (+0.62 +- 0.18)  deploy 0.63
+  loose + d&agree                 10.6 /  5.96  (+0.68 +- 0.18)  deploy 0.68
+  ensemble loose                   9.2 /  5.86  (+0.58 +- 0.17)  deploy 0.62
+  ensemble loose + strict          9.1 /  5.59  (+0.31 +- 0.17)  deploy 0.64
+
+digits_replace|seen|N=160 (n=6)
+  single v1                        5.1 /  5.97  (+0.00 +- 0.00)  deploy 0.49
+  loose t=-0.1 k=0.5               7.4 /  6.69  (+0.72 +- 0.13)  deploy 0.66
+  loose fixed                      7.9 /  6.78  (+0.81 +- 0.14)  deploy 0.68
+  loose point-choice               6.5 /  6.73  (+0.76 +- 0.08)  deploy 0.62
+  loose + strict 0.3 k=0.5         6.2 /  5.97  (+0.00 +- 0.30)  deploy 0.61
+  loose + strict 0.3 k=0           6.0 /  3.97  (-2.00 +- 0.44)  deploy 0.41
+  loose + strict 0.3 fixed         7.7 /  6.78  (+0.81 +- 0.14)  deploy 0.68
+  loose + agree-all                7.3 /  6.69  (+0.72 +- 0.14)  deploy 0.67
+  loose + d&agree                  7.6 /  6.62  (+0.65 +- 0.15)  deploy 0.68
+  ensemble loose                   7.0 /  6.63  (+0.66 +- 0.13)  deploy 0.65
+  ensemble loose + strict          6.1 /  6.26  (+0.29 +- 0.11)  deploy 0.63
+
+digits_replace|seen|N=64 (n=6)
+  single v1                        6.0 /  5.03  (+0.00 +- 0.00)  deploy 0.44
+  loose t=-0.1 k=0.5               7.5 /  5.72  (+0.69 +- 0.35)  deploy 0.58
+  loose fixed                      8.5 /  5.91  (+0.88 +- 0.42)  deploy 0.62
+  loose point-choice               8.3 /  5.77  (+0.74 +- 0.38)  deploy 0.60
+  loose + strict 0.3 k=0.5         6.4 /  5.09  (+0.06 +- 0.47)  deploy 0.56
+  loose + strict 0.3 k=0           7.4 /  3.15  (-1.87 +- 0.73)  deploy 0.40
+  loose + strict 0.3 fixed         8.5 /  5.91  (+0.88 +- 0.42)  deploy 0.62
+  loose + agree-all                6.4 /  5.65  (+0.62 +- 0.35)  deploy 0.55
+  loose + d&agree                  7.8 /  5.70  (+0.67 +- 0.36)  deploy 0.59
+  ensemble loose                   6.2 /  5.37  (+0.34 +- 0.24)  deploy 0.50
+  ensemble loose + strict          6.9 /  5.19  (+0.16 +- 0.41)  deploy 0.56
+
+digits_tta|heldout (n=32)
+  single v1                        7.7 /  6.26  (+0.00 +- 0.00)  deploy 0.64
+  loose t=-0.1 k=0.5               7.2 /  6.34  (+0.08 +- 0.08)  deploy 0.67
+  loose fixed                      9.1 /  6.46  (+0.19 +- 0.09)  deploy 0.72
+  loose point-choice               7.9 /  6.43  (+0.17 +- 0.09)  deploy 0.69
+  loose + strict 0.3 k=0.5         8.5 /  5.91  (-0.35 +- 0.13)  deploy 0.68
+  loose + strict 0.3 k=0          10.0 /  5.17  (-1.09 +- 0.24)  deploy 0.61
+  loose + strict 0.3 fixed         9.2 /  6.46  (+0.19 +- 0.09)  deploy 0.72
+  loose + agree-all                7.8 /  6.28  (+0.02 +- 0.10)  deploy 0.67
+  loose + d&agree                  7.0 /  6.27  (+0.01 +- 0.09)  deploy 0.66
+  ensemble loose                   8.0 /  6.33  (+0.07 +- 0.13)  deploy 0.69
+  ensemble loose + strict          9.0 /  5.90  (-0.36 +- 0.13)  deploy 0.70
+
+digits_tta|seen|N=160 (n=6)
+  single v1                        4.9 /  6.60  (+0.00 +- 0.00)  deploy 0.53
+  loose t=-0.1 k=0.5               5.4 /  6.64  (+0.04 +- 0.14)  deploy 0.57
+  loose fixed                      5.1 /  6.67  (+0.07 +- 0.09)  deploy 0.56
+  loose point-choice               5.2 /  6.70  (+0.09 +- 0.14)  deploy 0.57
+  loose + strict 0.3 k=0.5         4.9 /  5.98  (-0.62 +- 0.19)  deploy 0.56
+  loose + strict 0.3 k=0           4.9 /  5.05  (-1.55 +- 0.16)  deploy 0.36
+  loose + strict 0.3 fixed         5.1 /  6.67  (+0.07 +- 0.09)  deploy 0.56
+  loose + agree-all                5.7 /  6.61  (+0.01 +- 0.15)  deploy 0.59
+  loose + d&agree                  5.6 /  6.63  (+0.03 +- 0.16)  deploy 0.58
+  ensemble loose                   5.8 /  6.68  (+0.08 +- 0.19)  deploy 0.59
+  ensemble loose + strict          5.9 /  6.29  (-0.31 +- 0.14)  deploy 0.61
+
+digits_tta|seen|N=64 (n=6)
+  single v1                        9.3 /  6.24  (+0.00 +- 0.00)  deploy 0.65
+  loose t=-0.1 k=0.5               9.6 /  6.29  (+0.05 +- 0.18)  deploy 0.64
+  loose fixed                      8.5 /  6.43  (+0.19 +- 0.13)  deploy 0.64
+  loose point-choice               8.0 /  6.32  (+0.08 +- 0.17)  deploy 0.61
+  loose + strict 0.3 k=0.5         5.2 /  5.30  (-0.94 +- 0.35)  deploy 0.42
+  loose + strict 0.3 k=0           3.8 /  4.31  (-1.93 +- 0.31)  deploy 0.30
+  loose + strict 0.3 fixed         8.5 /  6.41  (+0.17 +- 0.14)  deploy 0.64
+  loose + agree-all                7.0 /  5.91  (-0.33 +- 0.20)  deploy 0.56
+  loose + d&agree                  4.6 /  5.36  (-0.88 +- 0.63)  deploy 0.43
+  ensemble loose                   5.9 /  6.05  (-0.20 +- 0.19)  deploy 0.53
+  ensemble loose + strict          6.1 /  5.67  (-0.57 +- 0.17)  deploy 0.51

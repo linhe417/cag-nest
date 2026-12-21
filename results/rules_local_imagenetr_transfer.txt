@@ -1,0 +1,33 @@
+
+imagenetr_transfer|heldout (n=5)  chosen: {'nested t=0 k=0': 4, 'nested t=0 k=0.25': 1}
+  CAG-blend                       37.1 /  1.38  (+0.00 +- 0.00)  deploy 100.0  worst group  58.3
+  nested                          30.8 /  1.95  (+0.57 +- 0.05)  deploy 100.0  worst group  53.0
+  nested | local H=3               0.0 /  0.00  (-1.38 +- 0.02)  deploy   0.0  worst group   0.0
+  nested | local H=4               0.0 /  0.00  (-1.38 +- 0.02)  deploy   0.0  worst group   0.0
+  nested | local H=6               0.0 /  0.00  (-1.38 +- 0.02)  deploy   0.0  worst group   0.0
+  nested | local H=8               0.0 /  0.00  (-1.38 +- 0.02)  deploy   0.0  worst group   0.0
+  nested | mass H=2 m=1            0.0 /  0.00  (-1.38 +- 0.02)  deploy   0.0  worst group   0.0
+  nested | mass H=2 m=3            0.0 /  0.00  (-1.38 +- 0.02)  deploy   0.0  worst group   0.0
+  nested | mass H=2 m=9            0.0 /  0.00  (-1.38 +- 0.02)  deploy   0.0  worst group   0.0
+  nested | mass H=3 m=1            0.0 /  0.00  (-1.38 +- 0.02)  deploy   0.0  worst group   0.0
+  nested | mass H=3 m=3            0.0 /  0.00  (-1.38 +- 0.02)  deploy   0.0  worst group   0.0
+  nested | mass H=3 m=9            0.0 /  0.00  (-1.38 +- 0.02)  deploy   0.0  worst group   0.0
+  nested | mass H=4 m=1            0.0 /  0.00  (-1.38 +- 0.02)  deploy   0.0  worst group   0.0
+  nested | mass H=4 m=3            0.0 /  0.00  (-1.38 +- 0.02)  deploy   0.0  worst group   0.0
+  nested | mass H=4 m=9            0.0 /  0.00  (-1.38 +- 0.02)  deploy   0.0  worst group   0.0
+  self-tuned                      29.5 /  2.07  (+0.69 +- 0.05)  deploy 100.0  worst group  52.7
+  self-tuned | local H=3           0.0 /  0.00  (-1.38 +- 0.02)  deploy   0.0  worst group   0.0
+  self-tuned | local H=4           0.0 /  0.00  (-1.38 +- 0.02)  deploy   0.0  worst group   0.0
+  self-tuned | local H=6           0.0 /  0.00  (-1.38 +- 0.02)  deploy   0.0  worst group   0.0
+  self-tuned | local H=8           0.0 /  0.00  (-1.38 +- 0.02)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=2 m=1        0.0 /  0.00  (-1.38 +- 0.02)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=2 m=3        0.0 /  0.00  (-1.38 +- 0.02)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=2 m=9        0.0 /  0.00  (-1.38 +- 0.02)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=3 m=1        0.0 /  0.00  (-1.38 +- 0.02)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=3 m=3        0.0 /  0.00  (-1.38 +- 0.02)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=3 m=9        0.0 /  0.00  (-1.38 +- 0.02)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=4 m=1        0.0 /  0.00  (-1.38 +- 0.02)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=4 m=3        0.0 /  0.00  (-1.38 +- 0.02)  deploy   0.0  worst group   0.0
+  self-tuned | mass H=4 m=9        0.0 /  0.00  (-1.38 +- 0.02)  deploy   0.0  worst group   0.0
+  CAG-blend | local H=4            0.0 /  0.00  (-1.38 +- 0.02)  deploy   0.0  worst group   0.0
+  oracle single                    0.0 /  3.96  (+2.58 +- 0.02)  deploy  86.7  worst group   0.0

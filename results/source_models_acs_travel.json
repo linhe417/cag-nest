@@ -1,0 +1,14 @@
+{
+ "task": "travel",
+ "source": "California 2014",
+ "n_train": 128212,
+ "n_val": 32053,
+ "val_acc": 0.6143262982368469,
+ "majority_rate_val": 0.5434748697469816,
+ "sanity_ok": true,
+ "d": 126,
+ "prior": [
+  86738,
+  73527
+ ]
+}

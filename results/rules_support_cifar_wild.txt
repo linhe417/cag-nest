@@ -1,0 +1,26 @@
+
+cifar_wild|seen|N=160 (n=6) flagged {0.05: 0.03809523809523809, 0.1: 0.11666666666666665, 0.2: 0.23095238095238094}
+  CAG-blend 7.7/1.12
+  nested 7.4/3.25
+  CAG-blend | abstain 0.05 7.4/1.03
+  nested | abstain 0.05 7.0/3.12
+  nested | fallback 0.05 7.4/3.21
+  CAG-blend | abstain 0.1 6.4/0.94
+  nested | abstain 0.1 6.1/2.80
+  nested | fallback 0.1 7.4/2.99
+  CAG-blend | abstain 0.2 5.6/0.87
+  nested | abstain 0.2 4.8/2.46
+  nested | fallback 0.2 6.9/2.72
+
+cifar_wild|seen|N=64 (n=6) flagged {0.05: 0.03742937853107345, 0.1: 0.11016949152542373, 0.2: 0.18573446327683615}
+  CAG-blend 5.3/1.17
+  nested 6.8/2.74
+  CAG-blend | abstain 0.05 5.0/1.13
+  nested | abstain 0.05 6.3/2.65
+  nested | fallback 0.05 6.6/2.69
+  CAG-blend | abstain 0.1 4.4/1.07
+  nested | abstain 0.1 5.2/2.50
+  nested | fallback 0.1 6.1/2.61
+  CAG-blend | abstain 0.2 4.0/0.99
+  nested | abstain 0.2 4.2/2.28
+  nested | fallback 0.2 5.6/2.47

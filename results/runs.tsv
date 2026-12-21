@@ -1,0 +1,6 @@
+cifar_wild_lr	cifar10c_wild_lr_worlds.pkl	wild	tent@0.0001,tent@0.001,tent@0.01,eata@0.001,eata@0.005,eata@0.025,sar@0.001,sar@0.005,sar@0.025	2026-12-12T05:38:00
+cifar_lr	cifar10c_modern_lr_worlds.pkl	noshift	tent@0.0001,tent@0.001,tent@0.01,eata@0.001,eata@0.005,eata@0.025,sar@0.001,sar@0.005,sar@0.025	2026-12-12T06:15:00
+acs_rep	acs_income_replace_worlds.pkl	reduced	mlp_seed1,mlp_seed2,mlp_wide,mlp_small,logreg,gbdt,rf,int8,prune50	2026-12-16T20:43:58
+acs_tta_full	acs_income_rich_worlds.pkl	official	bn,tent,tent_hi,pl,eata,sar,lame,t3a,cotta,em	2026-12-17T00:40:03
+acs_rep_full	acs_income_replace_worlds.pkl	official	mlp_seed1,mlp_seed2,mlp_wide,mlp_small,logreg,gbdt,rf,int8,prune50	2026-12-17T01:46:12
+imagenetc_vit_10	imagenetc_vit_all10_rich_worlds.pkl	standard	tent,tent_hi,pl,eata,sar,deyo,lame,t3a,cotta	2026-12-18T01:14:29

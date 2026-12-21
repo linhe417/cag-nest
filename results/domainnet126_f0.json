@@ -1,0 +1,9 @@
+{
+ "n_worlds": 144,
+ "f0_accuracy_uniform": 0.5453888888888888,
+ "by_domain": {
+  "clipart": 0.5563333333333333,
+  "painting": 0.61175,
+  "sketch": 0.46808333333333324
+ }
+}

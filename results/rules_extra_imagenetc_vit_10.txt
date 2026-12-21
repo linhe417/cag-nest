@@ -1,0 +1,90 @@
+
+imagenetc_vit_10|heldout (n=30)
+  alpha 0.05: CAG-blend  5.2/ 4.87 | nested whole  1.5/ 6.19 | loose gate  4.0/ 5.19 | nested + gate  0.2/ 6.69 | oracle single  0.0/ 6.39
+  alpha 0.1: CAG-blend 10.0/ 3.59 | nested whole  1.5/ 6.19 | loose gate  9.0/ 3.86 | nested + gate  0.2/ 6.69 | oracle single  0.0/ 6.39
+  alpha 0.2: CAG-blend 10.5/ 3.38 | nested whole  1.5/ 6.19 | loose gate 10.2/ 3.39 | nested + gate  0.2/ 6.69 | oracle single  0.0/ 6.39
+  group skewed|b<64      CAG-blend 10.0/ 3.62 | nested whole  0.0/ 6.80 | loose gate  8.7/ 3.94 | nested + gate  0.0/ 7.41 | oracle single  0.0/ 6.92
+  group skewed|b>=64     CAG-blend 12.0/ 3.24 | nested whole  2.0/ 5.73 | loose gate 10.7/ 3.58 | nested + gate  0.0/ 6.51 | oracle single  0.0/ 5.99
+  group uniform|b<64     CAG-blend  7.3/ 4.29 | nested whole  0.0/ 6.67 | loose gate  6.0/ 4.56 | nested + gate  0.0/ 6.91 | oracle single  0.0/ 6.82
+  group uniform|b>=64    CAG-blend 10.7/ 3.19 | nested whole  4.0/ 5.56 | loose gate 10.7/ 3.38 | nested + gate  0.7/ 5.93 | oracle single  0.0/ 5.81
+  held-out groups with harm > alpha (of 15): {'CAG-blend': 4, 'nested whole': 1, 'loose gate': 4, 'nested + gate': 0, 'oracle single': 0}
+
+imagenetc_vit_10|seen|N=160 (n=20)
+  alpha 0.05: CAG-blend  3.1/ 5.45 | nested whole  1.2/ 6.18 | loose gate  3.0/ 5.59 | nested + gate  0.2/ 6.70 | oracle single  0.0/ 6.40
+  alpha 0.1: CAG-blend  5.4/ 4.89 | nested whole  1.2/ 6.18 | loose gate  6.4/ 4.66 | nested + gate  0.2/ 6.70 | oracle single  0.0/ 6.40
+  alpha 0.2: CAG-blend 10.0/ 3.55 | nested whole  1.2/ 6.18 | loose gate 10.1/ 3.54 | nested + gate  0.2/ 6.70 | oracle single  0.0/ 6.40
+  group skewed|b<64      CAG-blend  3.8/ 5.57 | nested whole  0.0/ 6.70 | loose gate  5.0/ 5.14 | nested + gate  0.0/ 7.34 | oracle single  0.0/ 6.85
+  group skewed|b>=64     CAG-blend  6.7/ 4.82 | nested whole  1.7/ 5.81 | loose gate  7.9/ 4.57 | nested + gate  0.1/ 6.61 | oracle single  0.0/ 6.12
+  group uniform|b<64     CAG-blend  3.6/ 5.30 | nested whole  0.0/ 6.62 | loose gate  4.4/ 5.06 | nested + gate  0.0/ 6.89 | oracle single  0.0/ 6.78
+  group uniform|b>=64    CAG-blend  7.4/ 3.90 | nested whole  3.1/ 5.60 | loose gate  8.1/ 3.91 | nested + gate  0.6/ 6.00 | oracle single  0.0/ 5.85
+
+imagenetc_vit_10|seen|N=20 (n=20)
+  alpha 0.05: CAG-blend  0.0/ 0.00 | nested whole  0.0/ 0.00 | loose gate  0.0/ 0.00 | nested + gate  0.0/ 0.00 | oracle single  0.0/ 6.40
+  alpha 0.1: CAG-blend  6.4/ 3.98 | nested whole  2.0/ 5.05 | loose gate  5.3/ 3.77 | nested + gate  1.8/ 5.23 | oracle single  0.0/ 6.40
+  alpha 0.2: CAG-blend 11.1/ 3.18 | nested whole  2.4/ 5.84 | loose gate 10.8/ 3.30 | nested + gate  2.1/ 6.05 | oracle single  0.0/ 6.40
+  group skewed|b<64      CAG-blend  6.5/ 4.11 | nested whole  0.1/ 5.74 | loose gate  4.9/ 3.97 | nested + gate  0.1/ 5.98 | oracle single  0.0/ 6.90
+  group skewed|b>=64     CAG-blend  6.5/ 4.08 | nested whole  3.1/ 4.68 | loose gate  5.4/ 3.79 | nested + gate  2.3/ 4.93 | oracle single  0.0/ 6.06
+  group uniform|b<64     CAG-blend  5.4/ 4.18 | nested whole  0.2/ 5.76 | loose gate  4.8/ 4.01 | nested + gate  0.2/ 5.86 | oracle single  0.0/ 6.86
+  group uniform|b>=64    CAG-blend  7.1/ 3.53 | nested whole  4.5/ 4.01 | loose gate  5.9/ 3.33 | nested + gate  4.5/ 4.16 | oracle single  0.0/ 5.76
+
+imagenetc_vit_10|seen|N=240 (n=20)
+  alpha 0.05: CAG-blend  4.7/ 5.03 | nested whole  1.4/ 6.11 | loose gate  3.5/ 5.30 | nested + gate  0.0/ 6.67 | oracle single  0.0/ 6.30
+  alpha 0.1: CAG-blend  8.2/ 4.17 | nested whole  1.4/ 6.11 | loose gate  8.5/ 4.08 | nested + gate  0.0/ 6.67 | oracle single  0.0/ 6.30
+  alpha 0.2: CAG-blend 10.3/ 3.62 | nested whole  1.4/ 6.11 | loose gate 10.4/ 3.59 | nested + gate  0.0/ 6.67 | oracle single  0.0/ 6.30
+  group skewed|b<64      CAG-blend  6.0/ 5.02 | nested whole  0.0/ 6.36 | loose gate  5.3/ 4.88 | nested + gate  0.0/ 7.01 | oracle single  0.0/ 6.47
+  group skewed|b>=64     CAG-blend 13.8/ 3.12 | nested whole  2.5/ 5.80 | loose gate 14.4/ 2.96 | nested + gate  0.0/ 6.66 | oracle single  0.0/ 6.10
+  group uniform|b<64     CAG-blend  5.1/ 5.24 | nested whole  0.3/ 6.94 | loose gate  5.8/ 5.15 | nested + gate  0.0/ 7.23 | oracle single  0.0/ 7.07
+  group uniform|b>=64    CAG-blend  7.8/ 3.33 | nested whole  2.8/ 5.34 | loose gate  8.1/ 3.36 | nested + gate  0.0/ 5.74 | oracle single  0.0/ 5.54
+
+imagenetc_vit_10|seen|N=64 (n=20)
+  alpha 0.05: CAG-blend  1.2/ 4.48 | nested whole  1.1/ 5.63 | loose gate  1.4/ 5.24 | nested + gate  0.6/ 6.17 | oracle single  0.0/ 6.38
+  alpha 0.1: CAG-blend  6.4/ 4.55 | nested whole  1.8/ 6.07 | loose gate  6.9/ 4.45 | nested + gate  0.7/ 6.46 | oracle single  0.0/ 6.38
+  alpha 0.2: CAG-blend 11.0/ 3.27 | nested whole  1.8/ 6.08 | loose gate 10.9/ 3.27 | nested + gate  0.7/ 6.46 | oracle single  0.0/ 6.38
+  group skewed|b<64      CAG-blend  5.0/ 5.16 | nested whole  0.2/ 6.72 | loose gate  5.5/ 4.96 | nested + gate  0.0/ 7.24 | oracle single  0.0/ 6.93
+  group skewed|b>=64     CAG-blend  7.3/ 4.31 | nested whole  2.9/ 5.51 | loose gate  7.8/ 4.21 | nested + gate  1.1/ 6.11 | oracle single  0.0/ 5.96
+  group uniform|b<64     CAG-blend  4.9/ 4.82 | nested whole  0.0/ 6.56 | loose gate  5.6/ 4.71 | nested + gate  0.0/ 6.76 | oracle single  0.0/ 6.75
+  group uniform|b>=64    CAG-blend  8.4/ 3.94 | nested whole  4.1/ 5.52 | loose gate  8.8/ 3.95 | nested + gate  1.8/ 5.77 | oracle single  0.0/ 5.89
+
+imagenetc_vit_10|shift|batch 128->16 (n=5)
+  alpha 0.05: CAG-blend  0.7/ 5.85 | nested whole  0.0/ 6.59 | loose gate  0.4/ 6.92 | nested + gate  0.0/ 7.21 | oracle single  0.0/ 6.87
+  alpha 0.1: CAG-blend  4.4/ 5.29 | nested whole  0.0/ 6.72 | loose gate  1.9/ 5.94 | nested + gate  0.0/ 7.21 | oracle single  0.0/ 6.87
+  alpha 0.2: CAG-blend 13.6/ 2.24 | nested whole  0.0/ 6.72 | loose gate 14.9/ 1.63 | nested + gate  0.0/ 7.21 | oracle single  0.0/ 6.87
+  group skewed|b<64      CAG-blend  4.3/ 5.31 | nested whole  0.0/ 6.80 | loose gate  1.3/ 6.10 | nested + gate  0.0/ 7.47 | oracle single  0.0/ 6.92
+  group uniform|b<64     CAG-blend  4.5/ 5.27 | nested whole  0.0/ 6.65 | loose gate  2.4/ 5.78 | nested + gate  0.0/ 6.96 | oracle single  0.0/ 6.82
+
+imagenetc_vit_10|shift|batch 16->128 (n=5)
+  alpha 0.05: CAG-blend  4.4/ 4.60 | nested whole  2.9/ 5.56 | loose gate  5.1/ 4.91 | nested + gate  1.3/ 6.10 | oracle single  0.0/ 5.90
+  alpha 0.1: CAG-blend  9.7/ 3.74 | nested whole  2.9/ 5.56 | loose gate  9.2/ 3.96 | nested + gate  1.3/ 6.10 | oracle single  0.0/ 5.90
+  alpha 0.2: CAG-blend 10.8/ 3.52 | nested whole  2.9/ 5.56 | loose gate  9.5/ 3.88 | nested + gate  1.3/ 6.10 | oracle single  0.0/ 5.90
+  group skewed|b>=64     CAG-blend  9.9/ 3.92 | nested whole  1.9/ 5.62 | loose gate  8.8/ 4.24 | nested + gate  1.1/ 6.35 | oracle single  0.0/ 5.99
+  group uniform|b>=64    CAG-blend  9.6/ 3.57 | nested whole  4.0/ 5.50 | loose gate  9.6/ 3.69 | nested + gate  1.6/ 5.85 | oracle single  0.0/ 5.81
+
+imagenetc_vit_10|shift|prior skew-covered A->B (n=5)
+  alpha 0.05: CAG-blend  2.9/ 6.05 | nested whole  0.0/ 6.94 | loose gate  1.4/ 6.67 | nested + gate  0.0/ 7.65 | oracle single  0.0/ 7.14
+  alpha 0.1: CAG-blend 13.1/ 2.83 | nested whole  0.0/ 6.94 | loose gate 12.6/ 3.05 | nested + gate  0.0/ 7.65 | oracle single  0.0/ 7.14
+  alpha 0.2: CAG-blend 14.6/ 2.44 | nested whole  0.0/ 6.94 | loose gate 14.6/ 2.44 | nested + gate  0.0/ 7.65 | oracle single  0.0/ 7.14
+  group skewed|b<64      CAG-blend 10.9/ 3.41 | nested whole  0.0/ 7.60 | loose gate 10.9/ 3.37 | nested + gate  0.0/ 8.16 | oracle single  0.0/ 7.73
+  group skewed|b>=64     CAG-blend 15.4/ 2.26 | nested whole  0.0/ 6.29 | loose gate 14.3/ 2.74 | nested + gate  0.0/ 7.13 | oracle single  0.0/ 6.54
+
+imagenetc_vit_10|shift|prior skew-covered B->A (n=5)
+  alpha 0.05: CAG-blend  3.0/ 5.49 | nested whole  2.0/ 5.57 | loose gate  1.2/ 5.66 | nested + gate  0.2/ 6.15 | oracle single  0.0/ 5.86
+  alpha 0.1: CAG-blend  5.5/ 5.11 | nested whole  2.0/ 5.57 | loose gate  4.5/ 5.16 | nested + gate  0.2/ 6.15 | oracle single  0.0/ 5.86
+  alpha 0.2: CAG-blend  7.3/ 4.83 | nested whole  2.0/ 5.57 | loose gate  7.0/ 4.81 | nested + gate  0.2/ 6.15 | oracle single  0.0/ 5.86
+  group skewed|b<64      CAG-blend  4.5/ 5.69 | nested whole  0.0/ 6.02 | loose gate  1.5/ 5.89 | nested + gate  0.0/ 6.57 | oracle single  0.0/ 6.20
+  group skewed|b>=64     CAG-blend  6.5/ 4.54 | nested whole  4.0/ 5.12 | loose gate  7.5/ 4.42 | nested + gate  0.5/ 5.73 | oracle single  0.0/ 5.51
+
+imagenetc_vit_10|shift|prior uniform->skewed (n=5)
+  alpha 0.05: CAG-blend  2.5/ 5.12 | nested whole  1.5/ 5.96 | loose gate  3.7/ 5.32 | nested + gate  4.0/ 5.58 | oracle single  0.0/ 6.46
+  alpha 0.1: CAG-blend  5.1/ 5.28 | nested whole  1.6/ 6.02 | loose gate  6.7/ 4.75 | nested + gate  4.0/ 5.58 | oracle single  0.0/ 6.46
+  alpha 0.2: CAG-blend 11.6/ 3.28 | nested whole  1.6/ 6.02 | loose gate 12.9/ 2.88 | nested + gate  4.0/ 5.58 | oracle single  0.0/ 6.46
+  group skewed|b<64      CAG-blend  4.0/ 5.68 | nested whole  0.0/ 6.58 | loose gate  6.1/ 4.76 | nested + gate  0.8/ 6.05 | oracle single  0.0/ 6.92
+  group skewed|b>=64     CAG-blend  6.1/ 4.89 | nested whole  3.2/ 5.45 | loose gate  7.2/ 4.74 | nested + gate  7.2/ 5.11 | oracle single  0.0/ 5.99
+
+imagenetc_vit_10|shift|severity low->high (n=5)
+  alpha 0.05: CAG-blend  9.2/ 6.72 | nested whole  0.8/ 9.59 | loose gate 14.5/ 5.53 | nested + gate  0.2/10.06 | oracle single  0.0/ 9.87
+  alpha 0.1: CAG-blend 17.2/ 4.59 | nested whole  0.8/ 9.59 | loose gate 21.2/ 3.49 | nested + gate  0.2/10.06 | oracle single  0.0/ 9.87
+  alpha 0.2: CAG-blend 17.2/ 4.59 | nested whole  0.8/ 9.59 | loose gate 21.2/ 3.49 | nested + gate  0.2/10.06 | oracle single  0.0/ 9.87
+  group skewed|b<64      CAG-blend 18.0/ 4.74 | nested whole  0.0/10.33 | loose gate 28.0/ 2.01 | nested + gate  0.0/10.89 | oracle single  0.0/10.68
+  group skewed|b>=64     CAG-blend 21.3/ 4.25 | nested whole  3.3/ 8.81 | loose gate 22.0/ 4.00 | nested + gate  0.7/ 9.46 | oracle single  0.0/ 9.05
+  group uniform|b<64     CAG-blend 14.7/ 5.56 | nested whole  0.0/10.51 | loose gate 20.7/ 3.87 | nested + gate  0.0/10.76 | oracle single  0.0/10.73
+  group uniform|b>=64    CAG-blend 14.7/ 3.82 | nested whole  0.0/ 8.70 | loose gate 14.0/ 4.06 | nested + gate  0.0/ 9.15 | oracle single  0.0/ 9.03
