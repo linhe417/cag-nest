@@ -3,7 +3,7 @@
 Code for the paper
 
 > Linhe Zheng, Zhuolin Zhong, Ziyan Chen, Yanjun Li.
-> **When Should Models Adapt? Calibrated Point-wise Gains from the Flip Set.** 2026.
+> **When Should Models Adapt? Risk-Controlled Test-Time Adaptation for Out-of-Distribution (OOD) Generalization via Conformal Prediction.** 2026.
 
 A deployed model `f0` and a menu of label-free updates (test-time adaptation
 methods, learning rates, replacement models) are given. On each unlabelled
@@ -107,7 +107,7 @@ Set `OMP_NUM_THREADS=1` when running several scripts in parallel.
 ```
 @misc{zheng2026adapt,
   author = {Zheng, Linhe and Zhong, Zhuolin and Chen, Ziyan and Li, Yanjun},
-  title  = {When Should Models Adapt? {C}alibrated Point-wise Gains from the Flip Set},
+  title  = {When Should Models Adapt? {R}isk-Controlled Test-Time Adaptation for Out-of-Distribution ({OOD}) Generalization via Conformal Prediction},
   year   = {2026}
 }
 ```
